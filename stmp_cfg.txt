@@ -1,0 +1,9 @@
+[SMTP]
+server = smtp.qq.com
+port = 465
+sender = yichuancq@qq.com
+sender_name = yichuan
+password = dpklcvuhkyyzdjfc
+recipients = 1012027293@qq.com,yichuancq@163.com,xiaobubu211@qq.com
+use_ssl = true
+use_auth = true

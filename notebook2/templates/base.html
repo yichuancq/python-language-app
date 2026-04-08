@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>笔记本应用</title>
+  <!-- 引入Element UI CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/element-ui@2.15.13/lib/theme-chalk/index.css" rel="stylesheet">
+  <!-- 引入Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <!-- 引入Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 配置Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#409EFF',
+            secondary: '#67C23A',
+            danger: '#F56C6C',
+            warning: '#E6A23C',
+            info: '#909399',
+            light: '#F5F7FA',
+            dark: '#303133'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+      .el-card-shadow {
+        box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+      }
+      .text-shadow {
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+      }
+      .transition-custom {
+        transition: all 0.3s ease;
+      }
+    }
+  </style>
+</head>
+<body class="bg-gray-50 font-sans">
+  <div id="app" class="min-h-screen flex flex-col">
+    <!-- 导航栏 -->
+    <header class="bg-white shadow-md z-10">
+      <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+          <i class="fa fa-book text-primary text-2xl"></i>
+          <h1 class="text-xl font-bold text-primary">笔记树</h1>
+        </div>
+        <nav>
+          {% if 'loggedin' in session %}
+          <div class="flex items-center space-x-4">
+            <a href="{{ url_for('dashboard') }}" class="text-gray-700 hover:text-primary transition-custom">
+              <i class="fa fa-home mr-1"></i> 首页
+            </a>
+            <a href="{{ url_for('add_notebook') }}" class="text-gray-700 hover:text-primary transition-custom">
+              <i class="fa fa-plus mr-1"></i> 添加笔记
+            </a>
+            <div class="relative group">
+              <button class="flex items-center space-x-1 text-gray-700 hover:text-primary transition-custom">
+                <i class="fa fa-user mr-1"></i> {{ session.username }}
+                <i class="fa fa-caret-down text-xs"></i>
+              </button>
+              <div class="absolute right-0 mt-2 w-48 bg-white rounded-md shadow-lg py-1 z-50 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-right scale-95 group-hover:scale-100">
+                <a href="{{ url_for('logout') }}" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">
+                  <i class="fa fa-sign-out mr-1"></i> 退出登录
+                </a>
+              </div>
+            </div>
+          </div>
+          {% else %}
+          <div class="flex items-center space-x-4">
+            <a href="{{ url_for('login') }}" class="text-gray-700 hover:text-primary transition-custom">
+              <i class="fa fa-sign-in mr-1"></i> 登录
+            </a>
+            <a href="{{ url_for('register') }}" class="text-gray-700 hover:text-primary transition-custom">
+              <i class="fa fa-user-plus mr-1"></i> 注册
+            </a>
+          </div>
+          {% endif %}
+        </nav>
+      </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="flex-grow container mx-auto px-4 py-6">
+      <!-- 消息提示 -->
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          {% for category, message in messages %}
+            <div class="el-message el-message--{{ category }}" style="display: flex; align-items: center; margin-bottom: 20px; padding: 8px 16px; border-radius: 4px; box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.08);">
+              <i class="el-message__icon fa fa-{{ 'check-circle' if category == 'success' else 'exclamation-circle' if category == 'error' else 'info-circle' }} el-icon-{{ 'success' if category == 'success' else 'error' if category == 'error' else 'info' }} mr-2"></i>
+              <p class="el-message__content">{{ message }}</p>
+            </div>
+          {% endfor %}
+        {% endif %}
+      {% endwith %}
+
+      <!-- 页面内容 -->
+      {% block content %}{% endblock %}
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-white border-t border-gray-200 py-4">
+      <div class="container mx-auto px-4 text-center text-gray-500 text-sm">
+        <p>© 2025 笔记树应用 | 用树形结构管理你的笔记</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- 引入Element UI JS -->
+  <script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/element-ui@2.15.13/lib/index.js"></script>
+  <!-- 引入自定义脚本 -->
+  <script>
+    // 全局工具函数
+    document.addEventListener('DOMContentLoaded', function() {
+      // 为所有包含el-card的元素添加悬停效果
+      const cards = document.querySelectorAll('.el-card');
+      cards.forEach(card => {
+        card.addEventListener('mouseenter', () => {
+          card.classList.add('shadow-lg');
+          card.style.transform = 'translateY(-2px)';
+          card.style.transition = 'all 0.3s ease';
+        });
+        card.addEventListener('mouseleave', () => {
+          card.classList.remove('shadow-lg');
+          card.style.transform = 'translateY(0)';
+        });
+      });
+    });
+  </script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>    

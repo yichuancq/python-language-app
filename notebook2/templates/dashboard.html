@@ -1,0 +1,163 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="mb-6">
+  <div class="el-card mb-6 el-card-shadow">
+    <div class="el-card__header flex justify-between items-center">
+      <h2 class="text-lg font-bold text-dark">我的笔记本</h2>
+      <div class="flex space-x-2">
+        <div class="el-input" style="width: 200px;">
+          <input type="text" placeholder="搜索笔记本..." class="el-input__inner" id="search-input">
+        </div>
+        <button class="el-button el-button--primary" onclick="searchNotebooks()">
+          <i class="fa fa-search mr-1"></i> 搜索
+        </button>
+      </div>
+    </div>
+    <div class="el-card__body">
+      {% if notebooks %}
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        {% for notebook in notebooks %}
+        <div class="el-card">
+          <div class="el-card__header flex justify-between items-center">
+            <h3 class="font-semibold text-dark">{{ notebook.title }}</h3>
+            <div class="flex space-x-1">
+              <a href="{{ url_for('view_notebook', id=notebook.id) }}" class="text-info hover:text-primary transition-custom">
+                <i class="fa fa-eye"></i>
+              </a>
+              <a href="{{ url_for('edit_notebook', id=notebook.id) }}" class="text-info hover:text-primary transition-custom">
+                <i class="fa fa-pencil"></i>
+              </a>
+              <a href="{{ url_for('delete_notebook', id=notebook.id) }}" class="text-info hover:text-danger transition-custom" onclick="return confirm('确定要删除这个笔记本吗？此操作将同时删除所有子笔记本！')">
+                <i class="fa fa-trash"></i>
+              </a>
+            </div>
+          </div>
+          <div class="el-card__body">
+            <p class="text-gray-600 text-sm mb-2">
+              <i class="fa fa-calendar-o mr-1"></i> 创建于: {{ notebook.created_at.strftime('%Y-%m-%d %H:%M') }}
+            </p>
+            <p class="text-gray-600 text-sm">
+              <i class="fa fa-calendar-check-o mr-1"></i> 更新于: {{ notebook.updated_at.strftime('%Y-%m-%d %H:%M') }}
+            </p>
+            <div class="mt-3">
+              <p class="text-gray-700 line-clamp-3">{{ notebook.content[:100] }}{% if notebook.content|length > 100 %}...{% endif %}</p>
+            </div>
+            {% if notebook.parent_id %}
+            <div class="mt-3 pt-3 border-t border-gray-100">
+              <!-- <p class="text-sm text-gray-500">
+                <i class="fa fa-folder-open-o mr-1"></i> 父笔记本: 
+                <a href="{{ url_for('view_notebook', id=notebook.parent_id) }}" class="text-primary hover:underline">{{ parent_notebooks[notebook.parent_id] if notebook.parent_id in parent_notebooks else '未知' }}</a>
+              </p> -->
+              <p class="text-sm text-gray-500">
+                <i class="fa fa-folder-open-o mr-1"></i> 父笔记本: 
+                {% if notebook.parent_id %}
+                    {% if notebook.parent_title %}
+                        <a href="{{ url_for('view_notebook', id=notebook.parent_id) }}" class="text-primary hover:underline">
+                            {{ notebook.parent_title }} (ID: {{ notebook.parent_id }})
+                        </a>
+                    {% else %}
+                        <span class="text-danger">无效父笔记本 ID: {{ notebook.parent_id }}</span>
+                    {% endif %}
+                {% else %}
+                    无父笔记本
+                {% endif %}
+            </p>
+            </div>
+            {% endif %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="flex flex-col items-center justify-center py-12">
+        <i class="fa fa-book text-gray-300 text-5xl mb-4"></i>
+        <p class="text-gray-500 mb-4">你还没有任何笔记本</p>
+        <a href="{{ url_for('add_notebook') }}" class="el-button el-button--primary">
+          <i class="fa fa-plus mr-1"></i> 添加第一个笔记本
+        </a>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="el-card el-card-shadow">
+    <div class="el-card__header">
+      <h2 class="text-lg font-bold text-dark">笔记本树形结构</h2>
+    </div>
+    <div class="el-card__body">
+      {% if top_level_notebooks %}
+      <div class="notebook-tree">
+        {% for notebook in top_level_notebooks %}
+        <div class="mb-3">
+          <div class="flex items-center p-2 rounded-md bg-gray-50 hover:bg-gray-100 transition-custom">
+            <a href="{{ url_for('view_notebook', id=notebook.id) }}" class="flex-1 font-medium text-primary hover:underline">
+              <i class="fa fa-book mr-2"></i>{{ notebook.title }}
+            </a>
+            <div class="flex space-x-1">
+              <a href="{{ url_for('add_notebook') }}?parent_id={{ notebook.id }}" class="text-info hover:text-primary transition-custom" title="添加子笔记">
+                <i class="fa fa-plus-circle"></i>
+              </a>
+              <a href="{{ url_for('sub_notebooks', id=notebook.id) }}" class="text-info hover:text-primary transition-custom" title="查看所有子笔记">
+                <i class="fa fa-sitemap"></i>
+              </a>
+            </div>
+          </div>
+          {% if notebook.id in child_notebooks %}
+          <div class="ml-6 mt-1 border-l-2 border-dashed border-gray-200 pl-4">
+            {% for child in child_notebooks[notebook.id] %}
+            <div class="mb-2">
+              <div class="flex items-center p-2 rounded-md bg-gray-50 hover:bg-gray-100 transition-custom">
+                <a href="{{ url_for('view_notebook', id=child.id) }}" class="flex-1 text-gray-700 hover:text-primary hover:underline">
+                  <i class="fa fa-bookmark-o mr-2"></i>{{ child.title }}
+                </a>
+                <div class="flex space-x-1">
+                  <a href="{{ url_for('add_notebook') }}?parent_id={{ child.id }}" class="text-info hover:text-primary transition-custom" title="添加子笔记">
+                    <i class="fa fa-plus-circle"></i>
+                  </a>
+                  <a href="{{ url_for('sub_notebooks', id=child.id) }}" class="text-info hover:text-primary transition-custom" title="查看所有子笔记">
+                    <i class="fa fa-sitemap"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="flex flex-col items-center justify-center py-12">
+        <i class="fa fa-sitemap text-gray-300 text-5xl mb-4"></i>
+        <p class="text-gray-500 mb-4">你还没有顶级笔记本</p>
+        <a href="{{ url_for('add_notebook') }}" class="el-button el-button--primary">
+          <i class="fa fa-plus mr-1"></i> 添加顶级笔记本
+        </a>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  function searchNotebooks() {
+    const keyword = document.getElementById('search-input').value.trim();
+    if (keyword) {
+      window.location.href = `/search?keyword=${encodeURIComponent(keyword)}`;
+    } else {
+      // 如果搜索框为空，刷新页面
+      window.location.reload();
+    }
+  }
+
+  // 为搜索输入框添加回车键监听
+  document.getElementById('search-input').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+      searchNotebooks();
+    }
+  });
+</script>
+{% endblock %}    

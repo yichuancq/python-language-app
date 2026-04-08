@@ -1,0 +1,6 @@
+2025-06-01 23:27:18,604 - 开始同步 - 源目录: D:\source\sitaBackup, 目标目录: D:\guanhua\sita\tempDir
+2025-06-01 23:27:18,611 - 处理日期目录: D:\source\sitaBackup\20250530 (20250530)
+2025-06-01 23:27:18,640 - 同步成功: 20250521064711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2522 字节
+2025-06-01 23:27:18,642 - 备份成功: 20250521064711.txt -> D:\source\sitaBackup\20250530\syncBak\20250521064711.txt
+2025-06-01 23:27:18,642 - 处理失败: 20250521064711.txt, 错误: 'builtin_function_or_method' object has no attribute 'info'
+2025-06-01 23:27:18,642 - 目录 D:\source\sitaBackup\20250530 未完全处理，等待下一次同步

@@ -1,0 +1,836 @@
+import tkinter as tk
+from tkinter import filedialog, ttk, messagebox
+import re
+import os
+import sys
+import ast
+from graphviz import Digraph
+from PIL import Image, ImageTk
+import tempfile
+import logging
+import os
+# 替换为你的Graphviz安装路径
+os.environ["PATH"] += os.pathsep + 'C:/Program Files/Graphviz/bin'  # Windows
+from graphviz import Digraph
+
+class CodeEditor:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("代码流程图生成器")
+        self.root.geometry("1200x800")
+        
+        # 配置日志
+        self.setup_logger()
+        self.logger.info("应用程序启动")
+        
+        # 设置中文字体支持
+        self.font_config()
+        
+        # 创建主框架
+        self.main_frame = ttk.Frame(root, padding="10")
+        self.main_frame.pack(fill=tk.BOTH, expand=True)
+        
+        # 创建代码编辑区域
+        self.create_code_editor()
+        
+        # 创建底部按钮区域
+        self.create_button_frame()
+        
+        # 初始化示例代码
+        self.load_example_code()
+        
+        # 流程图窗口引用
+        self.flowchart_window = None
+        
+        # 临时文件路径
+        self.temp_image_file = None
+        self.temp_dot_file = None
+    
+    def setup_logger(self):
+        """配置日志系统"""
+        self.logger = logging.getLogger('code_flowchart_generator')
+        self.logger.setLevel(logging.DEBUG)
+        
+        # 创建文件处理器
+        file_handler = logging.FileHandler('code_flowchart_generator.log', encoding='utf-8')
+        file_handler.setLevel(logging.DEBUG)
+        
+        # 创建控制台处理器
+        console_handler = logging.StreamHandler()
+        console_handler.setLevel(logging.INFO)
+        
+        # 创建格式化器并添加到处理器
+        formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+        file_handler.setFormatter(formatter)
+        console_handler.setFormatter(formatter)
+        
+        # 添加处理器到logger
+        self.logger.addHandler(file_handler)
+        self.logger.addHandler(console_handler)
+    
+    def font_config(self):
+        """配置字体以确保中文显示正常"""
+        # 尝试设置多种中文字体
+        fonts = ["SimHei", "WenQuanYi Micro Hei", "Heiti TC", "Microsoft YaHei"]
+        for font in fonts:
+            try:
+                # 测试字体是否可用
+                label = ttk.Label(self.root, text="测试字体", font=(font, 10))
+                label.pack()
+                label.destroy()
+                self.default_font = (font, 10)
+                self.header_font = (font, 12, "bold")
+                return
+            except:
+                continue
+        # 如果没有找到中文字体，使用默认字体
+        self.default_font = ("TkDefaultFont", 10)
+        self.header_font = ("TkDefaultFont", 12, "bold")
+    
+    def create_code_editor(self):
+        """创建代码编辑区域"""
+        # 标题
+        ttk.Label(self.main_frame, text="代码编辑区", font=self.header_font).pack(anchor=tk.W)
+        
+        # 创建滚动条
+        scrollbar = ttk.Scrollbar(self.main_frame)
+        scrollbar.pack(side=tk.RIGHT, fill=tk.Y)
+        
+        # 创建文本编辑区
+        self.code_text = tk.Text(self.main_frame, wrap=tk.NONE, yscrollcommand=scrollbar.set,
+                                font=self.default_font, undo=True)
+        self.code_text.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
+        scrollbar.config(command=self.code_text.yview)
+        
+        # 添加行号
+        self.line_number_frame = ttk.Frame(self.main_frame)
+        self.line_number_frame.pack(side=tk.LEFT, fill=tk.Y)
+        self.line_numbers = tk.Text(self.line_number_frame, width=4, padx=3, takefocus=0,
+                                  borderwidth=0, background="#f0f0f0", state=tk.DISABLED,
+                                  wrap=tk.NONE, font=self.default_font)
+        self.line_numbers.pack(side=tk.LEFT, fill=tk.Y)
+        
+        # 绑定事件更新行号
+        self.code_text.bind("<KeyRelease>", self.update_line_numbers)
+        self.code_text.bind("<MouseWheel>", self.update_line_numbers)
+        self.code_text.bind("<Configure>", self.update_line_numbers)
+    
+    def update_line_numbers(self, event=None):
+        """更新行号显示"""
+        # 获取文本行数
+        line_count = str(self.code_text.index('end')).split('.')[0]
+        
+        # 生成行号文本
+        line_numbers = "\n".join(str(i) for i in range(1, int(line_count)))
+        
+        # 更新行号文本控件
+        self.line_numbers.config(state=tk.NORMAL)
+        self.line_numbers.delete(1.0, tk.END)
+        self.line_numbers.insert(tk.END, line_numbers)
+        self.line_numbers.config(state=tk.DISABLED)
+    
+    def create_button_frame(self):
+        """创建按钮区域"""
+        button_frame = ttk.Frame(self.main_frame)
+        button_frame.pack(fill=tk.X, pady=10)
+        
+        # 打开文件按钮
+        ttk.Button(button_frame, text="打开文件", command=self.open_file).pack(side=tk.LEFT, padx=5)
+        
+        # 保存文件按钮
+        ttk.Button(button_frame, text="保存代码", command=self.save_file).pack(side=tk.LEFT, padx=5)
+        
+        # 生成流程图按钮
+        ttk.Button(button_frame, text="生成流程图", command=self.generate_flowchart,
+                  style='Accent.TButton').pack(side=tk.RIGHT, padx=20)
+    
+    def load_example_code(self):
+        """加载示例Python代码"""
+        example_code = """def calculate_average(numbers):
+    # 计算列表中数字的平均值
+    if not numbers:
+        return 0
+    
+    total = 0
+    for num in numbers:
+        total += num
+    
+    average = total / len(numbers)
+    return average
+
+# 主函数
+def main():
+    data = [10, 20, 30, 40, 50]
+    result = calculate_average(data)
+    print(f"平均值是: {result}")
+    
+    if result > 30:
+        print("平均值高于30")
+    else:
+        print("平均值低于或等于30")
+
+if __name__ == "__main__":
+    main()"""
+        self.code_text.delete(1.0, tk.END)
+        self.code_text.insert(tk.END, example_code)
+        self.update_line_numbers()
+    
+    def open_file(self):
+        """打开文件对话框"""
+        file_path = filedialog.askopenfilename(
+            defaultextension=".py",
+            filetypes=[("Python Files", "*.py"), ("All Files", "*.*")]
+        )
+        if file_path:
+            try:
+                with open(file_path, "r", encoding="utf-8") as file:
+                    content = file.read()
+                self.code_text.delete(1.0, tk.END)
+                self.code_text.insert(tk.END, content)
+                self.update_line_numbers()
+                self.root.title(f"代码流程图生成器 - {os.path.basename(file_path)}")
+                self.logger.info(f"已打开文件: {file_path}")
+            except Exception as e:
+                messagebox.showerror("错误", f"无法打开文件: {str(e)}")
+                self.logger.error(f"打开文件失败: {str(e)}")
+    
+    def save_file(self):
+        """保存文件对话框"""
+        file_path = filedialog.asksaveasfilename(
+            defaultextension=".py",
+            filetypes=[("Python Files", "*.py"), ("All Files", "*.*")]
+        )
+        if file_path:
+            try:
+                with open(file_path, "w", encoding="utf-8") as file:
+                    content = self.code_text.get(1.0, tk.END)
+                    file.write(content)
+                messagebox.showinfo("成功", f"文件已保存至: {file_path}")
+                self.logger.info(f"已保存文件: {file_path}")
+            except Exception as e:
+                messagebox.showerror("错误", f"无法保存文件: {str(e)}")
+                self.logger.error(f"保存文件失败: {str(e)}")
+    
+    def generate_flowchart(self):
+        """生成流程图"""
+        code = self.code_text.get(1.0, tk.END)
+        
+        try:
+            self.logger.info("开始生成流程图")
+            
+            # 解析代码并生成流程图
+            dot = self.parse_code_to_flowchart(code)
+            
+            # 创建临时输出文件
+            with tempfile.NamedTemporaryFile(delete=False, suffix='.gv', dir=os.getcwd()) as temp_dot_file:
+                temp_dot_file.write(dot.source.encode('utf-8'))
+                self.temp_dot_file = temp_dot_file.name
+                self.logger.info(f"临时DOT文件已保存到: {self.temp_dot_file}")
+            
+            # 创建临时图像文件
+            with tempfile.NamedTemporaryFile(delete=False, suffix='.png', dir=os.getcwd()) as temp_image_file:
+                self.temp_image_file = temp_image_file.name
+                self.logger.info(f"临时图像文件路径: {self.temp_image_file}")
+            
+            # 渲染流程图
+            try:
+                self.logger.info("开始渲染流程图...")
+                dot.render(self.temp_image_file, format='png', cleanup=True, view=False)
+                
+                # 验证文件是否存在且非空
+                if not os.path.exists(self.temp_image_file):
+                    raise Exception(f"渲染后的文件不存在: {self.temp_image_file}")
+                    
+                file_size = os.path.getsize(self.temp_image_file)
+                if file_size == 0:
+                    raise Exception(f"渲染后的文件为空: {self.temp_image_file}")
+                    
+                self.logger.info(f"渲染后的图像文件大小: {file_size} 字节")
+                
+            except Exception as render_error:
+                self.logger.exception("渲染流程图时发生错误")
+                error_msg = (f"渲染流程图失败: {str(render_error)}\n\n"
+                            f"1. 请确保Graphviz已正确安装并配置\n"
+                            f"2. 临时DOT文件已保存到: {self.temp_dot_file}\n"
+                            f"   你可以尝试手动使用dot命令渲染此文件:\n"
+                            f"   dot -Tpng {self.temp_dot_file} -o output.png")
+                messagebox.showerror("渲染错误", error_msg)
+                return
+                
+            # 如果流程图窗口已存在，更新它
+            if self.flowchart_window and self.flowchart_window.window.winfo_exists():
+                self.flowchart_window.update_flowchart(self.temp_image_file)
+                self.flowchart_window.window.lift()
+            else:
+                # 创建新的流程图窗口
+                self.flowchart_window = FlowchartWindow(self.root, self.temp_image_file)
+                
+            self.logger.info("流程图生成成功")
+            
+        except Exception as e:
+            messagebox.showerror("错误", f"生成流程图失败: {str(e)}")
+            self.logger.exception("生成流程图失败")
+    
+    def parse_code_to_flowchart(self, code):
+        """将代码解析为Graphviz对象"""
+        try:
+            # 解析Python代码为AST
+            tree = ast.parse(code)
+        except SyntaxError as se:
+            self.logger.error(f"解析Python代码时出错: {str(se)}")
+            raise Exception(f"语法错误: {str(se)}") from se
+        
+        # 创建一个有向图对象
+        dot = Digraph(comment='Python 代码流程图', format='png')
+        
+        # 优化布局参数以提高清晰度和美观度
+        dot.attr(rankdir='TB', size='16,16', dpi='300')  # 增加DPI提高清晰度
+        dot.attr('graph', concentrate='false')  # 避免边交叉
+        dot.attr('graph', nodesep='0.8', ranksep='1.2')  # 增加节点和层级之间的间距
+        dot.attr('edge', fontsize='12', penwidth='1.2')  # 设置边的字体大小和粗细
+        dot.attr('node', fontsize='14', height='0.6', width='1.5')  # 设置节点的字体大小和尺寸
+        
+        # 设置中文字体支持
+        font_name = self.get_supported_font()
+        self.logger.info(f"使用字体: {font_name}")
+        dot.attr('graph', fontname=font_name)
+        dot.attr('node', shape='box', style='filled', color='lightblue', fontname=font_name)
+        dot.attr('edge', fontname=font_name)
+        
+        # 遍历AST生成流程图
+        visitor = PythonASTVisitor(dot)
+        visitor.visit(tree)
+        
+        return dot
+    
+    def get_supported_font(self):
+        """根据操作系统选择支持中文的字体"""
+        if sys.platform.startswith('win'):
+            # Windows系统
+            return 'SimHei'  # 黑体
+        elif sys.platform.startswith('darwin'):
+            # macOS系统
+            return 'Heiti TC'  # 冬青黑体
+        elif sys.platform.startswith('linux'):
+            # Linux系统
+            # 尝试常见的中文字体
+            possible_fonts = ['WenQuanYi Micro Hei', 'SimHei', 'Heiti TC']
+            for font in possible_fonts:
+                if self.check_font_availability(font):
+                    return font
+            return 'sans-serif'  # 默认回退字体
+        else:
+            return 'sans-serif'  # 默认回退字体
+    
+    def check_font_availability(self, font_name):
+        """检查字体是否可用（在Linux上尝试）"""
+        try:
+            # 简单的检查方法，尝试创建一个临时的DOT文件并查看是否包含字体设置
+            dot = Digraph()
+            dot.attr('node', fontname=font_name)
+            dot.node('test', '测试')
+            dot_code = dot.source
+            return font_name in dot_code
+        except Exception:
+            return False
+
+class PythonASTVisitor(ast.NodeVisitor):
+    """Python AST节点访问器，用于生成流程图"""
+    def __init__(self, dot):
+        self.dot = dot
+        self.current_node_id = 0
+        self.parent_node_id = None
+        self.edge_labels = []
+        self.indent_level = 0
+        self.current_cluster = None
+        self.function_clusters = {}
+        
+    def get_next_node_id(self):
+        """获取下一个节点ID"""
+        node_id = self.current_node_id
+        self.current_node_id += 1
+        return node_id
+    
+    def add_node(self, label, shape='box', color='lightblue', cluster=None):
+        """添加节点到流程图"""
+        node_id = self.get_next_node_id()
+        
+        # 如果指定了集群，在集群内创建节点
+        if cluster:
+            with self.dot.subgraph(name=f'cluster_{cluster}') as c:
+                c.attr(label="", style='filled', color='white', penwidth='1')
+                c.node(str(node_id), label, shape=shape, style='filled', color=color)
+        else:
+            self.dot.node(str(node_id), label, shape=shape, style='filled', color=color)
+        
+        # 如果有父节点，添加边
+        if self.parent_node_id is not None:
+            edge_label = self.edge_labels.pop(0) if self.edge_labels else ""
+            self.dot.edge(str(self.parent_node_id), str(node_id), label=edge_label)
+        
+        return node_id
+    
+    def add_subgraph(self, nodes, label="", shape='box', color='lightgray'):
+        """添加子图（复合节点）"""
+        if not nodes:
+            return None
+            
+        with self.dot.subgraph(name=f'cluster_{self.get_next_node_id()}') as c:
+            c.attr(label=label, style='filled', color=color, penwidth='1')
+            c.attr('node', shape='box', style='filled', color='white')
+            for node in nodes:
+                c.node(str(node))
+        
+        return nodes[0]  # 返回第一个节点作为子图的入口
+    
+    def visit_Module(self, node):
+        """访问模块节点"""
+        self.indent_level += 1
+        self.parent_node_id = self.add_node("开始", shape='ellipse')
+        
+        # 处理模块中的所有语句
+        child_nodes = []
+        for stmt in node.body:
+            # 如果是函数定义，为函数创建单独的集群
+            if isinstance(stmt, ast.FunctionDef):
+                func_node = self.visit(stmt)
+                child_nodes.append(func_node)
+            else:
+                child_node = self.visit(stmt)
+                if child_node is not None:
+                    child_nodes.append(child_node)
+        
+        # 添加结束节点
+        end_node = self.add_node("结束", shape='ellipse')
+        
+        # 如果有子节点，连接到结束节点
+        if child_nodes:
+            self.dot.edge(str(child_nodes[-1]), str(end_node))
+        
+        self.indent_level -= 1
+    
+    def visit_FunctionDef(self, node):
+        """访问函数定义节点"""
+        func_cluster = self.get_next_node_id()
+        self.function_clusters[node.name] = func_cluster
+        
+        # 创建函数集群
+        with self.dot.subgraph(name=f'cluster_{func_cluster}') as c:
+            c.attr(label=f"函数: {node.name}()", style='filled', color='lightyellow', penwidth='2')
+            c.attr('node', shape='box', style='filled', color='white')
+            
+            # 创建函数入口节点
+            entry_node = self.get_next_node_id()
+            c.node(str(entry_node), "函数入口", shape='ellipse')
+            
+            # 保存当前父节点和集群
+            old_parent_node_id = self.parent_node_id
+            old_cluster = self.current_cluster
+            
+            # 设置新的父节点和集群
+            self.parent_node_id = entry_node
+            self.current_cluster = func_cluster
+            
+            # 处理函数体
+            child_nodes = []
+            for stmt in node.body:
+                child_node = self.visit(stmt)
+                if child_node is not None:
+                    child_nodes.append(child_node)
+            
+            # 创建函数出口节点
+            exit_node = self.get_next_node_id()
+            c.node(str(exit_node), "函数出口", shape='ellipse')
+            
+            # 如果有子节点，连接到出口节点
+            if child_nodes:
+                self.dot.edge(str(child_nodes[-1]), str(exit_node))
+            
+            # 恢复父节点和集群
+            self.parent_node_id = old_parent_node_id
+            self.current_cluster = old_cluster
+        
+        return entry_node
+    
+    def visit_If(self, node):
+        """访问if语句节点"""
+        # 添加条件判断节点
+        test_code = self._simplify_ast_expression(node.test)
+        if_node = self.add_node(f"if: {test_code}", shape='diamond', cluster=self.current_cluster)
+        
+        # 保存当前父节点
+        old_parent_node_id = self.parent_node_id
+        self.parent_node_id = if_node
+        
+        # 处理if分支
+        self.edge_labels.append("是")
+        if_body_nodes = []
+        
+        # 创建if分支集群
+        if_cluster = self.get_next_node_id() if len(node.body) > 1 else None
+        if if_cluster:
+            with self.dot.subgraph(name=f'cluster_{if_cluster}') as c:
+                c.attr(label="if分支", style='filled', color='lightgreen', penwidth='1')
+                c.attr('node', shape='box', style='filled', color='white')
+                
+                for stmt in node.body:
+                    child_node = self.visit(stmt)
+                    if child_node is not None:
+                        if_body_nodes.append(child_node)
+        else:
+            for stmt in node.body:
+                child_node = self.visit(stmt)
+                if child_node is not None:
+                    if_body_nodes.append(child_node)
+        
+        # 处理else分支（如果有）
+        else_body_nodes = []
+        if node.orelse:
+            self.edge_labels.append("否")
+            
+            # 创建else分支集群
+            else_cluster = self.get_next_node_id() if len(node.orelse) > 1 else None
+            if else_cluster:
+                with self.dot.subgraph(name=f'cluster_{else_cluster}') as c:
+                    c.attr(label="else分支", style='filled', color='lightpink', penwidth='1')
+                    c.attr('node', shape='box', style='filled', color='white')
+                    
+                    for stmt in node.orelse:
+                        child_node = self.visit(stmt)
+                        if child_node is not None:
+                            else_body_nodes.append(child_node)
+            else:
+                for stmt in node.orelse:
+                    child_node = self.visit(stmt)
+                    if child_node is not None:
+                        else_body_nodes.append(child_node)
+            
+            # 如果else分支包含if语句，标记为elif
+            if len(node.orelse) == 1 and isinstance(node.orelse[0], ast.If):
+                self.dot.edge(str(if_node), str(else_body_nodes[0]), label="elif")
+            else:
+                self.dot.edge(str(if_node), str(else_body_nodes[0]), label="否")
+            
+            # 创建合并节点
+            merge_node = self.get_next_node_id()
+            self.dot.node(str(merge_node), "", shape='point')
+            
+            # 连接if分支和else分支到合并节点
+            if if_body_nodes:
+                self.dot.edge(str(if_body_nodes[-1]), str(merge_node))
+            if else_body_nodes:
+                self.dot.edge(str(else_body_nodes[-1]), str(merge_node))
+            
+            result_node = merge_node
+        else:
+            # 如果没有else分支，直接返回if分支的最后一个节点
+            result_node = if_body_nodes[-1] if if_body_nodes else if_node
+        
+        # 恢复父节点
+        self.parent_node_id = old_parent_node_id
+        
+        return result_node
+    
+    def visit_While(self, node):
+        """访问while循环节点"""
+        # 添加条件判断节点
+        test_code = self._simplify_ast_expression(node.test)
+        while_node = self.add_node(f"while: {test_code}", shape='diamond', cluster=self.current_cluster)
+        
+        # 保存当前父节点
+        old_parent_node_id = self.parent_node_id
+        self.parent_node_id = while_node
+        
+        # 处理循环体
+        self.edge_labels.append("是")
+        body_nodes = []
+        
+        # 创建循环体集群
+        body_cluster = self.get_next_node_id() if len(node.body) > 1 else None
+        if body_cluster:
+            with self.dot.subgraph(name=f'cluster_{body_cluster}') as c:
+                c.attr(label="循环体", style='filled', color='lightblue', penwidth='1')
+                c.attr('node', shape='box', style='filled', color='white')
+                
+                for stmt in node.body:
+                    child_node = self.visit(stmt)
+                    if child_node is not None:
+                        body_nodes.append(child_node)
+        else:
+            for stmt in node.body:
+                child_node = self.visit(stmt)
+                if child_node is not None:
+                    body_nodes.append(child_node)
+        
+        # 连接循环体的最后一个节点回到条件判断节点
+        if body_nodes:
+            self.dot.edge(str(body_nodes[-1]), str(while_node), label="继续")
+        
+        # 添加循环结束后的节点
+        exit_node = self.get_next_node_id()
+        self.dot.node(str(exit_node), "", shape='point')
+        self.dot.edge(str(while_node), str(exit_node), label="否")
+        
+        # 恢复父节点
+        self.parent_node_id = old_parent_node_id
+        
+        return exit_node
+    
+    def visit_For(self, node):
+        """访问for循环节点"""
+        # 简化目标和迭代器表达式
+        target = self._simplify_ast_expression(node.target)
+        iter_ = self._simplify_ast_expression(node.iter)
+        
+        # 添加循环标题节点
+        for_node = self.add_node(f"for {target} in {iter_}:", shape='diamond', cluster=self.current_cluster)
+        
+        # 保存当前父节点
+        old_parent_node_id = self.parent_node_id
+        self.parent_node_id = for_node
+        
+        # 处理循环体
+        self.edge_labels.append("循环")
+        body_nodes = []
+        
+        # 创建循环体集群
+        body_cluster = self.get_next_node_id() if len(node.body) > 1 else None
+        if body_cluster:
+            with self.dot.subgraph(name=f'cluster_{body_cluster}') as c:
+                c.attr(label="循环体", style='filled', color='lightblue', penwidth='1')
+                c.attr('node', shape='box', style='filled', color='white')
+                
+                for stmt in node.body:
+                    child_node = self.visit(stmt)
+                    if child_node is not None:
+                        body_nodes.append(child_node)
+        else:
+            for stmt in node.body:
+                child_node = self.visit(stmt)
+                if child_node is not None:
+                    body_nodes.append(child_node)
+        
+        # 连接循环体的最后一个节点回到循环开始节点
+        if body_nodes:
+            self.dot.edge(str(body_nodes[-1]), str(for_node), label="继续")
+        
+        # 添加循环结束后的节点
+        exit_node = self.get_next_node_id()
+        self.dot.node(str(exit_node), "", shape='point')
+        self.dot.edge(str(for_node), str(exit_node), label="结束")
+        
+        # 恢复父节点
+        self.parent_node_id = old_parent_node_id
+        
+        return exit_node
+    
+    def visit_Expr(self, node):
+        """访问表达式节点"""
+        expr_code = self._simplify_ast_expression(node.value)
+        return self.add_node(f"表达式: {expr_code}", cluster=self.current_cluster)
+    
+    def visit_Assign(self, node):
+        """访问赋值语句节点"""
+        targets = ', '.join([self._simplify_ast_expression(t) for t in node.targets])
+        value = self._simplify_ast_expression(node.value)
+        return self.add_node(f"赋值: {targets} = {value}", cluster=self.current_cluster)
+    
+    def visit_Return(self, node):
+        """访问返回语句节点"""
+        value = self._simplify_ast_expression(node.value) if node.value is not None else "None"
+        return self.add_node(f"返回: {value}", cluster=self.current_cluster)
+    
+    def visit_Call(self, node):
+        """访问函数调用节点"""
+        func_name = self._simplify_ast_expression(node.func)
+        args = ', '.join([self._simplify_ast_expression(arg) for arg in node.args])
+        return self.add_node(f"调用: {func_name}({args})", cluster=self.current_cluster)
+    
+    def visit_Pass(self, node):
+        """访问pass语句节点"""
+        return self.add_node("pass", cluster=self.current_cluster)
+    
+    def _simplify_ast_expression(self, node):
+        """简化AST表达式为更易读的形式"""
+        if isinstance(node, ast.Name):
+            return node.id
+        elif isinstance(node, ast.Str):
+            return f'"{node.s}"'
+        elif isinstance(node, ast.Num):
+            return str(node.n)
+        elif isinstance(node, ast.BinOp):
+            left = self._simplify_ast_expression(node.left)
+            op = type(node.op).__name__
+            right = self._simplify_ast_expression(node.right)
+            return f"{left} {op} {right}"
+        elif isinstance(node, ast.Compare):
+            left = self._simplify_ast_expression(node.left)
+            ops = [type(op).__name__ for op in node.ops]
+            comparators = [self._simplify_ast_expression(c) for c in node.comparators]
+            return f"{left} {' '.join(ops)} {' '.join(comparators)}"
+        elif isinstance(node, ast.Call):
+            func = self._simplify_ast_expression(node.func)
+            args = ', '.join([self._simplify_ast_expression(arg) for arg in node.args])
+            return f"{func}({args})"
+        elif isinstance(node, ast.Attribute):
+            value = self._simplify_ast_expression(node.value)
+            return f"{value}.{node.attr}"
+        elif isinstance(node, ast.List):
+            elts = ', '.join([self._simplify_ast_expression(e) for e in node.elts])
+            return f"[{elts}]"
+        elif isinstance(node, ast.Dict):
+            keys = [self._simplify_ast_expression(k) for k in node.keys]
+            values = [self._simplify_ast_expression(v) for v in node.values]
+            items = ', '.join([f"{k}: {v}" for k, v in zip(keys, values)])
+            return f"{{{items}}}"
+        else:
+            # 对于其他类型的节点，返回简化的表示形式
+            return type(node).__name__
+    
+    def generic_visit(self, node):
+        """默认访问方法"""
+        node_type = type(node).__name__
+        return self.add_node(f"{node_type}", cluster=self.current_cluster)
+
+class FlowchartWindow:
+    def __init__(self, parent, image_path):
+        self.parent = parent
+        self.image_path = image_path
+        
+        # 创建新窗口
+        self.window = tk.Toplevel(parent)
+        self.window.title("流程图预览")
+        self.window.geometry("900x700")
+        
+        # 确保中文字体
+        self.font_config()
+        
+        # 创建流程图显示区域
+        self.create_flowchart_display()
+        
+        # 创建按钮区域
+        self.create_button_frame()
+        
+        # 加载并显示图像
+        self.load_image(image_path)
+    
+    def font_config(self):
+        """配置字体以确保中文显示正常"""
+        # 尝试设置多种中文字体
+        fonts = ["SimHei", "WenQuanYi Micro Hei", "Heiti TC", "Microsoft YaHei"]
+        for font in fonts:
+            try:
+                # 测试字体是否可用
+                label = ttk.Label(self.window, text="测试字体", font=(font, 10))
+                label.pack()
+                label.destroy()
+                self.default_font = (font, 10)
+                self.header_font = (font, 12, "bold")
+                return
+            except:
+                continue
+        # 如果没有找到中文字体，使用默认字体
+        self.default_font = ("TkDefaultFont", 10)
+        self.header_font = ("TkDefaultFont", 12, "bold")
+    
+    def create_flowchart_display(self):
+        """创建流程图显示区域"""
+        # 标题
+        ttk.Label(self.window, text="流程图预览", font=self.header_font).pack(anchor=tk.W, padx=10, pady=5)
+        
+        # 创建画布用于显示流程图
+        self.canvas_frame = ttk.Frame(self.window)
+        self.canvas_frame.pack(fill=tk.BOTH, expand=True, padx=10, pady=5)
+        
+        # 水平和垂直滚动条
+        h_scrollbar = ttk.Scrollbar(self.canvas_frame, orient=tk.HORIZONTAL)
+        v_scrollbar = ttk.Scrollbar(self.canvas_frame, orient=tk.VERTICAL)
+        h_scrollbar.pack(side=tk.BOTTOM, fill=tk.X)
+        v_scrollbar.pack(side=tk.RIGHT, fill=tk.Y)
+        
+        # 创建画布
+        self.canvas = tk.Canvas(self.canvas_frame, xscrollcommand=h_scrollbar.set,
+                              yscrollcommand=v_scrollbar.set, bg="white")
+        self.canvas.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
+        
+        # 配置滚动条
+        h_scrollbar.config(command=self.canvas.xview)
+        v_scrollbar.config(command=self.canvas.yview)
+        
+        # 绑定鼠标滚轮事件
+        self.canvas.bind("<MouseWheel>", self._on_mousewheel)
+    
+    def _on_mousewheel(self, event):
+        """处理鼠标滚轮事件"""
+        if event.state & 0x1:  # 按住Shift键
+            self.canvas.xview_scroll(int(-1*(event.delta/120)), "units")
+        else:
+            self.canvas.yview_scroll(int(-1*(event.delta/120)), "units")
+    
+    def create_button_frame(self):
+        """创建按钮区域"""
+        button_frame = ttk.Frame(self.window)
+        button_frame.pack(fill=tk.X, padx=10, pady=10)
+        
+        # 保存图片按钮
+        ttk.Button(button_frame, text="保存图片", command=self.save_image,
+                  style='Accent.TButton').pack(side=tk.RIGHT, padx=5)
+        
+        # 刷新按钮
+        ttk.Button(button_frame, text="刷新", command=self.refresh_flowchart).pack(side=tk.RIGHT, padx=5)
+    
+    def update_flowchart(self, image_path):
+        """更新流程图"""
+        self.image_path = image_path
+        self.load_image(image_path)
+    
+    def load_image(self, image_path):
+        """加载并显示图像"""
+        try:
+            # 打开图像
+            self.image = Image.open(image_path)
+            
+            # 缩放图像以适应窗口，但保持原始比例
+            self.displayed_image = self.image.copy()
+            self.photo_image = ImageTk.PhotoImage(self.displayed_image)
+            
+            # 在画布上显示图像
+            self.canvas.delete("all")
+            self.image_item = self.canvas.create_image(0, 0, anchor="nw", image=self.photo_image)
+            
+            # 更新画布滚动区域
+            self.canvas.update_idletasks()
+            self.canvas.config(scrollregion=self.canvas.bbox("all"))
+            
+        except Exception as e:
+            messagebox.showerror("错误", f"加载图像失败: {str(e)}")
+    
+    def refresh_flowchart(self):
+        """刷新流程图"""
+        self.load_image(self.image_path)
+    
+    def save_image(self):
+        """保存流程图为图片"""
+        try:
+            # 获取保存路径
+            file_path = filedialog.asksaveasfilename(
+                defaultextension=".png",
+                filetypes=[("PNG Images", "*.png"), ("JPEG Images", "*.jpg"), 
+                          ("All Files", "*.*")]
+            )
+            
+            if file_path:
+                # 保存图像
+                self.image.save(file_path)
+                messagebox.showinfo("成功", f"流程图已保存至: {file_path}")
+                
+        except Exception as e:
+            messagebox.showerror("错误", f"保存图片失败: {str(e)}")
+
+if __name__ == "__main__":
+    root = tk.Tk()
+    # 配置ttk样式
+    style = ttk.Style()
+    style.configure('Accent.TButton', font=('TkDefaultFont', 10, 'bold'))
+    app = CodeEditor(root)
+    root.mainloop()    

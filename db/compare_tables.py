@@ -1,0 +1,84 @@
+# import cx_Oracle
+import cx_Oracle
+import logging
+
+# 配置日志
+logging.basicConfig(
+    filename='comparison.log',
+    level=logging.INFO,
+    format='%(asctime)s - %(levelname)s - %(message)s'
+)
+
+# 数据库连接信息
+username = 'test'
+password = 'test'
+
+# 使用服务名示例
+dsn = cx_Oracle.makedsn(host='test', port=1521, service_name='orcl')
+
+# 表名
+table1 = ''
+table2 = ''
+# 关联字段
+join_key = 'ID'
+
+try:
+    logging.info("开始连接数据库...")
+    # 连接数据库
+    connection = cx_Oracle.connect(username, password, dsn)
+    cursor = connection.cursor()
+    logging.info("数据库连接成功。")
+
+    # 获取两个表的列名
+    logging.info("开始获取表的列名...")
+    cursor.execute(f"SELECT column_name FROM all_tab_columns WHERE table_name = '{table1}'")
+    columns1 = [row[0] for row in cursor.fetchall()]
+    cursor.execute(f"SELECT column_name FROM all_tab_columns WHERE table_name = '{table2}'")
+    columns2 = [row[0] for row in cursor.fetchall()]
+    logging.info("表的列名获取成功。")
+
+    # 找出两个表相同的列名
+    common_columns = [col for col in columns1 if col in columns2 and col != join_key]
+    logging.info(f"找到 {len(common_columns)} 个相同的列名。")
+
+    # 构建 SQL 查询语句
+    select_columns = ', '.join([f"t1.{col} AS {col}_1, t2.{col} AS {col}_2" for col in common_columns])
+    where_clauses = ' OR '.join([f"t1.{col} != t2.{col}" for col in common_columns])
+    sql = f"""
+    SELECT t1.{join_key}, {select_columns}
+    FROM {table1} t1
+    FULL OUTER JOIN {table2} t2 ON t1.{join_key} = t2.{join_key}
+    WHERE {where_clauses}
+    """
+    logging.info("SQL 查询语句构建成功。")
+
+    # 执行查询
+    logging.info("开始执行 SQL 查询...")
+    cursor.execute(sql)
+    results = cursor.fetchall()
+    logging.info(f"查询完成，共获取到 {len(results)} 条记录。")
+
+    # 将结果存入文本文件
+    logging.info("开始将结果存入文本文件...")
+    with open('differences.txt', 'w', encoding='utf-8') as file:
+        # 写入表头
+        header = f"{join_key}, " + ', '.join([f"{col}_1, {col}_2" for col in common_columns])
+        file.write(header + '\n')
+        # 写入数据
+        for row in results:
+            row_str = ', '.join(str(value) if value is not None else 'None' for value in row)
+            file.write(row_str + '\n')
+    logging.info("结果已成功存入 differences.txt 文件。")
+
+except Exception as e:
+    logging.error(f"发生错误: {e}")
+finally:
+    try:
+        if cursor:
+            cursor.close()
+            logging.info("游标已关闭。")
+        if connection:
+            connection.close()
+            logging.info("数据库连接已关闭。")
+    except Exception as e:
+        logging.error(f"关闭连接时发生错误: {e}")

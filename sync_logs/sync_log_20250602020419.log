@@ -1,0 +1,6 @@
+2025-06-02 02:04:19,137 - 开始同步 - 源目录: D:\source\sitaBackup, 目标目录: D:\guanhua\sita\tempDir
+2025-06-02 02:04:19,139 - 处理日期目录: D:\source\sitaBackup\20250531 (20250531)
+2025-06-02 02:04:19,164 - 同步成功: 20250520071711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6217 字节
+2025-06-02 02:04:19,166 - 备份成功: 20250520071711.txt -> D:\source\sitaBackup\20250531\syncBak\20250520071711.txt
+2025-06-02 02:04:19,166 - 目标文件已存在，跳过同步: D:\guanhua\sita\tempDir\SITA_FEIFEN.txt
+2025-06-02 02:04:19,167 - 目录 D:\source\sitaBackup\20250531 未完全处理，等待下一次同步

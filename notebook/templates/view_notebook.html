@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ notebook.title }}</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .header { display: flex; justify-content: space-between; align-items: center; }
+        .notebook { border: 1px solid #ddd; padding: 10px; margin: 10px 0; }
+        .notebook-title { font-size: 24px; font-weight: bold; }
+        .notebook-meta { color: #666; }
+        .notebook-content { margin: 20px 0; }
+        .child-notebook { border-left: 3px solid #ddd; padding-left: 10px; margin: 10px 0; }
+        .child-title { font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>{{ notebook.title }}</h2>
+            <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+        </div>
+        
+        <div class="notebook">
+            <div class="notebook-title">{{ notebook.title }}</div>
+            <div class="notebook-meta">
+                Created: {{ notebook.created_at.strftime('%Y-%m-%d %H:%M') }} | 
+                Updated: {{ notebook.updated_at.strftime('%Y-%m-%d %H:%M') }}
+            </div>
+            <div class="notebook-content">
+                {{ notebook.content }}
+            </div>
+            <div class="notebook-meta">
+                Coordinates: {{ notebook.latitude }}, {{ notebook.longitude }}
+            </div>
+        </div>
+        
+        {% if children %}
+            <h3>Sub Notebooks</h3>
+            {% for child in children %}
+                <div class="child-notebook">
+                    <div class="child-title">
+                        <a href="{{ url_for('view_notebook', id=child.id) }}">{{ child.title }}</a>
+                    </div>
+                    <div class="child-meta">
+                        Created: {{ child.created_at.strftime('%Y-%m-%d %H:%M') }} | 
+                        Updated: {{ child.updated_at.strftime('%Y-%m-%d %H:%M') }}
+                    </div>
+                    <div class="child-content">
+                        {{ child.content[:100] }}{% if child.content|length > 100 %}...{% endif %}
+                    </div>
+                </div>
+            {% endfor %}
+        {% endif %}
+    </div>
+</body>
+</html>    

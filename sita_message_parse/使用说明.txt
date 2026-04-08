@@ -1,0 +1,14 @@
+1、使用者电脑需要安装Redis，并需要启动Redis，正常运行；
+2、打开本地ds-file 解析程序，目前连本地模式（localhost，为了不产生脏数据，不能连159，不能连88）
+     连阿里云和本地104电脑都能测试（需要提前同步159航线表到对应测试服务器）
+3、配置文件 msgParseCfg.ini
+[Paths]
+save_directory = D:/guanhua/sita/tempDir    # sita 报文目录
+log_directory = C:/Users/Administrator/Desktop/报文解析本地测试/logs/ds/file     # ds-file运行后日志目录
+
+4、运行方式：运行Python脚本或者运行打包后的exe 文件；电脑需要安装好Python3 环境。
+
+5、使用方法：打开界面后粘贴报文到文本区域，点击“执行报文”按钮，会把文本报文，生成目标文件夹的报文内容。
+  然后ds-file 解析出报文。在日志解析标签界面，点击解析日志，查看解析后的sita rout id,然后拷贝这个值查询数据库。
+
+6、备注：目前只适配了sita的解析操作。（zhx功能类似，但目前没有完善）

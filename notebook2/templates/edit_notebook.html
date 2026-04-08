@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="el-card max-w-4xl mx-auto el-card-shadow">
+  <div class="el-card__header">
+    <h2 class="text-lg font-bold text-dark">编辑笔记本</h2>
+  </div>
+  <div class="el-card__body">
+    <form method="POST" action="{{ url_for('edit_notebook', id=notebook.id) }}">
+      <div class="mb-4">
+        <label class="block text-sm font-medium text-gray-700 mb-1">标题 <span class="text-danger">*</span></label>
+        <input type="text" name="title" class="el-input__inner w-full" placeholder="请输入笔记本标题" value="{{ notebook.title }}" required>
+      </div>
+      
+      <div class="mb-4">
+        <label class="block text-sm font-medium text-gray-700 mb-1">内容 <span class="text-danger">*</span></label>
+        <textarea name="content" rows="8" class="el-textarea__inner w-full" placeholder="请输入笔记本内容" required>{{ notebook.content }}</textarea>
+      </div>
+      
+      <div class="mb-4">
+        <label class="block text-sm font-medium text-gray-700 mb-1">父笔记本</label>
+        <select name="parent_id" class="el-input__inner w-full">
+          <option value="" {% if notebook.parent_id is none %}selected{% endif %}>无（顶级笔记本）</option>
+          {% for parent in parent_options %}
+          <option value="{{ parent.id }}" {% if notebook.parent_id == parent.id %}selected{% endif %}>{{ parent.title }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">纬度</label>
+          <input type="text" name="latitude" class="el-input__inner w-full" placeholder="例如: 39.9042" value="{{ notebook.latitude }}">
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">经度</label>
+          <input type="text" name="longitude" class="el-input__inner w-full" placeholder="例如: 116.4074" value="{{ notebook.longitude }}">
+        </div>
+      </div>
+      
+      <div class="flex justify-end space-x-3">
+        <a href="{{ url_for('view_notebook', id=notebook.id) }}" class="el-button el-button--default">取消</a>
+        <button type="submit" class="el-button el-button--primary">
+          <i class="fa fa-save mr-1"></i> 保存
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+{% endblock %}    

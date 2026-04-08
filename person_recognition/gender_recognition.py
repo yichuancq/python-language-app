@@ -1,0 +1,380 @@
+import tkinter as tk
+from tkinter import filedialog, messagebox, ttk
+import cv2
+import numpy as np
+from PIL import Image, ImageTk, ImageEnhance
+import os
+
+class WatermarkRemover:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("图片水印去除工具")
+        self.root.geometry("1000x700")
+        self.root.resizable(True, True)
+        
+        # 设置中文字体
+        self.style = ttk.Style()
+        self.style.configure(".", font=("SimHei", 10))
+        
+        # 初始化变量
+        self.original_img = None
+        self.processed_img = None
+        self.display_img = None
+        self.file_path = None
+        self.scale_factor = 1.0
+        self.watermark_area = None
+        
+        # 创建界面
+        self.create_widgets()
+        
+    def create_widgets(self):
+        # 创建顶部菜单
+        menubar = tk.Menu(self.root)
+        filemenu = tk.Menu(menubar, tearoff=0)
+        filemenu.add_command(label="打开", command=self.open_image, accelerator="Ctrl+O")
+        filemenu.add_command(label="保存", command=self.save_image, accelerator="Ctrl+S")
+        filemenu.add_separator()
+        filemenu.add_command(label="退出", command=self.root.quit, accelerator="Ctrl+Q")
+        menubar.add_cascade(label="文件", menu=filemenu)
+        
+        helpmenu = tk.Menu(menubar, tearoff=0)
+        helpmenu.add_command(label="使用说明", command=self.show_help)
+        helpmenu.add_separator()
+        helpmenu.add_command(label="关于", command=self.show_about)
+        menubar.add_cascade(label="帮助", menu=helpmenu)
+        
+        self.root.config(menu=menubar)
+        
+        # 创建快捷键
+        self.root.bind("<Control-o>", lambda event: self.open_image())
+        self.root.bind("<Control-s>", lambda event: self.save_image())
+        self.root.bind("<Control-q>", lambda event: self.root.quit())
+        
+        # 创建主框架
+        main_frame = ttk.Frame(self.root, padding="10")
+        main_frame.pack(fill=tk.BOTH, expand=True)
+        
+        # 创建左侧控制面板
+        control_frame = ttk.LabelFrame(main_frame, text="控制面板", padding="10")
+        control_frame.pack(side=tk.LEFT, fill=tk.Y, padx=(0, 10))
+        
+        # 文件操作按钮
+        ttk.Button(control_frame, text="打开图片", command=self.open_image).pack(fill=tk.X, pady=5)
+        ttk.Button(control_frame, text="保存处理后图片", command=self.save_image).pack(fill=tk.X, pady=5)
+        
+        # 处理区域选择
+        area_frame = ttk.LabelFrame(control_frame, text="水印区域选择", padding="10")
+        area_frame.pack(fill=tk.X, pady=10)
+        
+        ttk.Label(area_frame, text="右下区域比例:").pack(anchor=tk.W)
+        self.area_scale = ttk.Scale(area_frame, from_=0.1, to=0.5, orient=tk.HORIZONTAL, length=200, value=0.3)
+        self.area_scale.pack(fill=tk.X, pady=5)
+        self.area_value = tk.StringVar(value=f"{self.area_scale.get():.1f}")
+        ttk.Label(area_frame, textvariable=self.area_value).pack(anchor=tk.E)
+        self.area_scale.bind("<Motion>", lambda event: self.area_value.set(f"{self.area_scale.get():.1f}"))
+        self.area_scale.bind("<ButtonRelease-1>", self.update_watermark_preview)
+        
+        # 处理方法选择
+        method_frame = ttk.LabelFrame(control_frame, text="处理方法", padding="10")
+        method_frame.pack(fill=tk.X, pady=10)
+        
+        self.process_method = tk.StringVar(value="inpaint")
+        ttk.Radiobutton(method_frame, text="图像修复", variable=self.process_method, value="inpaint").pack(anchor=tk.W)
+        ttk.Radiobutton(method_frame, text="均值填充", variable=self.process_method, value="average").pack(anchor=tk.W)
+        ttk.Radiobutton(method_frame, text="模糊处理", variable=self.process_method, value="blur").pack(anchor=tk.W)
+        
+        # 处理参数
+        param_frame = ttk.LabelFrame(control_frame, text="处理参数", padding="10")
+        param_frame.pack(fill=tk.X, pady=10)
+        
+        ttk.Label(param_frame, text="处理强度:").pack(anchor=tk.W)
+        self.strength_scale = ttk.Scale(param_frame, from_=1, to=10, orient=tk.HORIZONTAL, length=200, value=5)
+        self.strength_scale.pack(fill=tk.X, pady=5)
+        self.strength_value = tk.StringVar(value=str(int(self.strength_scale.get())))
+        ttk.Label(param_frame, textvariable=self.strength_value).pack(anchor=tk.E)
+        self.strength_scale.bind("<Motion>", lambda event: self.strength_value.set(str(int(self.strength_scale.get()))))
+        
+        # 处理按钮
+        ttk.Button(control_frame, text="处理图片", command=self.process_image).pack(fill=tk.X, pady=20)
+        
+        # 创建右侧显示区域
+        display_frame = ttk.Frame(main_frame)
+        display_frame.pack(side=tk.RIGHT, fill=tk.BOTH, expand=True)
+        
+        # 创建原图和处理后图像的标签
+        view_frame = ttk.Frame(display_frame)
+        view_frame.pack(fill=tk.BOTH, expand=True)
+        
+        ttk.Label(view_frame, text="原图").grid(row=0, column=0, padx=5, pady=5)
+        ttk.Label(view_frame, text="处理后").grid(row=0, column=1, padx=5, pady=5)
+        
+        self.original_frame = ttk.LabelFrame(view_frame, text="原图", padding="5")
+        self.original_frame.grid(row=1, column=0, sticky="nsew", padx=5, pady=5)
+        
+        self.processed_frame = ttk.LabelFrame(view_frame, text="处理后", padding="5")
+        self.processed_frame.grid(row=1, column=1, sticky="nsew", padx=5, pady=5)
+        
+        view_frame.grid_columnconfigure(0, weight=1)
+        view_frame.grid_columnconfigure(1, weight=1)
+        view_frame.grid_rowconfigure(1, weight=1)
+        
+        # 创建滚动条
+        self.original_canvas = tk.Canvas(self.original_frame)
+        self.original_scrollbar_y = ttk.Scrollbar(self.original_frame, orient="vertical", command=self.original_canvas.yview)
+        self.original_scrollbar_x = ttk.Scrollbar(self.original_frame, orient="horizontal", command=self.original_canvas.xview)
+        self.original_canvas.configure(yscrollcommand=self.original_scrollbar_y.set, xscrollcommand=self.original_scrollbar_x.set)
+        
+        self.processed_canvas = tk.Canvas(self.processed_frame)
+        self.processed_scrollbar_y = ttk.Scrollbar(self.processed_frame, orient="vertical", command=self.processed_canvas.yview)
+        self.processed_scrollbar_x = ttk.Scrollbar(self.processed_frame, orient="horizontal", command=self.processed_canvas.xview)
+        self.processed_canvas.configure(yscrollcommand=self.processed_scrollbar_y.set, xscrollcommand=self.processed_scrollbar_x.set)
+        
+        # 放置滚动条和画布
+        self.original_scrollbar_y.pack(side="right", fill="y")
+        self.original_scrollbar_x.pack(side="bottom", fill="x")
+        self.original_canvas.pack(side="left", fill="both", expand=True)
+        
+        self.processed_scrollbar_y.pack(side="right", fill="y")
+        self.processed_scrollbar_x.pack(side="bottom", fill="x")
+        self.processed_canvas.pack(side="left", fill="both", expand=True)
+        
+        # 绑定鼠标滚轮事件
+        self.original_canvas.bind_all("<MouseWheel>", lambda event: self._on_mousewheel(event, self.original_canvas))
+        self.processed_canvas.bind_all("<MouseWheel>", lambda event: self._on_mousewheel(event, self.processed_canvas))
+        
+        # 创建状态栏
+        self.status_var = tk.StringVar(value="就绪")
+        self.status_bar = ttk.Label(self.root, textvariable=self.status_var, relief=tk.SUNKEN, anchor=tk.W)
+        self.status_bar.pack(side=tk.BOTTOM, fill=tk.X)
+        
+    def _on_mousewheel(self, event, canvas):
+        """处理鼠标滚轮事件"""
+        if event.delta > 0:
+            canvas.yview_scroll(-1, "units")
+        else:
+            canvas.yview_scroll(1, "units")
+    
+    def open_image(self, event=None):
+        """打开图片文件"""
+        file_path = filedialog.askopenfilename(
+            title="选择图片",
+            filetypes=[("图片文件", "*.png;*.jpg;*.jpeg;*.bmp;*.webp")]
+        )
+        
+        if file_path:
+            self.file_path = file_path
+            self.original_img = cv2.imread(file_path)
+            self.processed_img = self.original_img.copy()
+            self.update_display()
+            self.update_watermark_preview()
+            self.status_var.set(f"已加载图片: {os.path.basename(file_path)}")
+    
+    def update_watermark_preview(self, event=None):
+        """更新水印预览区域"""
+        if self.original_img is None:
+            return
+            
+        # 复制原图
+        preview_img = self.original_img.copy()
+        
+        # 计算水印区域
+        h, w = preview_img.shape[:2]
+        area_ratio = self.area_scale.get()
+        x1 = int(w * (1 - area_ratio))
+        y1 = int(h * (1 - area_ratio))
+        x2 = w
+        y2 = h
+        
+        # 存储水印区域
+        self.watermark_area = (x1, y1, x2, y2)
+        
+        # 在预览图上绘制水印区域
+        cv2.rectangle(preview_img, (x1, y1), (x2, y2), (0, 255, 0), 2)
+        
+        # 更新显示
+        self.display_img = preview_img
+        self.update_display()
+    
+    def process_image(self):
+        """处理图片，去除水印"""
+        if self.original_img is None or self.watermark_area is None:
+            messagebox.showwarning("警告", "请先打开图片并选择水印区域")
+            return
+            
+        # 获取水印区域
+        x1, y1, x2, y2 = self.watermark_area
+        
+        # 复制原图进行处理
+        processed = self.original_img.copy()
+        
+        # 获取处理方法和强度
+        method = self.process_method.get()
+        strength = int(self.strength_scale.get())
+        
+        # 根据选择的方法处理水印区域
+        if method == "inpaint":
+            # 创建掩码
+            mask = np.zeros(processed.shape[:2], dtype=np.uint8)
+            mask[y1:y2, x1:x2] = 255
+            
+            # 使用图像修复方法
+            processed = cv2.inpaint(processed, mask, strength, cv2.INPAINT_TELEA)
+            
+        elif method == "average":
+            # 计算水印区域周围的平均颜色
+            border_size = min(y2 - y1, x2 - x1) // 3
+            if border_size < 1:
+                border_size = 1
+                
+            # 获取周围区域
+            if y1 - border_size >= 0 and x1 - border_size >= 0:
+                surrounding = processed[y1-border_size:y2+border_size, x1-border_size:x2+border_size]
+                # 计算平均颜色
+                avg_color = np.mean(surrounding, axis=(0, 1))
+                # 填充水印区域
+                processed[y1:y2, x1:x2] = avg_color
+        
+        elif method == "blur":
+            # 使用模糊处理
+            kernel_size = (strength*2+1, strength*2+1)
+            processed[y1:y2, x1:x2] = cv2.GaussianBlur(processed[y1:y2, x1:x2], kernel_size, 0)
+        
+        # 更新处理后的图像
+        self.processed_img = processed
+        self.update_display()
+        self.status_var.set("图片处理完成")
+    
+    def update_display(self):
+        """更新显示区域"""
+        if self.original_img is None:
+            return
+            
+        # 计算适合显示的缩放比例
+        original_frame_width = self.original_frame.winfo_width() - 20
+        original_frame_height = self.original_frame.winfo_height() - 20
+        
+        if original_frame_width <= 0 or original_frame_height <= 0:
+            return
+            
+        h, w = self.original_img.shape[:2]
+        
+        # 计算缩放比例
+        scale_w = original_frame_width / w
+        scale_h = original_frame_height / h
+        self.scale_factor = min(scale_w, scale_h, 1.0)  # 确保不放大
+        
+        # 调整图像大小
+        original_display = cv2.resize(self.original_img, (int(w * self.scale_factor), int(h * self.scale_factor)))
+        processed_display = cv2.resize(self.processed_img, (int(w * self.scale_factor), int(h * self.scale_factor)))
+        
+        # 如果有预览图，也调整大小
+        if hasattr(self, 'display_img') and self.display_img is not None:
+            display_img = cv2.resize(self.display_img, (int(w * self.scale_factor), int(h * self.scale_factor)))
+            # 转换为RGB并显示
+            display_img_rgb = cv2.cvtColor(display_img, cv2.COLOR_BGR2RGB)
+            display_img_pil = Image.fromarray(display_img_rgb)
+            display_img_tk = ImageTk.PhotoImage(image=display_img_pil)
+            
+            # 更新原图显示
+            self.original_canvas.delete("all")
+            self.original_canvas.create_image(0, 0, anchor=tk.NW, image=display_img_tk)
+            self.original_canvas.image = display_img_tk
+            self.original_canvas.config(scrollregion=self.original_canvas.bbox("all"))
+        
+        # 转换为RGB
+        original_rgb = cv2.cvtColor(original_display, cv2.COLOR_BGR2RGB)
+        processed_rgb = cv2.cvtColor(processed_display, cv2.COLOR_BGR2RGB)
+        
+        # 转换为PIL格式
+        original_pil = Image.fromarray(original_rgb)
+        processed_pil = Image.fromarray(processed_rgb)
+        
+        # 转换为Tkinter可用的格式
+        original_tk = ImageTk.PhotoImage(image=original_pil)
+        processed_tk = ImageTk.PhotoImage(image=processed_pil)
+        
+        # 更新处理后图像显示
+        self.processed_canvas.delete("all")
+        self.processed_canvas.create_image(0, 0, anchor=tk.NW, image=processed_tk)
+        self.processed_canvas.image = processed_tk
+        self.processed_canvas.config(scrollregion=self.processed_canvas.bbox("all"))
+    
+    def save_image(self, event=None):
+        """保存处理后的图片"""
+        if self.processed_img is None:
+            messagebox.showwarning("警告", "没有处理后的图片可保存")
+            return
+            
+        # 获取保存路径
+        if self.file_path:
+            default_dir = os.path.dirname(self.file_path)
+            default_name = os.path.splitext(os.path.basename(self.file_path))[0] + "_removed"
+            default_ext = os.path.splitext(self.file_path)[1]
+        else:
+            default_dir = ""
+            default_name = "removed_watermark"
+            default_ext = ".png"
+            
+        save_path = filedialog.asksaveasfilename(
+            title="保存图片",
+            initialdir=default_dir,
+            initialfile=default_name,
+            defaultextension=default_ext,
+            filetypes=[("PNG", "*.png"), ("JPEG", "*.jpg;*.jpeg"), ("BMP", "*.bmp"), ("WebP", "*.webp")]
+        )
+        
+        if save_path:
+            try:
+                # 保存图片
+                cv2.imwrite(save_path, self.processed_img)
+                self.status_var.set(f"图片已保存至: {save_path}")
+                messagebox.showinfo("成功", f"图片已成功保存至:\n{save_path}")
+            except Exception as e:
+                self.status_var.set(f"保存失败: {str(e)}")
+                messagebox.showerror("错误", f"保存图片时出错:\n{str(e)}")
+    
+    def show_help(self):
+        """显示帮助信息"""
+        help_text = """图片水印去除工具使用说明：
+
+1. 打开图片：点击"打开图片"按钮或使用快捷键Ctrl+O选择要处理的图片
+2. 选择水印区域：使用"右下区域比例"滑块调整需要处理的右下角区域大小
+3. 选择处理方法：
+   - 图像修复：使用图像修复算法填充水印区域
+   - 均值填充：使用水印区域周围的颜色平均值填充
+   - 模糊处理：对水印区域进行模糊处理
+4. 调整处理强度：根据水印的复杂程度调整处理强度
+5. 处理图片：点击"处理图片"按钮开始去除水印
+6. 保存图片：点击"保存处理后图片"按钮或使用快捷键Ctrl+S保存处理后的图片
+
+快捷键：
+- Ctrl+O：打开图片
+- Ctrl+S：保存图片
+- Ctrl+Q：退出程序
+"""
+        messagebox.showinfo("使用说明", help_text)
+    
+    def show_about(self):
+        """显示关于信息"""
+        about_text = """图片水印去除工具 v1.0
+        
+这是一个简单的图片水印去除工具，
+专注于处理图片右下角的水印。
+
+支持的图片格式：PNG, JPG, BMP, WebP
+
+© 2025 图片处理工具开发组
+"""
+        messagebox.showinfo("关于", about_text)
+
+def main():
+    root = tk.Tk()
+    app = WatermarkRemover(root)
+    
+    # 窗口大小变化时更新显示
+    root.bind("<Configure>", lambda event: app.update_display() if event.widget == root else None)
+    
+    root.mainloop()
+
+if __name__ == "__main__":
+    main()    

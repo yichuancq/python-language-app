@@ -1,0 +1,201 @@
+// Python 代码流程图: huffman_coding.py
+digraph {
+	dpi=300 rankdir=TB size="16,16"
+	graph [concentrate=false]
+	graph [nodesep=0.8 ranksep=1.2]
+	edge [fontsize=12 penwidth=1.2]
+	node [fontsize=14 height=0.6 width=1.5]
+	graph [fontname=SimHei]
+	node [color=lightblue fontname=SimHei shape=box style=filled]
+	edge [fontname=SimHei]
+	0 [label="开始" color=lightblue shape=ellipse style=filled]
+	1 [label=Import color=lightblue shape=box style=filled]
+	0 -> 1 [label=""]
+	2 [label=ImportFrom color=lightblue shape=box style=filled]
+	0 -> 2 [label=""]
+	3 [label=ClassDef color=lightblue shape=box style=filled]
+	0 -> 3 [label=""]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		6 [label="赋值: frequency = Counter(data)" color=lightblue shape=box style=filled]
+	}
+	5 -> 6 [label=""]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		7 [label="赋值: heap = []" color=lightblue shape=box style=filled]
+	}
+	5 -> 7 [label=""]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		8 [label="for Tuple in frequency.items():" color=lightblue shape=diamond style=filled]
+	}
+	5 -> 8 [label=""]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		10 [label="赋值: node = HuffmanNode(char, freq)" color=lightblue shape=box style=filled]
+	}
+	8 -> 10 [label="循环"]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		11 [label="表达式: heapq.heappush(heap, node)" color=lightblue shape=box style=filled]
+	}
+	8 -> 11 [label=""]
+	subgraph cluster_9 {
+		color=lightblue label="循环体" penwidth=1 style=filled
+		node [color=white shape=box style=filled]
+	}
+	11 -> 8 [label="继续"]
+	12 [label="" shape=point]
+	8 -> 12 [label="结束"]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		13 [label="while: len(heap) Gt 1" color=lightblue shape=diamond style=filled]
+	}
+	5 -> 13 [label=""]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		15 [label="赋值: left = heapq.heappop(heap)" color=lightblue shape=box style=filled]
+	}
+	13 -> 15 [label="是"]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		16 [label="赋值: right = heapq.heappop(heap)" color=lightblue shape=box style=filled]
+	}
+	13 -> 16 [label=""]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		17 [label="赋值: merged = HuffmanNode(Constant, left.freq Add right.freq)" color=lightblue shape=box style=filled]
+	}
+	13 -> 17 [label=""]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		18 [label="赋值: merged.left = left" color=lightblue shape=box style=filled]
+	}
+	13 -> 18 [label=""]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		19 [label="赋值: merged.right = right" color=lightblue shape=box style=filled]
+	}
+	13 -> 19 [label=""]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		20 [label="表达式: heapq.heappush(heap, merged)" color=lightblue shape=box style=filled]
+	}
+	13 -> 20 [label=""]
+	subgraph cluster_14 {
+		color=lightblue label="循环体" penwidth=1 style=filled
+		node [color=white shape=box style=filled]
+	}
+	20 -> 13 [label="继续"]
+	21 [label="" shape=point]
+	13 -> 21 [label="否"]
+	subgraph cluster_4 {
+		color=white label="" penwidth=1 style=filled
+		22 [label="返回: Subscript" color=lightblue shape=box style=filled]
+	}
+	5 -> 22 [label=""]
+	22 -> 23
+	subgraph cluster_4 {
+		color=lightyellow label="函数: build_huffman_tree()" penwidth=2 style=filled
+		node [color=white shape=box style=filled]
+		5 [label="函数入口" shape=ellipse]
+		23 [label="函数出口" shape=ellipse]
+	}
+	subgraph cluster_24 {
+		color=white label="" penwidth=1 style=filled
+		26 [label="if: root Is Constant" color=lightblue shape=diamond style=filled]
+	}
+	25 -> 26 [label=""]
+	subgraph cluster_24 {
+		color=white label="" penwidth=1 style=filled
+		27 [label="返回: None" color=lightblue shape=box style=filled]
+	}
+	26 -> 27 [label="是"]
+	subgraph cluster_24 {
+		color=white label="" penwidth=1 style=filled
+		28 [label="if: root.char IsNot Constant" color=lightblue shape=diamond style=filled]
+	}
+	25 -> 28 [label=""]
+	subgraph cluster_24 {
+		color=white label="" penwidth=1 style=filled
+		30 [label="赋值: Subscript = current_code" color=lightblue shape=box style=filled]
+	}
+	28 -> 30 [label="是"]
+	subgraph cluster_24 {
+		color=white label="" penwidth=1 style=filled
+		31 [label="返回: None" color=lightblue shape=box style=filled]
+	}
+	28 -> 31 [label=""]
+	subgraph cluster_29 {
+		color=lightgreen label="if分支" penwidth=1 style=filled
+		node [color=white shape=box style=filled]
+	}
+	subgraph cluster_24 {
+		color=white label="" penwidth=1 style=filled
+		32 [label="表达式: generate_huffman_codes(root.left, current_code Add \"0\", huffman_codes)" color=lightblue shape=box style=filled]
+	}
+	25 -> 32 [label=""]
+	subgraph cluster_24 {
+		color=white label="" penwidth=1 style=filled
+		33 [label="表达式: generate_huffman_codes(root.right, current_code Add \"1\", huffman_codes)" color=lightblue shape=box style=filled]
+	}
+	25 -> 33 [label=""]
+	33 -> 34
+	subgraph cluster_24 {
+		color=lightyellow label="函数: generate_huffman_codes()" penwidth=2 style=filled
+		node [color=white shape=box style=filled]
+		25 [label="函数入口" shape=ellipse]
+		34 [label="函数出口" shape=ellipse]
+	}
+	subgraph cluster_35 {
+		color=white label="" penwidth=1 style=filled
+		37 [label="if: len(data) Eq 0" color=lightblue shape=diamond style=filled]
+	}
+	36 -> 37 [label=""]
+	subgraph cluster_35 {
+		color=white label="" penwidth=1 style=filled
+		38 [label="返回: Tuple" color=lightblue shape=box style=filled]
+	}
+	37 -> 38 [label="是"]
+	subgraph cluster_35 {
+		color=white label="" penwidth=1 style=filled
+		39 [label="赋值: root = build_huffman_tree(data)" color=lightblue shape=box style=filled]
+	}
+	36 -> 39 [label=""]
+	subgraph cluster_35 {
+		color=white label="" penwidth=1 style=filled
+		40 [label="赋值: huffman_codes = {}" color=lightblue shape=box style=filled]
+	}
+	36 -> 40 [label=""]
+	subgraph cluster_35 {
+		color=white label="" penwidth=1 style=filled
+		41 [label="表达式: generate_huffman_codes(root, \"\", huffman_codes)" color=lightblue shape=box style=filled]
+	}
+	36 -> 41 [label=""]
+	subgraph cluster_35 {
+		color=white label="" penwidth=1 style=filled
+		42 [label="返回: Tuple" color=lightblue shape=box style=filled]
+	}
+	36 -> 42 [label=""]
+	42 -> 43
+	subgraph cluster_35 {
+		color=lightyellow label="函数: huffman_encoding()" penwidth=2 style=filled
+		node [color=white shape=box style=filled]
+		36 [label="函数入口" shape=ellipse]
+		43 [label="函数出口" shape=ellipse]
+	}
+	44 [label="赋值: input_text = input(\"请输入一段全小写字母的文章\")" color=lightblue shape=box style=filled]
+	0 -> 44 [label=""]
+	45 [label="赋值: Tuple = huffman_encoding(input_text)" color=lightblue shape=box style=filled]
+	0 -> 45 [label=""]
+	46 [label="for Tuple in huffman_codes.items():" color=lightblue shape=diamond style=filled]
+	0 -> 46 [label=""]
+	47 [label="表达式: print(JoinedStr)" color=lightblue shape=box style=filled]
+	46 -> 47 [label="循环"]
+	47 -> 46 [label="继续"]
+	48 [label="" shape=point]
+	46 -> 48 [label="结束"]
+	49 [label="结束" color=lightblue shape=ellipse style=filled]
+	0 -> 49 [label=""]
+	48 -> 49
+}

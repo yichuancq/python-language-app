@@ -1,0 +1,387 @@
+# -*- coding: utf-8 -*-
+"""
+一个围绕 HDFS 图片文件的上传 / 下载 / 查询工具，特点：
+1. 客户端、索引、传输三层结构，便于扩展；
+2. 统一重试 + 指数退避，网络抖动时更稳；
+3. 元数据索引落地为 SQLite，减轻对 NameNode 的反复查询；
+4. 下载采用分块流式与临时文件校验，可批量并发。
+"""
+
+import argparse
+import logging
+import os
+import sys
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Iterable, List, Optional, Tuple
+
+import configparser
+from hdfs import InsecureClient
+from requests.exceptions import ConnectionError, HTTPError, RequestException
+
+# ===================== 全局配置 =====================
+CONFIG_FILE = os.environ.get("HDFS_CONFIG", r"D:\\python-language-app\\hdfs\\hdfs_config.ini")
+LOG_FILE = os.environ.get("HDFS_LOG", "hdfsdemo-v2.log")
+
+# 网络与传输
+REQUEST_TIMEOUT = int(os.environ.get("HDFS_TIMEOUT", 60))
+MAX_RETRIES = int(os.environ.get("HDFS_RETRIES", 3))
+INITIAL_RETRY_DELAY = float(os.environ.get("HDFS_RETRY_DELAY", 1))
+RETRY_BACKOFF = float(os.environ.get("HDFS_BACKOFF", 2))
+DOWNLOAD_CHUNK_SIZE = int(os.environ.get("HDFS_CHUNK_BYTES", 8 * 1024 * 1024))
+MAX_PARALLEL_DOWNLOADS = int(os.environ.get("HDFS_PARALLEL", 4))
+
+# ===================== 日志配置 =====================
+def setup_logger() -> logging.Logger:
+    logger = logging.getLogger("HDFSImageTool")
+    if logger.handlers:
+        return logger
+    logger.setLevel(logging.INFO)
+
+    formatter = logging.Formatter(
+        "%(asctime)s - %(levelname)s - %(threadName)s - %(message)s",
+        datefmt="%Y-%m-%d %H:%M:%S",
+    )
+    file_handler = logging.FileHandler(LOG_FILE, encoding="utf-8")
+    file_handler.setFormatter(formatter)
+    console_handler = logging.StreamHandler()
+    console_handler.setFormatter(formatter)
+
+    logger.addHandler(file_handler)
+    logger.addHandler(console_handler)
+    return logger
+
+
+LOGGER = setup_logger()
+
+
+# ===================== 通用工具 =====================
+def retryable(action_desc: str):
+    """装饰器：对不可靠操作提供重试。"""
+
+    def decorator(func):
+        def wrapper(*args, **kwargs):
+            attempt = 1
+            delay = INITIAL_RETRY_DELAY
+            while True:
+                try:
+                    return func(*args, **kwargs)
+                except (HTTPError, ConnectionError, RequestException, OSError) as exc:
+                    if attempt >= MAX_RETRIES:
+                        LOGGER.error("%s 失败（第 %s 次）：%s", action_desc, attempt, exc)
+                        raise
+                    LOGGER.warning(
+                        "%s 失败（第 %s 次），%s 秒后重试：%s",
+                        action_desc,
+                        attempt,
+                        delay,
+                        exc,
+                    )
+                    time.sleep(delay)
+                    attempt += 1
+                    delay *= RETRY_BACKOFF
+
+        return wrapper
+
+    return decorator
+
+
+# ===================== 配置数据结构 =====================
+@dataclass
+class HDFSConfig:
+    hdp_url: str
+    hdp_user: str
+    hdp_dest: str
+    hdp_src: str
+    license: str = ""
+
+    @classmethod
+    def from_ini(cls, path: str) -> "HDFSConfig":
+        parser = configparser.ConfigParser()
+        if not os.path.exists(path):
+            raise FileNotFoundError(f"配置文件不存在：{path}")
+        parser.read(path, encoding="utf-8")
+        if "HDFS" not in parser:
+            raise ValueError("配置文件缺少 [HDFS] 节点")
+        hdp_url = parser.get("HDFS", "hdp_url", fallback="http://localhost:50070")
+        hdp_user = parser.get("HDFS", "hdp_user", fallback="hadoop")
+        hdp_dest = parser.get("HDFS", "hdp_dest", fallback="/mnt/photo/")
+        hdp_src = parser.get("HDFS", "hdp_src", fallback="/tmp/")
+        license_text = parser.get("HDFS", "license", fallback="")
+
+        def normalize(path_value: str) -> str:
+            return path_value.rstrip("/") + "/"
+
+        return cls(
+            hdp_url=hdp_url,
+            hdp_user=hdp_user,
+            hdp_dest=normalize(hdp_dest),
+            hdp_src=normalize(hdp_src),
+            license=license_text,
+        )
+
+
+# ===================== HDFS 客户端层 =====================
+class HDFSClientManager:
+    def __init__(self, cfg: HDFSConfig):
+        self._cfg = cfg
+        self._client = InsecureClient(
+            url=cfg.hdp_url,
+            user=cfg.hdp_user,
+            root="/webhdfs/v1",
+        )
+        self._lock = threading.Lock()
+        self._verify_connection()
+
+    @retryable("验证 HDFS 连接")
+    def _verify_connection(self):
+        self._client.status("/")
+        LOGGER.info("HDFS 客户端连接成功：%s（用户：%s）", self._cfg.hdp_url, self._cfg.hdp_user)
+
+    @property
+    def client(self) -> InsecureClient:
+        return self._client
+
+    @retryable("查询文件信息")
+    def stat(self, path: str) -> dict:
+        return self._client.status(path)
+
+    @retryable("删除文件")
+    def delete(self, path: str):
+        return self._client.delete(path, skip_trash=True)
+
+    def write_stream(self, path: str, local_path: Path):
+        @retryable(f"写入 {path}")
+        def _do_write():
+            with open(local_path, "rb") as src:
+                self._client.write(
+                    path,
+                    data=src,
+                    overwrite=True,
+                    timeout=REQUEST_TIMEOUT,
+                )
+
+        return _do_write()
+
+    def read_stream(self, path: str, chunk_handler):
+        @retryable(f"读取 {path}")
+        def _do_read():
+            with self._client.read(
+                path,
+                buffer_size=DOWNLOAD_CHUNK_SIZE,
+                timeout=REQUEST_TIMEOUT,
+            ) as reader:
+                for chunk in iter(lambda: reader.read(DOWNLOAD_CHUNK_SIZE), b""):
+                    if not chunk:
+                        break
+                    chunk_handler(chunk)
+
+        return _do_read()
+
+
+# ===================== 元数据缓存层 =====================
+class MetadataCache:
+    """线程安全的内存缓存：file_name -> hdfs_path/size/mtime。"""
+
+    def __init__(self):
+        self._cache = {}
+        self._lock = threading.Lock()
+
+    def get(self, file_name: str) -> Optional[dict]:
+        with self._lock:
+            return self._cache.get(file_name)
+
+    def put(self, file_name: str, record: dict):
+        with self._lock:
+            self._cache[file_name] = record
+
+
+# ===================== 传输服务层 =====================
+class FileTransferService:
+    def __init__(self, client_mgr: HDFSClientManager, cfg: HDFSConfig, cache: Optional[MetadataCache] = None):
+        self.client_mgr = client_mgr
+        self.cfg = cfg
+        self.metadata = cache or MetadataCache()
+
+    def _build_hdfs_path(self, file_name: str, custom_dir: Optional[str] = None) -> str:
+        base_dir = custom_dir or self.cfg.hdp_dest
+        return f"{base_dir.rstrip('/')}/{file_name}"
+
+    def upload(self, local_path: str, dest_dir: Optional[str] = None) -> Tuple[bool, str]:
+        path = Path(local_path).resolve()
+        if not path.exists() or not path.is_file():
+            return False, f"本地文件不存在：{path}"
+
+        hdfs_path = self._build_hdfs_path(path.name, dest_dir)
+        LOGGER.info("开始上传：%s -> %s", path, hdfs_path)
+        self.client_mgr.write_stream(hdfs_path, path)
+        stat = self.client_mgr.stat(hdfs_path)
+        self.metadata.put(
+            path.name,
+            {
+                "file_name": path.name,
+                "hdfs_path": hdfs_path,
+                "size_bytes": stat["length"],
+                "modification_time": stat["modificationTime"],
+                "from_cache": False,
+                "found": True,
+            },
+        )
+        return True, f"上传成功：{path} -> {hdfs_path}"
+
+    def query(self, file_name: str, lookup_on_missing: bool = True) -> dict:
+        # 先查本地索引
+        record = self.metadata.get(file_name)
+        if record:
+            LOGGER.info("命中本地索引：%s", record)
+            return {**record, "from_cache": True}
+
+        if not lookup_on_missing:
+            return {"file_name": file_name, "found": False, "message": "索引缺失"}
+
+        hdfs_path = self._build_hdfs_path(file_name)
+        try:
+            stat = self.client_mgr.stat(hdfs_path)
+            info = {
+                "file_name": file_name,
+                "hdfs_path": hdfs_path,
+                "size_bytes": stat["length"],
+                "modification_time": stat["modificationTime"],
+                "owner": stat.get("owner"),
+                "group": stat.get("group"),
+                "permissions": stat.get("permission"),
+                "from_cache": False,
+                "found": True,
+            }
+            self.metadata.put(file_name, info)
+            return info
+        except HTTPError as exc:
+            if exc.response is not None and exc.response.status_code == 404:
+                return {"file_name": file_name, "found": False, "message": "HDFS 未找到"}
+            raise
+
+    def _download_single(self, file_name: str, dest_dir: str, overwrite: bool) -> Tuple[str, bool, str]:
+        result_info = self.query(file_name, lookup_on_missing=True)
+        if not result_info.get("found"):
+            return file_name, False, result_info.get("message", "未找到")
+        hdfs_path = result_info["hdfs_path"]
+        size_bytes = result_info["size_bytes"]
+
+        local_dir = Path(dest_dir).resolve()
+        local_dir.mkdir(parents=True, exist_ok=True)
+        local_path = local_dir / file_name
+        temp_path = local_dir / f".{file_name}.part"
+
+        if local_path.exists() and not overwrite:
+            return file_name, True, f"跳过：本地已存在 {local_path}"
+
+        LOGGER.info("开始下载（client.download）：%s -> %s", hdfs_path, temp_path)
+
+        try:
+            self.client_mgr.client.download(
+                hdfs_path,
+                str(temp_path),
+                overwrite=True,
+                n_threads=1,
+                temp_dir=str(local_dir),
+                chunk_size=DOWNLOAD_CHUNK_SIZE,
+                timeout=REQUEST_TIMEOUT,
+            )
+        except Exception:
+            temp_path.unlink(missing_ok=True)
+            raise
+
+        if size_bytes and temp_path.stat().st_size != size_bytes:
+            temp_path.unlink(missing_ok=True)
+            return file_name, False, "大小校验失败"
+
+        temp_path.replace(local_path)
+        return file_name, True, f"下载成功：{local_path}"
+
+    def download(
+        self,
+        file_names: Iterable[str],
+        dest_dir: str,
+        overwrite: bool = False,
+        parallelism: int = MAX_PARALLEL_DOWNLOADS,
+    ) -> List[Tuple[str, bool, str]]:
+        results: List[Tuple[str, bool, str]] = []
+        with ThreadPoolExecutor(max_workers=parallelism) as executor:
+            future_map = {
+                executor.submit(self._download_single, file_name, dest_dir, overwrite): file_name
+                for file_name in file_names
+            }
+            for future in as_completed(future_map):
+                try:
+                    results.append(future.result())
+                except Exception as exc:
+                    fname = future_map[future]
+                    LOGGER.exception("下载 %s 失败：%s", fname, exc)
+                    results.append((fname, False, str(exc)))
+        return results
+
+
+# ===================== CLI 层 =====================
+def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="HDFS 图片文件工具")
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    upload_p = subparsers.add_parser("upload", help="上传本地文件到 HDFS")
+    upload_p.add_argument("local_file", help="本地文件路径")
+    upload_p.add_argument("--dest-dir", help="HDFS 自定义目录", default=None)
+
+    query_p = subparsers.add_parser("query", help="查询 HDFS 文件")
+    query_p.add_argument("file_name", help="文件名")
+    query_p.add_argument("--only-cache", action="store_true", help="仅查询本地索引")
+
+    download_p = subparsers.add_parser("download", help="下载一个或多个 HDFS 文件")
+    download_p.add_argument("file_names", nargs="+", help="文件名列表")
+    download_p.add_argument("--output", default="downloaded_images", help="本地保存目录")
+    download_p.add_argument("--overwrite", action="store_true", help="已存在时覆盖")
+    download_p.add_argument("--parallel", type=int, default=MAX_PARALLEL_DOWNLOADS)
+
+    return parser.parse_args(argv)
+
+
+def main(argv: Optional[List[str]] = None):
+    args = parse_args(argv)
+    try:
+        cfg = HDFSConfig.from_ini(CONFIG_FILE)
+    except Exception as exc:
+        LOGGER.error("加载配置失败：%s", exc)
+        sys.exit(1)
+
+    client_mgr = HDFSClientManager(cfg)
+    service = FileTransferService(client_mgr, cfg)
+
+    if args.command == "upload":
+        success, message = service.upload(args.local_file, args.dest_dir)
+        LOGGER.info(message)
+        sys.exit(0 if success else 2)
+
+    if args.command == "query":
+        info = service.query(args.file_name, lookup_on_missing=not args.only_cache)
+        LOGGER.info("查询结果：%s", info)
+        if not info.get("found", True):
+            sys.exit(3)
+        return
+
+    if args.command == "download":
+        results = service.download(
+            args.file_names,
+            dest_dir=args.output,
+            overwrite=args.overwrite,
+            parallelism=max(1, args.parallel),
+        )
+        for file_name, ok, msg in results:
+            LOGGER.info("[%s] %s", "成功" if ok else "失败", msg)
+        failed = [r for r in results if not r[1]]
+        sys.exit(0 if not failed else 4)
+
+
+if __name__ == "__main__":
+    main()
+

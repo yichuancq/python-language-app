@@ -1,0 +1,13 @@
+{
+  "health": 3796,
+  "score": 193600,
+  "level": 194,
+  "medals": 20,
+  "unlocked_weapons": [
+    "homing_missile",
+    "laser",
+    "particle_wave",
+    "shotgun"
+  ],
+  "active_weapon": "laser"
+}

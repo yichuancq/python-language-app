@@ -1,0 +1,4 @@
+2025-06-01 21:06:41,662 - 开始同步 - 源目录: D:\source\sitaBackup, 目标目录: D:\guanhua\sita\tempDir
+2025-06-01 21:06:41,673 - 处理目录: D:\source\sitaBackup\20250412
+2025-06-01 21:06:41,682 - 目标文件已存在，跳过同步: D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 5177 字节, 修改时间: 2025-04-12 23:55:28.948904
+2025-06-01 21:06:41,682 - 目录 D:\source\sitaBackup\20250412 未完全处理，等待下一次同步

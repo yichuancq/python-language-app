@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Notebooks</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .header { display: flex; justify-content: space-between; align-items: center; }
+        input, button { width: 100%; padding: 10px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Search Notebooks</h2>
+            <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+        </div>
+        
+        <form action="{{ url_for('search_notebook') }}" method="post">
+            <input type="text" name="query" placeholder="Search by title or content" required>
+            <button type="submit">Search</button>
+        </form>
+    </div>
+</body>
+</html>    

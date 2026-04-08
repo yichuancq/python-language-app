@@ -1,0 +1,16 @@
+2026-04-07 03:40:23,890 - WARNING - 警告: 无法找到VLC库，请确保已安装VLC
+2026-04-07 03:40:23,893 - INFO - 网络收音机应用程序启动
+2026-04-07 03:40:24,038 - ERROR - 无法创建VLC播放器实例，VLC未正确初始化
+2026-04-07 03:40:26,135 - INFO - 从文件加载了 3 个收藏电台
+2026-04-07 03:40:27,077 - INFO - 找到配置文件: radioCfg.txt
+2026-04-07 03:40:27,093 - INFO - 从配置文件加载了 200 个电台
+2026-04-07 03:40:27,123 - INFO - 成功保存 200 个电台到配置文件
+2026-04-07 03:40:40,773 - ERROR - 加载图像失败: https://icecast.walmradio.com:8443/walm.jpg, 错误: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-04-07 03:40:40,848 - WARNING - 使用默认图像
+2026-04-07 03:40:45,643 - ERROR - 加载图像失败: https://radiusfm.by/favicon.ico, 错误: HTTP错误 403
+2026-04-07 03:40:45,656 - WARNING - 使用默认图像
+2026-04-07 03:40:51,462 - ERROR - 加载图像失败: https://icecast.walmradio.com:8443/jazz.jpg, 错误: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-04-07 03:40:51,495 - WARNING - 使用默认图像
+2026-04-07 03:40:59,810 - ERROR - 加载图像失败: https://www.europe1.fr/build/e1/images/favicon-120x120.png, 错误: HTTP错误 403
+2026-04-07 03:40:59,869 - WARNING - 使用默认图像
+2026-04-07 03:41:03,683 - INFO - 网络收音机应用程序关闭

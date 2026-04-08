@@ -1,0 +1,985 @@
+2025-06-01 15:46:24,942 - INFO - 开始搜索: 正则表达式='AQ1168.*1552', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:46:24,976 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 82563, 内容: AQ1168/31MAY25.B1552.Y189.02/05
+2025-06-01 15:46:24,978 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 89511, 内容: AQ1168/31MAY25.B1552.Y189.03/05
+2025-06-01 15:46:24,982 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:46:35,688 - INFO - 开始搜索: 正则表达式='CZ302.*B20AA', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:46:35,724 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:46:38,896 - INFO - 开始搜索: 正则表达式='CZ0302.*B20AA', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:46:38,916 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 36159, 内容: CZ0302/30MAY25.B20AA.J28Y269.04/13
+2025-06-01 15:46:38,930 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:47:19,174 - INFO - 开始搜索: 正则表达式='9C6105.*8347', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:47:19,211 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:47:23,750 - INFO - 开始搜索: 正则表达式='9C6105.*8347', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:47:23,783 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:47:24,095 - INFO - 开始搜索: 正则表达式='9C6105.*8347', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:47:24,126 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:47:24,464 - INFO - 开始搜索: 正则表达式='9C6105.*8347', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:47:24,496 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:47:33,382 - INFO - 开始搜索: 正则表达式='9C6105.*8347', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:47:33,413 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:47:33,584 - INFO - 开始搜索: 正则表达式='9C6105.*8347', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:47:33,618 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:47:33,781 - INFO - 开始搜索: 正则表达式='9C6105.*8347', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:47:33,812 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:47:33,990 - INFO - 开始搜索: 正则表达式='9C6105.*8347', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:47:34,024 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:47:46,177 - INFO - 开始搜索: 正则表达式='9C6605.*8347', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:47:46,207 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:47:59,710 - INFO - 开始搜索: 正则表达式='9C7007.*8591', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:47:59,741 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:00,159 - INFO - 开始搜索: 正则表达式='9C7007.*8591', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:00,190 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:00,375 - INFO - 开始搜索: 正则表达式='9C7007.*8591', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:00,405 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:00,599 - INFO - 开始搜索: 正则表达式='9C7007.*8591', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:00,629 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:00,798 - INFO - 开始搜索: 正则表达式='9C7007.*8591', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:00,828 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:01,014 - INFO - 开始搜索: 正则表达式='9C7007.*8591', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:01,044 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:12,397 - INFO - 开始搜索: 正则表达式='9C7419.*1027', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:12,435 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:48:12,927 - INFO - 开始搜索: 正则表达式='9C7419.*1027', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:12,957 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:21,032 - INFO - 开始搜索: 正则表达式='AK113.*9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:21,063 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:21,503 - INFO - 开始搜索: 正则表达式='AK113.*9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:21,534 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:21,725 - INFO - 开始搜索: 正则表达式='AK113.*9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:21,756 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:33,366 - INFO - 开始搜索: 正则表达式='AK0113.*9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:33,398 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:34,181 - INFO - 开始搜索: 正则表达式='AK0113.*9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:34,211 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:46,991 - INFO - 开始搜索: 正则表达式='AK0113.*9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:47,025 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:47,342 - INFO - 开始搜索: 正则表达式='AK0113.*9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:47,375 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:49,879 - INFO - 开始搜索: 正则表达式='AK00113.*9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:49,909 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:50,110 - INFO - 开始搜索: 正则表达式='AK00113.*9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:50,142 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:54,750 - INFO - 开始搜索: 正则表达式='AK13.*9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:54,780 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:48:58,366 - INFO - 开始搜索: 正则表达式='.*9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:48:58,556 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.19 秒
+2025-06-01 15:49:00,805 - ERROR - 搜索过程中发生错误: nothing to repeat at position 0
+2025-06-01 15:49:03,606 - INFO - 开始搜索: 正则表达式='9MRAK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:03,637 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:06,014 - INFO - 开始搜索: 正则表达式='9MR', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:06,045 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:07,517 - INFO - 开始搜索: 正则表达式='9M', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:07,537 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 675, 内容: CZ6263/30.B309M.J4W24Y138.3/6/0
+2025-06-01 15:49:07,542 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 1342, 内容: AKE28189MU/BY AKE30361MU/BJ
+2025-06-01 15:49:07,548 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 2249, 内容: -23P/PMC47859MU/SHA/1075/C2/AAA
+2025-06-01 15:49:07,555 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 4179, 内容: AKE28189MU/BY AKE30361MU/BJ
+2025-06-01 15:49:07,562 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 4240, 内容: AKE41203MU/BY AKE42619MU/BY AKE43164MU/BY
+2025-06-01 15:49:07,569 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 5711, 内容: BJ IN 41R/AKE42079MU
+2025-06-01 15:49:07,576 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 6093, 内容: MH376/30.9MMXA.J12Y162.2/5
+2025-06-01 15:49:07,584 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 9742, 内容: -22P/PMC43239MU/CAN/330/M3-23P/PMC41721MU/CAN/450/M3
+2025-06-01 15:49:07,592 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 9750, 内容: AKE28055MU/BY AKE42828MU/BJ AKE42929MU/BY
+2025-06-01 15:49:07,593 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 10467, 内容: -22P/PMC43239MU/CAN/330/M3-23P/PMC41721MU/CAN/450/M3
+2025-06-01 15:49:07,604 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 10475, 内容: AKE28055MU/BY AKE42828MU/BJ AKE42929MU/BY
+2025-06-01 15:49:07,615 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 14567, 内容: -24P/PMC44059MU/SHA/1230/C1/AAA
+2025-06-01 15:49:07,616 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 14569, 内容: -32P/PAG21049MU/SHA/3050/C0/PER
+2025-06-01 15:49:07,627 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 17273, 内容: AKE40790MU/BJ AKE41494MU/BY AKE41819MU/BY
+2025-06-01 15:49:07,641 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 22515, 内容: MH377/30.9MMXA.J12Y162.2/5
+2025-06-01 15:49:07,643 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 22576, 内容: MH377/30.9MMXA
+2025-06-01 15:49:07,644 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 24671, 内容: CZ3602/30.B309M.J4W24Y138.2/6/0
+2025-06-01 15:49:07,658 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25886, 内容: -12P/PMC47859MU/CAN/285/M3-21P/PMC43808MU/CAN/355/M3
+2025-06-01 15:49:07,672 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25889, 内容: -32P/PMC46829MU/CAN/450/M3-34L/AKE26681MU/CAN/330/C2
+2025-06-01 15:49:07,673 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 26894, 内容: -32P/PMC44351MU/CAN/385/M3-33P/PAG21579MU/CAN/315/M3
+2025-06-01 15:49:07,686 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 27014, 内容: -41P/PMC43169MU/SHA/1425/C1-43L/AKE29799MU/SHA/450/C2
+2025-06-01 15:49:07,687 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 27015, 内容: -43R/AKE42832MU/SHA/430/C2-44L/AKE20539MU/SHA/510/C1
+2025-06-01 15:49:07,688 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 27411, 内容: -12P/PMC47859MU/CAN/285/M3-21P/PMC43808MU/CAN/355/M3
+2025-06-01 15:49:07,701 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 27414, 内容: -32P/PMC46829MU/CAN/450/M3-34L/AKE26681MU/CAN/330/C2
+2025-06-01 15:49:07,702 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 28284, 内容: -32P/PMC44351MU/CAN/385/M3-33P/PAG21579MU/CAN/315/M3
+2025-06-01 15:49:07,702 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 30170, 内容: BY/AKE42929MU
+2025-06-01 15:49:07,717 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 37348, 内容: CZ8070/29MAY25.B1168.J28W28Y220.04/14
+2025-06-01 15:49:07,730 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 37373, 内容: CZ8070/29MAY25.B1168.J28W28Y220
+2025-06-01 15:49:07,731 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 37393, 内容: CZ8070/29MAY.B1168.ISB
+2025-06-01 15:49:07,744 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 38356, 内容: -22P/PMC47254MU/CAN/415/M3-23P/PAG21559MU/CAN/420/C3/PEP/PER
+2025-06-01 15:49:07,757 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 38357, 内容: -24P/PMC42924MU/CAN/465/M3-31P/PMC40309MU/CAN/535/M3
+2025-06-01 15:49:07,757 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 38364, 内容: AKE40899MU/BY AKE42723MU/BY AKE43970MU/BJ
+2025-06-01 15:49:07,758 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 38374, 内容: CZ8070/29MAY25.B1168.J28W28Y220.04/14
+2025-06-01 15:49:07,771 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 38391, 内容: CZ8070/29MAY25.B1168.J28W28Y220
+2025-06-01 15:49:07,772 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 39913, 内容: -22P/PMC47254MU/CAN/415/M3-23P/PAG21559MU/CAN/420/C3/PEP/PER
+2025-06-01 15:49:07,786 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 39914, 内容: -24P/PMC42924MU/CAN/465/M3-31P/PMC40309MU/CAN/535/M3
+2025-06-01 15:49:07,787 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 39921, 内容: AKE40899MU/BY AKE42723MU/BY AKE43970MU/BJ
+2025-06-01 15:49:07,800 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 40872, 内容: CZ3601/30.B309M.J4W24Y138.2/6/0
+2025-06-01 15:49:07,801 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 42590, 内容: AKE26355MU/BY AKE40749MU/BY AKE43795MU/BJ
+2025-06-01 15:49:07,801 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 42903, 内容: -32P/PMC29361MU/PKX/2385/C0-33P/PAG21739MU/PKX/2165/C0
+2025-06-01 15:49:07,813 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 42906, 内容: -42R/AKE41819MU/PKX/405/B1-43L/AKE43510MU/PKX/404/B1
+2025-06-01 15:49:07,814 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 44289, 内容: AKE26355MU/BY AKE40749MU/BY AKE43795MU/BJ
+2025-06-01 15:49:07,828 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 47216, 内容: MH6178/31.9M-MUB.2/0.KUL.
+2025-06-01 15:49:07,829 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 47242, 内容: -43L/N.-43R/AKE11189MH/BKI/620/C.
+2025-06-01 15:49:07,830 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 47251, 内容: MH6178.31MAY25.9M-MUB.KUL/CAN.2/0.
+2025-06-01 15:49:07,845 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 48901, 内容: MH6178/31.9M-MUB.2/0.KUL./BKI./CAN
+2025-06-01 15:49:07,846 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 53020, 内容: -24P/PMC46699MU/CAN/490/C3-31P/PMC41608MU/CAN/805/C2
+2025-06-01 15:49:07,862 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 55071, 内容: -31P/PMC43239MU/SHA/1385/C1/AAA
+2025-06-01 15:49:07,863 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 55366, 内容: -24P/PMC46699MU/CAN/490/C3-31P/PMC41608MU/CAN/805/C2
+2025-06-01 15:49:07,876 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 57801, 内容: CZ5365/31.B309M.J4W24Y138.2/6/0
+2025-06-01 15:49:07,878 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 58592, 内容: MH376/31.9MMLS.J12Y162.2/5
+2025-06-01 15:49:07,890 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 61152, 内容: -41P/PAG21558MU/CAN/460/C3-42P/PAG21049MU/CAN/1155/C1/08M
+2025-06-01 15:49:07,891 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 61158, 内容: AKE28189MU/BY AKE30361MU/BY AKE43862MU/BJ
+2025-06-01 15:49:07,892 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 61930, 内容: -41P/PAG21558MU/CAN/460/C3-42P/PAG21049MU/CAN/1155/C1/08M
+2025-06-01 15:49:07,906 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 61936, 内容: AKE28189MU/BY AKE30361MU/BY AKE43862MU/BJ
+2025-06-01 15:49:07,908 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 66445, 内容: AKE40757MU/BJ AKE42344MU/BY AKE43839MU/BY
+2025-06-01 15:49:07,909 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 67999, 内容: AKE40757MU/BJ AKE42344MU/BY AKE43839MU/BY
+2025-06-01 15:49:07,923 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 68590, 内容: -31P/PMC41624MU/CAN/485/M3-32P/PMC41469MU/CAN/528/M3
+2025-06-01 15:49:07,924 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 68597, 内容: BJ/AKE29449MU/43R
+2025-06-01 15:49:07,925 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 72037, 内容: -31P/PMC41018MU/SHA/1815/EC0-32P/PMC47859MU/SHA/3350/C0/PER
+2025-06-01 15:49:07,941 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 75332, 内容: AKE28213MU/BJ AKE41129MU/BY AKE42330MU/BY
+2025-06-01 15:49:07,941 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 76280, 内容: MH377/31.9MMLS
+2025-06-01 15:49:07,954 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 76306, 内容: MH377/31.9MMLS.J12Y162.2/5
+2025-06-01 15:49:07,955 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 76986, 内容: .PAX/0/22/0/216.PAD/0/0/0/0.09M/11P.08M/12P.08M/13P.08M/21P
+2025-06-01 15:49:07,956 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 77007, 内容: -11P/PMC43178MU/CAN/325/M3/09M
+2025-06-01 15:49:07,972 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 77073, 内容: -41P/PMC46829MU/SHA/3065/C0/PER
+2025-06-01 15:49:07,973 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 77181, 内容: AKE28213MU/BJ AKE41129MU/BY AKE42330MU/BY
+2025-06-01 15:49:07,989 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 78131, 内容: -11P/PMC43178MU/CAN/325/M3/09M
+2025-06-01 15:49:07,991 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 79585, 内容: .PAX/4/6/121.PAD/0/0/0.03M/1H.09M/2H.09M/3H.03M/5H
+2025-06-01 15:49:08,004 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 79739, 内容: -32P/PMC40309MU/SHA/1820/C0/BBB/PER
+2025-06-01 15:49:08,005 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 83849, 内容: .PAX/4/19/138.PAD/0/0/0.AVI/1H.10M/2H.09M/3H.02M/4H.01M/5H
+2025-06-01 15:49:08,021 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 85104, 内容: -32P/PMC46699MU/SHA/1840/C0/BBB/PER
+2025-06-01 15:49:08,021 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 85107, 内容: -41R/AKE43839MU/SHA/400/B1-52/SHA/13/B.AV0
+2025-06-01 15:49:08,035 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 87096, 内容: -33L/AKE43359MU/CAN/330/C2/PEP/PER/03M
+2025-06-01 15:49:08,036 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 88475, 内容: -43R/AKE28189MU/SHA/386/B1-44L/AKE29541MU/SHA/240/C3
+2025-06-01 15:49:08,036 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 88674, 内容: -33L/AKE43359MU/CAN/330/C2/PEP/PER/03M
+2025-06-01 15:49:08,050 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 90642, 内容: .PAX/0/11/28/214.PAD/0/0/0/0.09M/21P.07M/22P.08M/23P.PEP/24P
+2025-06-01 15:49:08,052 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 90643, 内容: .PER/24P.06M/24P.09M/31P.09M/32P.01M/41L.03M/41R
+2025-06-01 15:49:08,053 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 90663, 内容: -21P/PMC41949MU/CAN/390/M3/09M
+2025-06-01 15:49:08,071 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 90667, 内容: -31P/PMC45405MU/CAN/315/M3/09M
+2025-06-01 15:49:08,071 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 90668, 内容: -32P/PMC42327MU/CAN/330/M3/09M
+2025-06-01 15:49:08,086 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 90675, 内容: AKE42929MU/BY AKE43358MU/BY AKE43900MU/BJ
+2025-06-01 15:49:08,101 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 91224, 内容: .PAX/0/11/28/212.PAD/0/0/0/0.09M/21P.07M/22P.08M/23P.PEP/24P
+2025-06-01 15:49:08,102 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 91225, 内容: .PER/24P.06M/24P.09M/31P.09M/32P.01M/41L.03M/41R
+2025-06-01 15:49:08,116 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 91246, 内容: -21P/PMC41949MU/CAN/390/M3/09M
+2025-06-01 15:49:08,117 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 91250, 内容: -31P/PMC45405MU/CAN/315/M3/09M
+2025-06-01 15:49:08,130 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 91251, 内容: -32P/PMC42327MU/CAN/330/M3/09M
+2025-06-01 15:49:08,130 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 91258, 内容: AKE42929MU/BY AKE43358MU/BY AKE43900MU/BJ
+2025-06-01 15:49:08,132 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 92283, 内容: .PAX/0/11/28/212.PAD/0/0/0/0.09M/21P.07M/22P.08M/23P.PEP/24P
+2025-06-01 15:49:08,132 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 92284, 内容: .PER/24P.06M/24P.09M/31P.09M/32P.01M/41L.03M/41R
+2025-06-01 15:49:08,146 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 92305, 内容: -21P/PMC41949MU/CAN/390/M3/09M
+2025-06-01 15:49:08,148 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 92309, 内容: -31P/PMC45405MU/CAN/315/M3/09M
+2025-06-01 15:49:08,148 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 92310, 内容: -32P/PMC42327MU/CAN/330/M3/09M
+2025-06-01 15:49:08,161 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 92317, 内容: AKE42929MU/BY AKE43358MU/BY AKE43900MU/BJ
+2025-06-01 15:49:08,163 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 102872, 内容: CZ6401/01.B309M.J4W24Y138.2/6/0
+2025-06-01 15:49:08,164 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 104537, 内容: -31P/PAG21049MU/PVG/1210/C1/BBB
+2025-06-01 15:49:08,165 - INFO - 搜索完成 - 找到 96 个匹配项，处理了 1 个文件，耗时 0.65 秒
+2025-06-01 15:49:13,454 - INFO - 开始搜索: 正则表达式='AK117.*9MVAG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:13,489 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:49:17,549 - INFO - 开始搜索: 正则表达式='AK0117.*9MVAG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:17,593 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:49:18,022 - INFO - 开始搜索: 正则表达式='AK0117.*9MVAG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:18,053 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:18,246 - INFO - 开始搜索: 正则表达式='AK0117.*9MVAG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:18,277 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:18,462 - INFO - 开始搜索: 正则表达式='AK0117.*9MVAG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:18,494 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:26,005 - INFO - 开始搜索: 正则表达式='AK119.*9MAFD', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:26,036 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:26,237 - INFO - 开始搜索: 正则表达式='AK119.*9MAFD', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:26,268 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:28,806 - INFO - 开始搜索: 正则表达式='AK0119.*9MAFD', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:28,837 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:29,262 - INFO - 开始搜索: 正则表达式='AK0119.*9MAFD', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:29,294 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:29,493 - INFO - 开始搜索: 正则表达式='AK0119.*9MAFD', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:29,524 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:36,694 - INFO - 开始搜索: 正则表达式='AK1394.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:36,726 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:37,106 - INFO - 开始搜索: 正则表达式='AK1394.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:37,139 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:37,295 - INFO - 开始搜索: 正则表达式='AK1394.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:37,326 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:37,504 - INFO - 开始搜索: 正则表达式='AK1394.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:37,534 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:37,710 - INFO - 开始搜索: 正则表达式='AK1394.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:37,740 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:44,575 - INFO - 开始搜索: 正则表达式='AK1395.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:44,605 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:44,957 - INFO - 开始搜索: 正则表达式='AK1395.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:44,988 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:45,150 - INFO - 开始搜索: 正则表达式='AK1395.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:45,180 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:45,357 - INFO - 开始搜索: 正则表达式='AK1395.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:45,394 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:49:46,071 - INFO - 开始搜索: 正则表达式='AK1395.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:46,101 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:46,302 - INFO - 开始搜索: 正则表达式='AK1395.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:46,333 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:46,505 - INFO - 开始搜索: 正则表达式='AK1395.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:46,535 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:46,734 - INFO - 开始搜索: 正则表达式='AK1395.*9MAGC', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:46,765 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:54,455 - INFO - 开始搜索: 正则表达式='AK1535.*9MRAE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:54,485 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:54,653 - INFO - 开始搜索: 正则表达式='AK1535.*9MRAE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:54,685 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:54,853 - INFO - 开始搜索: 正则表达式='AK1535.*9MRAE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:54,887 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:55,038 - INFO - 开始搜索: 正则表达式='AK1535.*9MRAE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:55,069 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:55,462 - INFO - 开始搜索: 正则表达式='AK1535.*9MRAE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:55,493 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:55,670 - INFO - 开始搜索: 正则表达式='AK1535.*9MRAE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:55,700 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:49:55,893 - INFO - 开始搜索: 正则表达式='AK1535.*9MRAE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:49:55,932 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:50:03,926 - INFO - 开始搜索: 正则表达式='AQ1006.*1592', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:50:03,946 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 45324, 内容: AQ1006/30MAY25.B1592.Y189.02/05
+2025-06-01 15:50:03,957 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:50:15,998 - INFO - 开始搜索: 正则表达式='AQ1106.*1551', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:50:16,020 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 45355, 内容: AQ1106/30MAY25.B1551.Y189.03/05
+2025-06-01 15:50:16,031 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:50:16,477 - INFO - 开始搜索: 正则表达式='AQ1106.*1551', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:50:16,501 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 45355, 内容: AQ1106/30MAY25.B1551.Y189.03/05
+2025-06-01 15:50:16,512 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:50:16,710 - INFO - 开始搜索: 正则表达式='AQ1106.*1551', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:50:16,732 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 45355, 内容: AQ1106/30MAY25.B1551.Y189.03/05
+2025-06-01 15:50:16,743 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:50:27,223 - INFO - 开始搜索: 正则表达式='AQ1168.*1552', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:50:27,251 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 82563, 内容: AQ1168/31MAY25.B1552.Y189.02/05
+2025-06-01 15:50:27,257 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 89511, 内容: AQ1168/31MAY25.B1552.Y189.03/05
+2025-06-01 15:50:27,261 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:50:27,647 - INFO - 开始搜索: 正则表达式='AQ1168.*1552', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:50:27,682 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 82563, 内容: AQ1168/31MAY25.B1552.Y189.02/05
+2025-06-01 15:50:27,685 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 89511, 内容: AQ1168/31MAY25.B1552.Y189.03/05
+2025-06-01 15:50:27,689 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:50:27,854 - INFO - 开始搜索: 正则表达式='AQ1168.*1552', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:50:27,883 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 82563, 内容: AQ1168/31MAY25.B1552.Y189.02/05
+2025-06-01 15:50:27,885 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 89511, 内容: AQ1168/31MAY25.B1552.Y189.03/05
+2025-06-01 15:50:27,889 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:50:28,039 - INFO - 开始搜索: 正则表达式='AQ1168.*1552', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:50:28,068 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 82563, 内容: AQ1168/31MAY25.B1552.Y189.02/05
+2025-06-01 15:50:28,071 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 89511, 内容: AQ1168/31MAY25.B1552.Y189.03/05
+2025-06-01 15:50:28,074 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:50:28,262 - INFO - 开始搜索: 正则表达式='AQ1168.*1552', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:50:28,291 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 82563, 内容: AQ1168/31MAY25.B1552.Y189.02/05
+2025-06-01 15:50:28,293 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 89511, 内容: AQ1168/31MAY25.B1552.Y189.03/05
+2025-06-01 15:50:28,296 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:51:11,302 - INFO - 开始搜索: 正则表达式='AQ1718.*1473', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:51:11,329 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 36313, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:11,333 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 45168, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:11,345 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:51:11,797 - INFO - 开始搜索: 正则表达式='AQ1718.*1473', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:51:11,816 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 36313, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:11,819 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 45168, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:11,830 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:51:12,005 - INFO - 开始搜索: 正则表达式='AQ1718.*1473', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:51:12,026 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 36313, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:12,028 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 45168, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:12,040 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:51:12,213 - INFO - 开始搜索: 正则表达式='AQ1718.*1473', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:51:12,234 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 36313, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:12,236 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 45168, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:12,248 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:51:12,429 - INFO - 开始搜索: 正则表达式='AQ1718.*1473', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:51:12,453 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 36313, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:12,456 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 45168, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:12,468 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:51:12,661 - INFO - 开始搜索: 正则表达式='AQ1718.*1473', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:51:12,686 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 36313, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:12,688 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 45168, 内容: AQ1718/30MAY25.B1473.Y189.03/05
+2025-06-01 15:51:12,699 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:51:20,917 - INFO - 开始搜索: 正则表达式='CZ302.*B20AA', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:51:20,950 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:51:24,119 - INFO - 开始搜索: 正则表达式='CZ0302.*B20AA', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:51:24,137 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 36159, 内容: CZ0302/30MAY25.B20AA.J28Y269.04/13
+2025-06-01 15:51:24,151 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:52:12,134 - INFO - 开始搜索: 正则表达式='CZ304.*1242', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:52:12,170 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:52:16,128 - INFO - 开始搜索: 正则表达式='CZ0304.*1242', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:52:16,150 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 47641, 内容: CZ0304/30MAY25.B1242.J28Y269.04/14
+2025-06-01 15:52:16,160 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:52:33,623 - INFO - 开始搜索: 正则表达式='CZ306.*B20CJ', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:52:33,655 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:52:33,828 - INFO - 开始搜索: 正则表达式='CZ306.*B20CJ', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:52:33,859 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:52:37,430 - INFO - 开始搜索: 正则表达式='CZ0306.*B20CJ', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:52:37,451 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 30857, 内容: CZ0306/30MAY25.B20CJ.J28Y269.04/12
+2025-06-01 15:52:37,464 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:53:02,989 - INFO - 开始搜索: 正则表达式='CZ306.*B20CJ', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:53:03,021 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:53:03,397 - INFO - 开始搜索: 正则表达式='CZ306.*B20CJ', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:53:03,428 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:53:03,605 - INFO - 开始搜索: 正则表达式='CZ306.*B20CJ', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:53:03,641 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:53:07,476 - INFO - 开始搜索: 正则表达式='CZ0306.*B20CJ', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:53:07,494 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 30857, 内容: CZ0306/30MAY25.B20CJ.J28Y269.04/12
+2025-06-01 15:53:07,509 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:55:05,333 - INFO - 开始搜索: 正则表达式='CZ3116.*6739', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:55:05,355 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 49891, 内容: CZ3116/30.B6739.J4Y156.3/6/0
+2025-06-01 15:55:05,365 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:55:18,286 - INFO - 开始搜索: 正则表达式='CZ312.*7588', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:55:18,318 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:55:21,694 - INFO - 开始搜索: 正则表达式='CZ0312.*7588', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:55:21,710 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 20163, 内容: CZ0312/30MAY25.B7588.J28W28Y305.04/18
+2025-06-01 15:55:21,726 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:55:53,245 - INFO - 开始搜索: 正则表达式='CZ3195.*5290', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:55:53,274 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 83025, 内容: CZ3195/31.B5290.J4Y124.2/5/3
+2025-06-01 15:55:53,275 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 83045, 内容: CZ3195/31.B5290.CANCGO.STD
+2025-06-01 15:55:53,279 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 91372, 内容: CZ3195/31MAY25.B5290.J4W18Y106.03/06
+2025-06-01 15:55:53,282 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:57:18,076 - INFO - 开始搜索: 正则表达式='CZ3195.*5290', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:57:18,106 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 83025, 内容: CZ3195/31.B5290.J4Y124.2/5/3
+2025-06-01 15:57:18,107 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 83045, 内容: CZ3195/31.B5290.CANCGO.STD
+2025-06-01 15:57:18,110 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 91372, 内容: CZ3195/31MAY25.B5290.J4W18Y106.03/06
+2025-06-01 15:57:18,114 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:57:39,524 - INFO - 开始搜索: 正则表达式='CZ3198.*B30EE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:57:39,558 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:57:40,205 - INFO - 开始搜索: 正则表达式='CZ3198.*B30EE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:57:40,235 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:57:40,403 - INFO - 开始搜索: 正则表达式='CZ3198.*B30EE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:57:40,434 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:57:43,565 - INFO - 开始搜索: 正则表达式='CZ3198.*B30EE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:57:43,596 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:57:43,773 - INFO - 开始搜索: 正则表达式='CZ3198.*B30EE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:57:43,803 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:57:56,199 - INFO - 开始搜索: 正则表达式='CZ322.*1297', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:57:56,229 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:58:00,684 - INFO - 开始搜索: 正则表达式='CZ0322.*1297', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:58:00,706 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 54368, 内容: CZ0322/31MAY25.B1297.J28Y269.04/13
+2025-06-01 15:58:00,717 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:58:48,988 - INFO - 开始搜索: 正则表达式='CZ3221.*B655V', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:58:49,005 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 2438, 内容: CZ3221/29.B655V.Y90.3/4/0
+2025-06-01 15:58:49,017 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50901, 内容: CZ3221/30.B655V.Y90.2/4/0
+2025-06-01 15:58:49,028 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 15:59:06,933 - INFO - 开始搜索: 正则表达式='CZ324.*6785', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:59:06,967 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 15:59:19,012 - INFO - 开始搜索: 正则表达式='CZ0324.*6785', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 15:59:19,041 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 54769, 内容: CZ0324/31MAY25.B6785.J8Y144.03/07
+2025-06-01 15:59:19,052 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:00:01,819 - INFO - 开始搜索: 正则表达式='CZ0324.*6785', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:00:01,843 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 54769, 内容: CZ0324/31MAY25.B6785.J8Y144.03/07
+2025-06-01 16:00:01,853 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:00:32,684 - INFO - 开始搜索: 正则表达式='
+CZ326.*8362
+', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:00:32,724 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:00:35,716 - INFO - 开始搜索: 正则表达式='
+CZ0326.*8362
+', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:00:35,748 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:00:41,412 - INFO - 开始搜索: 正则表达式='
+CZ326.*8362
+', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:00:41,444 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:00:41,628 - INFO - 开始搜索: 正则表达式='
+CZ326.*8362
+', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:00:41,658 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:00:44,531 - INFO - 开始搜索: 正则表达式='
+CZ0326.*8362
+', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:00:44,562 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:00:45,020 - INFO - 开始搜索: 正则表达式='
+CZ0326.*8362
+', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:00:45,050 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:00:45,212 - INFO - 开始搜索: 正则表达式='
+CZ0326.*8362
+', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:00:45,243 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:00:45,419 - INFO - 开始搜索: 正则表达式='
+CZ0326.*8362
+', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:00:45,451 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:01:13,732 - INFO - 开始搜索: 正则表达式='CZ334.*1167', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:01:13,769 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:01:18,764 - INFO - 开始搜索: 正则表达式='CZ0334.*1167', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:01:18,786 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 52739, 内容: CZ0334/31MAY25.B1167.J28W28Y220.04/13
+2025-06-01 16:01:18,794 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 97490, 内容: CZ0334/01JUN25.B1167.J28W28Y220.04/13
+2025-06-01 16:01:18,796 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:02:29,884 - INFO - 开始搜索: 正则表达式='CZ338.*B32ET', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:02:29,917 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:02:30,123 - INFO - 开始搜索: 正则表达式='CZ338.*B32ET', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:02:30,155 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:02:32,604 - INFO - 开始搜索: 正则表达式='CZ0338.*B32ET', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:02:32,631 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 72310, 内容: CZ0338/31MAY25.B32ET.J4Y162.02/06
+2025-06-01 16:02:32,641 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:03:01,261 - INFO - 开始搜索: 正则表达式='CZ340.*6776', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:03:01,294 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:03:01,475 - INFO - 开始搜索: 正则表达式='CZ340.*6776', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:03:01,505 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:03:06,909 - INFO - 开始搜索: 正则表达式='CZ0340.*6776', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:03:06,932 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 57460, 内容: CZ0340/31MAY25.B6776.J8Y144.03/06
+2025-06-01 16:03:06,941 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 105317, 内容: CZ0340/01JUN25.B6776.J8Y144.03/06
+2025-06-01 16:03:06,942 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:03:07,612 - INFO - 开始搜索: 正则表达式='CZ0340.*6776', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:03:07,636 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 57460, 内容: CZ0340/31MAY25.B6776.J8Y144.03/06
+2025-06-01 16:03:07,647 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 105317, 内容: CZ0340/01JUN25.B6776.J8Y144.03/06
+2025-06-01 16:03:07,647 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:04:00,787 - INFO - 开始搜索: 正则表达式='CZ344.*B20E8', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:00,820 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:04:00,980 - INFO - 开始搜索: 正则表达式='CZ344.*B20E8', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:01,012 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:04:01,187 - INFO - 开始搜索: 正则表达式='CZ344.*B20E8', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:01,218 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:04:06,203 - INFO - 开始搜索: 正则表达式='CZ0344.*B20E8', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:06,222 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 35164, 内容: CZ0344/30MAY25.B20E8.J28W28Y220.04/12
+2025-06-01 16:04:06,235 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:04:36,964 - INFO - 开始搜索: 正则表达式='CZ350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:36,983 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25605, 内容: CZ3501/30.B309W.J28W24Y262.3/14/0
+2025-06-01 16:04:36,984 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25650, 内容: CZ3501/30.B309W.CANHGH.STD
+2025-06-01 16:04:36,987 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 32439, 内容: CZ3502/30MAY25.B309W.J28W24Y262.03/14
+2025-06-01 16:04:37,000 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:04:37,195 - INFO - 开始搜索: 正则表达式='CZ350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:37,216 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25605, 内容: CZ3501/30.B309W.J28W24Y262.3/14/0
+2025-06-01 16:04:37,218 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25650, 内容: CZ3501/30.B309W.CANHGH.STD
+2025-06-01 16:04:37,219 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 32439, 内容: CZ3502/30MAY25.B309W.J28W24Y262.03/14
+2025-06-01 16:04:37,235 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:04:38,026 - INFO - 开始搜索: 正则表达式='CZ350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:38,049 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25605, 内容: CZ3501/30.B309W.J28W24Y262.3/14/0
+2025-06-01 16:04:38,052 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25650, 内容: CZ3501/30.B309W.CANHGH.STD
+2025-06-01 16:04:38,056 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 32439, 内容: CZ3502/30MAY25.B309W.J28W24Y262.03/14
+2025-06-01 16:04:38,069 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:04:38,731 - INFO - 开始搜索: 正则表达式='CZ350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:38,750 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25605, 内容: CZ3501/30.B309W.J28W24Y262.3/14/0
+2025-06-01 16:04:38,751 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25650, 内容: CZ3501/30.B309W.CANHGH.STD
+2025-06-01 16:04:38,753 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 32439, 内容: CZ3502/30MAY25.B309W.J28W24Y262.03/14
+2025-06-01 16:04:38,766 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:04:39,004 - INFO - 开始搜索: 正则表达式='CZ350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:39,022 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25605, 内容: CZ3501/30.B309W.J28W24Y262.3/14/0
+2025-06-01 16:04:39,026 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25650, 内容: CZ3501/30.B309W.CANHGH.STD
+2025-06-01 16:04:39,031 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 32439, 内容: CZ3502/30MAY25.B309W.J28W24Y262.03/14
+2025-06-01 16:04:39,045 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:04:46,275 - INFO - 开始搜索: 正则表达式='CZ350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:46,295 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25605, 内容: CZ3501/30.B309W.J28W24Y262.3/14/0
+2025-06-01 16:04:46,296 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25650, 内容: CZ3501/30.B309W.CANHGH.STD
+2025-06-01 16:04:46,299 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 32439, 内容: CZ3502/30MAY25.B309W.J28W24Y262.03/14
+2025-06-01 16:04:46,314 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:04:46,740 - INFO - 开始搜索: 正则表达式='CZ350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:46,758 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25605, 内容: CZ3501/30.B309W.J28W24Y262.3/14/0
+2025-06-01 16:04:46,760 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25650, 内容: CZ3501/30.B309W.CANHGH.STD
+2025-06-01 16:04:46,764 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 32439, 内容: CZ3502/30MAY25.B309W.J28W24Y262.03/14
+2025-06-01 16:04:46,777 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:04:46,962 - INFO - 开始搜索: 正则表达式='CZ350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:04:46,982 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25605, 内容: CZ3501/30.B309W.J28W24Y262.3/14/0
+2025-06-01 16:04:46,982 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25650, 内容: CZ3501/30.B309W.CANHGH.STD
+2025-06-01 16:04:46,985 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 32439, 内容: CZ3502/30MAY25.B309W.J28W24Y262.03/14
+2025-06-01 16:04:46,999 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:05:07,355 - INFO - 开始搜索: 正则表达式='CZ344.*B20E8', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:05:07,390 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:05:10,291 - INFO - 开始搜索: 正则表达式='CZ0344.*B20E8', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:05:10,310 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 35164, 内容: CZ0344/30MAY25.B20E8.J28W28Y220.04/12
+2025-06-01 16:05:10,323 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:05:31,946 - INFO - 开始搜索: 正则表达式='CZ350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:05:31,968 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25605, 内容: CZ3501/30.B309W.J28W24Y262.3/14/0
+2025-06-01 16:05:31,971 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 25650, 内容: CZ3501/30.B309W.CANHGH.STD
+2025-06-01 16:05:31,977 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 32439, 内容: CZ3502/30MAY25.B309W.J28W24Y262.03/14
+2025-06-01 16:05:31,992 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.05 秒
+2025-06-01 16:05:47,675 - INFO - 开始搜索: 正则表达式='CZ0350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:05:47,701 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 70593, 内容: CZ0350/31MAY25.B309W.J28W24Y262.03/12
+2025-06-01 16:05:47,708 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:08,779 - INFO - 开始搜索: 正则表达式='CZ0350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:08,807 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 70593, 内容: CZ0350/31MAY25.B309W.J28W24Y262.03/12
+2025-06-01 16:06:08,813 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:09,076 - INFO - 开始搜索: 正则表达式='CZ0350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:09,102 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 70593, 内容: CZ0350/31MAY25.B309W.J28W24Y262.03/12
+2025-06-01 16:06:09,108 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:09,299 - INFO - 开始搜索: 正则表达式='CZ0350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:09,325 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 70593, 内容: CZ0350/31MAY25.B309W.J28W24Y262.03/12
+2025-06-01 16:06:09,332 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:09,508 - INFO - 开始搜索: 正则表达式='CZ0350.*B309W', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:09,538 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 70593, 内容: CZ0350/31MAY25.B309W.J28W24Y262.03/12
+2025-06-01 16:06:09,545 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:06:27,515 - INFO - 开始搜索: 正则表达式='CZ3510.*B303X', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:27,548 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:28,026 - INFO - 开始搜索: 正则表达式='CZ3510.*B303X', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:28,057 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:39,932 - INFO - 开始搜索: 正则表达式='CZ352.*B20CS', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:39,963 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:40,580 - INFO - 开始搜索: 正则表达式='CZ352.*B20CS', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:40,611 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:40,802 - INFO - 开始搜索: 正则表达式='CZ352.*B20CS', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:40,834 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:40,995 - INFO - 开始搜索: 正则表达式='CZ352.*B20CS', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:41,026 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:41,204 - INFO - 开始搜索: 正则表达式='CZ352.*B20CS', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:41,235 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:41,404 - INFO - 开始搜索: 正则表达式='CZ352.*B20CS', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:41,434 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:41,595 - INFO - 开始搜索: 正则表达式='CZ352.*B20CS', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:41,627 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:41,834 - INFO - 开始搜索: 正则表达式='CZ352.*B20CS', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:41,866 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:06:47,756 - INFO - 开始搜索: 正则表达式='CZ0352.*B20CS', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:06:47,782 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 53241, 内容: CZ0352/31MAY25.B20CS.J4Y174.03/06
+2025-06-01 16:06:47,792 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:07:19,642 - INFO - 开始搜索: 正则表达式='CZ0352.*B20CS', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:07:19,669 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 53241, 内容: CZ0352/31MAY25.B20CS.J4Y174.03/06
+2025-06-01 16:07:19,678 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:07:19,867 - INFO - 开始搜索: 正则表达式='CZ0352.*B20CS', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:07:19,890 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 53241, 内容: CZ0352/31MAY25.B20CS.J4Y174.03/06
+2025-06-01 16:07:19,900 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:07:32,899 - INFO - 开始搜索: 正则表达式='CZ354.*B225D', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:07:32,932 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:07:38,083 - INFO - 开始搜索: 正则表达式='CZ0354.*B225D', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:07:38,108 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 72812, 内容: CZ0354/31MAY25.B225D.J8Y162.03/06
+2025-06-01 16:07:38,114 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:08:12,267 - INFO - 开始搜索: 正则表达式='CZ0362.*B20C8', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:08:12,292 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 56999, 内容: CZ0362/31MAY25.B20C8.J4Y174.02/06
+2025-06-01 16:08:12,301 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:08:33,650 - INFO - 开始搜索: 正则表达式='CZ3066.*1175', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:08:33,686 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:08:38,946 - INFO - 开始搜索: 正则表达式='CZ366.*1175', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:08:38,977 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:08:41,347 - INFO - 开始搜索: 正则表达式='CZ0366.*1175', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:08:41,370 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 53214, 内容: CZ0366/31MAY25.B1175.J4Y174.02/06
+2025-06-01 16:08:41,381 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:09:42,266 - INFO - 开始搜索: 正则表达式='CZ0382.*B324S', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:09:42,291 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 53528, 内容: CZ0382/31MAY25.B324S.J28Y307.04/12
+2025-06-01 16:09:42,302 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:09:57,291 - INFO - 开始搜索: 正则表达式='CZ384.*8360', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:09:57,325 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:09:59,466 - INFO - 开始搜索: 正则表达式='CZ0384.*8360', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:09:59,488 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 47619, 内容: CZ0384/31MAY25.B8360.J30Y253.04/13
+2025-06-01 16:09:59,499 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:10:19,155 - INFO - 开始搜索: 正则表达式='CZ386.*7588', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:10:19,188 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:10:23,059 - INFO - 开始搜索: 正则表达式='CZ0386.*7588', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:10:23,088 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 73596, 内容: CZ0386/31MAY25.B7588.J28W28Y305.03/14
+2025-06-01 16:10:23,094 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:10:39,843 - INFO - 开始搜索: 正则表达式='CZ0390.*B20DM', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:10:39,877 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 69786, 内容: CZ0390/31MAY25.B20DM.J28W28Y305.03/15
+2025-06-01 16:10:39,885 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:11:22,002 - INFO - 开始搜索: 正则表达式='CZ0392.*1128', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:11:22,026 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 46444, 内容: CZ0392/30MAY25.B1128.J28Y269.04/14
+2025-06-01 16:11:22,037 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:11:48,826 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:11:48,858 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:11:48,869 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:12:07,745 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:07,769 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:07,779 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:12:07,962 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:07,987 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:08,000 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:12:08,177 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:08,201 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:08,212 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:12:08,409 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:08,432 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:08,443 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:12:09,322 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:09,346 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:09,356 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:12:09,577 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:09,602 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:09,612 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:12:09,753 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:09,778 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:09,788 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:12:11,762 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:11,785 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:11,795 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:12:12,209 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:12,236 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:12,246 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:12:12,642 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:12,664 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:12,674 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:12:14,185 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:14,210 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:14,221 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:12:15,722 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:15,747 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:15,758 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:12:23,169 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:23,191 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:23,202 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:12:25,282 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:25,307 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:25,317 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:12:25,618 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:25,641 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:25,652 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:12:25,852 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:25,875 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:25,888 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:12:26,098 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:26,126 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:26,138 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:12:28,626 - INFO - 开始搜索: 正则表达式='CZ0394.*B32KY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:28,648 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50394, 内容: CZ0394/31MAY25.B32KY.J12Y188.03/07
+2025-06-01 16:12:28,659 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:12:54,658 - INFO - 开始搜索: 正则表达式='CZ396.*B30F6', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:54,690 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 57191, 内容: CZ396/31MAY25.B30F6.J12Y188.04/07
+2025-06-01 16:12:54,699 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:12:57,530 - INFO - 开始搜索: 正则表达式='CZ0396.*B30F6', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:12:57,566 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:13:01,314 - INFO - 开始搜索: 正则表达式='CZ396.*B30F6', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:13:01,336 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 57191, 内容: CZ396/31MAY25.B30F6.J12Y188.04/07
+2025-06-01 16:13:01,346 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:13:01,682 - INFO - 开始搜索: 正则表达式='CZ396.*B30F6', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:13:01,707 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 57191, 内容: CZ396/31MAY25.B30F6.J12Y188.04/07
+2025-06-01 16:13:01,716 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:13:27,049 - INFO - 开始搜索: 正则表达式='CZ3961.*B32JY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:13:27,077 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 75655, 内容: CZ3961/31.B32JY.J4W24Y108.3/5/0
+2025-06-01 16:13:27,078 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 76008, 内容: CZ3961/31.B32JY.J4W24Y108.3/5/0
+2025-06-01 16:13:27,084 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:13:40,890 - INFO - 开始搜索: 正则表达式='CZ3962.*B32JY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:13:40,920 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 83419, 内容: CZ3962/31MAY25.B32JY.J4W24Y108.03/05
+2025-06-01 16:13:40,924 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:13:41,955 - INFO - 开始搜索: 正则表达式='CZ3962.*B32JY', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:13:41,986 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 83419, 内容: CZ3962/31MAY25.B32JY.J4W24Y108.03/05
+2025-06-01 16:13:41,991 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:14:06,321 - INFO - 开始搜索: 正则表达式='CZ398.*2408', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:14:06,357 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:14:10,099 - INFO - 开始搜索: 正则表达式='CZ0398.*2408', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:14:10,128 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 81218, 内容: CZ0398/31MAY25.B2408.J4Y156.03/06
+2025-06-01 16:14:10,133 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:14:30,393 - INFO - 开始搜索: 正则表达式='CZ6412.*6068', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:14:30,419 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 62972, 内容: CZ6412/31.B6068.J8W24Y132.3/6/0
+2025-06-01 16:14:30,428 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:14:37,802 - INFO - 开始搜索: 正则表达式='CZ6412.*6068', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:14:37,832 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 62972, 内容: CZ6412/31.B6068.J8W24Y132.3/6/0
+2025-06-01 16:14:37,843 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:14:52,993 - INFO - 开始搜索: 正则表达式='CZ6412.*6068', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:14:53,022 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 62972, 内容: CZ6412/31.B6068.J8W24Y132.3/6/0
+2025-06-01 16:14:53,030 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:14:53,212 - INFO - 开始搜索: 正则表达式='CZ6412.*6068', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:14:53,237 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 62972, 内容: CZ6412/31.B6068.J8W24Y132.3/6/0
+2025-06-01 16:14:53,246 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:14:53,401 - INFO - 开始搜索: 正则表达式='CZ6412.*6068', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:14:53,428 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 62972, 内容: CZ6412/31.B6068.J8W24Y132.3/6/0
+2025-06-01 16:14:53,437 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:14:54,801 - INFO - 开始搜索: 正则表达式='CZ6412.*6068', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:14:54,827 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 62972, 内容: CZ6412/31.B6068.J8W24Y132.3/6/0
+2025-06-01 16:14:54,835 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:15:25,457 - INFO - 开始搜索: 正则表达式='CZ6463.*6786', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:15:25,472 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 1352, 内容: CZ6463/29.B6786.J4Y156.3/6/0
+2025-06-01 16:15:25,486 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 49358, 内容: CZ6463/30.B6786.J4Y156.2/7/0
+2025-06-01 16:15:25,499 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:15:25,993 - INFO - 开始搜索: 正则表达式='CZ6463.*6786', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:15:26,007 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 1352, 内容: CZ6463/29.B6786.J4Y156.3/6/0
+2025-06-01 16:15:26,022 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 49358, 内容: CZ6463/30.B6786.J4Y156.2/7/0
+2025-06-01 16:15:26,035 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:16:56,960 - INFO - 开始搜索: 正则表达式='CZ656.*B30CE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:16:56,996 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:17:01,809 - INFO - 开始搜索: 正则表达式='CZ0656.*B30CE', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:17:01,846 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 46923, 内容: CZ0656/30MAY25.B30CE.J28W24Y262.04/15
+2025-06-01 16:17:01,849 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 46996, 内容: CZ0656/30MAY25.B30CE.J28W24Y262.04/15
+2025-06-01 16:17:01,867 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 95952, 内容: CZ0656/31MAY25.B30CE.J28W24Y262.04/15
+2025-06-01 16:17:01,872 - INFO - 搜索完成 - 找到 3 个匹配项，处理了 1 个文件，耗时 0.06 秒
+2025-06-01 16:17:47,736 - INFO - 开始搜索: 正则表达式='CZ6589.*5445', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:17:47,761 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 38530, 内容: CZ6589/30.B5445.J4W24Y150.2/6/10
+2025-06-01 16:17:47,762 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 38567, 内容: CZ6589/30.B5445.CANWUH.CC
+2025-06-01 16:17:47,766 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 44621, 内容: CZ6589/30.B5445.J4W24Y150.3/6/0
+2025-06-01 16:17:47,777 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 87034, 内容: CZ6589/31.B5445.J4W24Y150.2/6/20
+2025-06-01 16:17:47,778 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 87055, 内容: CZ6589/31.B5445.CANWUH.CC
+2025-06-01 16:17:47,784 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 92655, 内容: CZ6589/31.B5445.J4W24Y150.2/6/0
+2025-06-01 16:17:47,787 - INFO - 搜索完成 - 找到 6 个匹配项，处理了 1 个文件，耗时 0.05 秒
+2025-06-01 16:17:53,065 - INFO - 开始搜索: 正则表达式='CZ6589.*5445', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:17:53,088 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 38530, 内容: CZ6589/30.B5445.J4W24Y150.2/6/10
+2025-06-01 16:17:53,091 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 38567, 内容: CZ6589/30.B5445.CANWUH.CC
+2025-06-01 16:17:53,095 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 44621, 内容: CZ6589/30.B5445.J4W24Y150.3/6/0
+2025-06-01 16:17:53,104 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 87034, 内容: CZ6589/31.B5445.J4W24Y150.2/6/20
+2025-06-01 16:17:53,112 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 87055, 内容: CZ6589/31.B5445.CANWUH.CC
+2025-06-01 16:17:53,118 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 92655, 内容: CZ6589/31.B5445.J4W24Y150.2/6/0
+2025-06-01 16:17:53,121 - INFO - 搜索完成 - 找到 6 个匹配项，处理了 1 个文件，耗时 0.06 秒
+2025-06-01 16:18:05,849 - INFO - 开始搜索: 正则表达式='CZ678.*B30AL', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:18:05,875 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60078, 内容: CZ678/31.B30AL.J28W24Y262.4/15/2
+2025-06-01 16:18:05,878 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60169, 内容: CZ678/31.B30AL.CGOCAN.STD
+2025-06-01 16:18:05,887 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:18:15,906 - INFO - 开始搜索: 正则表达式='CZ0678.*B30AL', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:18:15,927 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 42818, 内容: CZ0678/30MAY25.B30AL.J28W24Y262.04/15
+2025-06-01 16:18:15,939 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:20:09,122 - INFO - 开始搜索: 正则表达式='CZ678.*B30AL', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:20:09,146 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60078, 内容: CZ678/31.B30AL.J28W24Y262.4/15/2
+2025-06-01 16:20:09,149 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60169, 内容: CZ678/31.B30AL.CGOCAN.STD
+2025-06-01 16:20:09,158 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:20:12,066 - INFO - 开始搜索: 正则表达式='CZ0678.*B30AL', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:20:12,087 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 42818, 内容: CZ0678/30MAY25.B30AL.J28W24Y262.04/15
+2025-06-01 16:20:12,100 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:20:33,592 - INFO - 开始搜索: 正则表达式='CZ678.*B30AL', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:20:33,621 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60078, 内容: CZ678/31.B30AL.J28W24Y262.4/15/2
+2025-06-01 16:20:33,622 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60169, 内容: CZ678/31.B30AL.CGOCAN.STD
+2025-06-01 16:20:33,631 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:20:34,208 - INFO - 开始搜索: 正则表达式='CZ678.*B30AL', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:20:34,238 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60078, 内容: CZ678/31.B30AL.J28W24Y262.4/15/2
+2025-06-01 16:20:34,242 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60169, 内容: CZ678/31.B30AL.CGOCAN.STD
+2025-06-01 16:20:34,251 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:20:34,441 - INFO - 开始搜索: 正则表达式='CZ678.*B30AL', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:20:34,470 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60078, 内容: CZ678/31.B30AL.J28W24Y262.4/15/2
+2025-06-01 16:20:34,473 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60169, 内容: CZ678/31.B30AL.CGOCAN.STD
+2025-06-01 16:20:34,485 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:20:34,643 - INFO - 开始搜索: 正则表达式='CZ678.*B30AL', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:20:34,666 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60078, 内容: CZ678/31.B30AL.J28W24Y262.4/15/2
+2025-06-01 16:20:34,669 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60169, 内容: CZ678/31.B30AL.CGOCAN.STD
+2025-06-01 16:20:34,677 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:20:34,985 - INFO - 开始搜索: 正则表达式='CZ678.*B30AL', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:20:35,008 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60078, 内容: CZ678/31.B30AL.J28W24Y262.4/15/2
+2025-06-01 16:20:35,011 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60169, 内容: CZ678/31.B30AL.CGOCAN.STD
+2025-06-01 16:20:35,021 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:21:35,329 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:21:35,362 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:21:40,440 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:21:40,476 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:21:40,665 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:21:40,695 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:21:43,288 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:21:43,318 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:21:43,488 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:21:43,518 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:22:36,192 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:22:36,224 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:22:36,448 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:22:36,479 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:22:36,712 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:22:36,744 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:22:38,296 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:22:38,325 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:22:38,503 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:22:38,534 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:22:38,703 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:22:38,736 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:22:47,360 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:22:47,390 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:22:47,584 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:22:47,615 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:22:47,807 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:22:47,838 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:22:48,015 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:22:48,047 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:22:48,264 - INFO - 开始搜索: 正则表达式='CZ6835.*1165', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:22:48,295 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:01,641 - INFO - 开始搜索: 正则表达式='CZ8315.*1175', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:01,671 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 75782, 内容: CZ8315/31.B1175.HAN
+2025-06-01 16:23:01,680 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:23:02,248 - INFO - 开始搜索: 正则表达式='CZ8315.*1175', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:02,275 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 75782, 内容: CZ8315/31.B1175.HAN
+2025-06-01 16:23:02,281 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:02,480 - INFO - 开始搜索: 正则表达式='CZ8315.*1175', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:02,510 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 75782, 内容: CZ8315/31.B1175.HAN
+2025-06-01 16:23:02,516 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:23:02,736 - INFO - 开始搜索: 正则表达式='CZ8315.*1175', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:02,772 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 75782, 内容: CZ8315/31.B1175.HAN
+2025-06-01 16:23:02,778 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:23:10,864 - INFO - 开始搜索: 正则表达式='CZ8315.*1175', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:10,891 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 75782, 内容: CZ8315/31.B1175.HAN
+2025-06-01 16:23:10,897 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:11,097 - INFO - 开始搜索: 正则表达式='CZ8315.*1175', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:11,129 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 75782, 内容: CZ8315/31.B1175.HAN
+2025-06-01 16:23:11,136 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:23:22,200 - INFO - 开始搜索: 正则表达式='ET607.*ETASK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:22,233 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:25,319 - INFO - 开始搜索: 正则表达式='ET0607.*ETASK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:25,353 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:25,945 - INFO - 开始搜索: 正则表达式='ET0607.*ETASK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:25,975 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:28,975 - INFO - 开始搜索: 正则表达式='ET0607.*ETASK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:29,006 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:29,207 - INFO - 开始搜索: 正则表达式='ET0607.*ETASK', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:29,237 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:50,592 - INFO - 开始搜索: 正则表达式='FD531.*HSCBF', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:50,622 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:53,169 - INFO - 开始搜索: 正则表达式='FD0531.*HSCBF', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:53,198 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:55,223 - INFO - 开始搜索: 正则表达式='FD0531.*HSCBF', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:55,253 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:55,456 - INFO - 开始搜索: 正则表达式='FD0531.*HSCBF', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:55,485 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:23:55,696 - INFO - 开始搜索: 正则表达式='FD0531.*HSCBF', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:23:55,741 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:24:07,215 - INFO - 开始搜索: 正则表达式='GF122.*A9CFG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:07,252 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:24:10,104 - INFO - 开始搜索: 正则表达式='GF0122.*A9CFG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:10,134 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:24:10,720 - INFO - 开始搜索: 正则表达式='GF0122.*A9CFG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:10,750 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:24:10,959 - INFO - 开始搜索: 正则表达式='GF0122.*A9CFG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:10,991 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:24:21,495 - INFO - 开始搜索: 正则表达式='GF123.*A9CFG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:21,527 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:24:21,727 - INFO - 开始搜索: 正则表达式='GF123.*A9CFG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:21,764 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:24:25,119 - INFO - 开始搜索: 正则表达式='GF0123.*A9CFG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:25,164 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.05 秒
+2025-06-01 16:24:25,416 - INFO - 开始搜索: 正则表达式='GF0123.*A9CFG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:25,446 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:24:25,647 - INFO - 开始搜索: 正则表达式='GF0123.*A9CFG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:25,677 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:24:35,584 - INFO - 开始搜索: 正则表达式='HU7202.*5416', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:35,614 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:24:36,031 - INFO - 开始搜索: 正则表达式='HU7202.*5416', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:36,062 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:24:48,375 - INFO - 开始搜索: 正则表达式='JD5347.*B302V', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:48,398 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 68302, 内容: JD5347/31MAY25.B302V.W18Y194.03/07
+2025-06-01 16:24:48,405 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 77957, 内容: JD5347/31MAY25.B302V.W18Y194.03/07
+2025-06-01 16:24:48,410 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:24:59,567 - INFO - 开始搜索: 正则表达式='JL87.*JA839J', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:24:59,600 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:25:00,023 - INFO - 开始搜索: 正则表达式='JL87.*JA839J', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:25:00,056 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:25:00,248 - INFO - 开始搜索: 正则表达式='JL87.*JA839J', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:25:00,282 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:25:04,031 - INFO - 开始搜索: 正则表达式='JL087.*JA839J', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:25:04,052 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50591, 内容: JL087/31.JA839J
+2025-06-01 16:25:04,053 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50621, 内容: JL087/31.JA839J.C30Y156.2/8
+2025-06-01 16:25:04,063 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:25:07,072 - INFO - 开始搜索: 正则表达式='JL0087.*JA839J', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:25:07,106 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:25:09,671 - INFO - 开始搜索: 正则表达式='JL087.*JA839J', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:25:09,693 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50591, 内容: JL087/31.JA839J
+2025-06-01 16:25:09,694 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 50621, 内容: JL087/31.JA839J.C30Y156.2/8
+2025-06-01 16:25:09,705 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:25:47,464 - INFO - 开始搜索: 正则表达式='JL088.*JA839J', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:25:47,490 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 70424, 内容: JL088/31.JA839J
+2025-06-01 16:25:47,493 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 70453, 内容: JL088/31.JA839J.C30Y156.2/8
+2025-06-01 16:25:47,499 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:26:02,488 - INFO - 开始搜索: 正则表达式='K6669.*XU356', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:26:02,529 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:26:02,959 - INFO - 开始搜索: 正则表达式='K6669.*XU356', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:26:02,990 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:26:13,152 - INFO - 开始搜索: 正则表达式='NH923.*JA837A', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:26:13,190 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:26:20,543 - INFO - 开始搜索: 正则表达式='NH0923.*JA837A', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:26:20,570 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 54167, 内容: NH0923/31.JA837A.48/167.2/9
+2025-06-01 16:26:20,573 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 54174, 内容: NH0923/31.JA837A
+2025-06-01 16:26:20,584 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:26:52,047 - INFO - 开始搜索: 正则表达式='NH0924.*JA837A', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:26:52,093 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.05 秒
+2025-06-01 16:26:53,656 - INFO - 开始搜索: 正则表达式='NH0924.*JA837A', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:26:53,686 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:26:53,854 - INFO - 开始搜索: 正则表达式='NH0924.*JA837A', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:26:53,886 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:26:56,119 - INFO - 开始搜索: 正则表达式='NH924.*JA837A', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:26:56,149 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:27:09,894 - INFO - 开始搜索: 正则表达式='OD612.*9MLCU', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:27:09,926 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:27:10,424 - INFO - 开始搜索: 正则表达式='OD612.*9MLCU', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:27:10,456 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:27:14,079 - INFO - 开始搜索: 正则表达式='OD612.*9MLCU', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:27:14,109 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:27:14,312 - INFO - 开始搜索: 正则表达式='OD612.*9MLCU', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:27:14,343 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:27:17,031 - INFO - 开始搜索: 正则表达式='OD0612.*9MLCU', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:27:17,067 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:27:17,952 - INFO - 开始搜索: 正则表达式='OD0612.*9MLCU', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:27:17,982 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:27:21,711 - INFO - 开始搜索: 正则表达式='OD612.*9MLCU', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:27:21,742 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:27:39,510 - INFO - 开始搜索: 正则表达式='OQ2025.*6407', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:27:39,533 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 53419, 内容: OQ2025/31.B6407.Y144.3/5/0
+2025-06-01 16:27:39,542 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 99166, 内容: OQ2025/31.B6407.Y144.3/5/0
+2025-06-01 16:27:39,543 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:27:49,919 - INFO - 开始搜索: 正则表达式='QR874.*A7BEV', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:27:49,947 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60925, 内容: QR874/30.A7BEV.DOH
+2025-06-01 16:27:49,955 - INFO - 搜索完成 - 找到 1 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:28:05,489 - INFO - 开始搜索: 正则表达式='QV882.*RDPL34188', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:05,523 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:05,928 - INFO - 开始搜索: 正则表达式='QV882.*RDPL34188', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:05,961 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:19,998 - INFO - 开始搜索: 正则表达式='SL901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:20,031 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:20,895 - INFO - 开始搜索: 正则表达式='SL901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:20,925 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:22,230 - INFO - 开始搜索: 正则表达式='SL901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:22,261 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:22,815 - INFO - 开始搜索: 正则表达式='SL901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:22,845 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:25,390 - INFO - 开始搜索: 正则表达式='SL0901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:25,425 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:25,926 - INFO - 开始搜索: 正则表达式='SL0901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:25,956 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:26,958 - INFO - 开始搜索: 正则表达式='SL0901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:26,988 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:27,175 - INFO - 开始搜索: 正则表达式='SL0901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:27,205 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:37,318 - INFO - 开始搜索: 正则表达式='SU221.*RA73134', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:37,348 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:40,295 - INFO - 开始搜索: 正则表达式='SU0221.*RA73134', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:40,325 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:40,807 - INFO - 开始搜索: 正则表达式='SU0221.*RA73134', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:40,838 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:46,583 - INFO - 开始搜索: 正则表达式='SV884.*HZARG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:46,621 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:28:46,790 - INFO - 开始搜索: 正则表达式='SV884.*HZARG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:46,820 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:46,998 - INFO - 开始搜索: 正则表达式='SV884.*HZARG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:47,029 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:55,536 - INFO - 开始搜索: 正则表达式='SV884.*HZARG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:55,567 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:58,198 - INFO - 开始搜索: 正则表达式='SV0884.*HZARG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:58,230 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:28:58,638 - INFO - 开始搜索: 正则表达式='SV0884.*HZARG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:28:58,668 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:29:04,095 - INFO - 开始搜索: 正则表达式='SV884.*HZARG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:04,125 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:29:04,294 - INFO - 开始搜索: 正则表达式='SV884.*HZARG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:04,324 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:29:07,575 - INFO - 开始搜索: 正则表达式='SV0884.*HZARG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:07,608 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:29:19,133 - INFO - 开始搜索: 正则表达式='TK73.*TCJJG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:19,164 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:29:19,534 - INFO - 开始搜索: 正则表达式='TK73.*TCJJG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:19,570 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:29:22,230 - INFO - 开始搜索: 正则表达式='TK073.*TCJJG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:22,270 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:29:24,262 - INFO - 开始搜索: 正则表达式='TK0073.*TCJJG', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:24,294 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:29:34,030 - INFO - 开始搜索: 正则表达式='ZH9224.*B326G', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:34,050 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 42679, 内容: ZH9224/30MAY25.B326G.Y174.03/06
+2025-06-01 16:29:34,057 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 43855, 内容: ZH9224/30MAY25.B326G.Y174.03/06
+2025-06-01 16:29:34,069 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:29:43,151 - INFO - 开始搜索: 正则表达式='ZH9224.*B326G', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:43,175 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 42679, 内容: ZH9224/30MAY25.B326G.Y174.03/06
+2025-06-01 16:29:43,177 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 43855, 内容: ZH9224/30MAY25.B326G.Y174.03/06
+2025-06-01 16:29:43,188 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:29:43,367 - INFO - 开始搜索: 正则表达式='ZH9224.*B326G', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:43,394 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 42679, 内容: ZH9224/30MAY25.B326G.Y174.03/06
+2025-06-01 16:29:43,395 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 43855, 内容: ZH9224/30MAY25.B326G.Y174.03/06
+2025-06-01 16:29:43,407 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:29:43,584 - INFO - 开始搜索: 正则表达式='ZH9224.*B326G', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:43,608 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 42679, 内容: ZH9224/30MAY25.B326G.Y174.03/06
+2025-06-01 16:29:43,611 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 43855, 内容: ZH9224/30MAY25.B326G.Y174.03/06
+2025-06-01 16:29:43,622 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:29:43,815 - INFO - 开始搜索: 正则表达式='ZH9224.*B326G', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:29:43,839 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 42679, 内容: ZH9224/30MAY25.B326G.Y174.03/06
+2025-06-01 16:29:43,841 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 43855, 内容: ZH9224/30MAY25.B326G.Y174.03/06
+2025-06-01 16:29:43,853 - INFO - 搜索完成 - 找到 2 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:30:26,184 - INFO - 开始搜索: 正则表达式='ZH9653.*6570', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:30:26,210 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 58831, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:26,215 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 59521, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:26,220 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 67547, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:26,223 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 67644, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:26,229 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 68663, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:26,236 - INFO - 搜索完成 - 找到 5 个匹配项，处理了 1 个文件，耗时 0.05 秒
+2025-06-01 16:30:26,870 - INFO - 开始搜索: 正则表达式='ZH9653.*6570', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:30:26,899 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 58831, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:26,901 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 59521, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:26,907 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 67547, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:26,911 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 67644, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:26,919 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 68663, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:26,928 - INFO - 搜索完成 - 找到 5 个匹配项，处理了 1 个文件，耗时 0.06 秒
+2025-06-01 16:30:27,119 - INFO - 开始搜索: 正则表达式='ZH9653.*6570', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:30:27,145 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 58831, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:27,147 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 59521, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:27,151 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 67547, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:27,154 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 67644, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:27,155 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 68663, 内容: ZH9653/31MAY25.B6570.Y174.02/06
+2025-06-01 16:30:27,162 - INFO - 搜索完成 - 找到 5 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:30:37,965 - INFO - 开始搜索: 正则表达式='ZH9685.*6297', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:30:37,992 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60264, 内容: ZH9685/31MAY25.B6297.J8G18Y126.03/08
+2025-06-01 16:30:37,993 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 60684, 内容: ZH9685/31MAY25.B6297.J8G18Y126.03/08
+2025-06-01 16:30:37,996 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 68624, 内容: ZH9685/31MAY25.B6297.J8G18Y126.03/08
+2025-06-01 16:30:37,997 - INFO - 找到匹配项 - 文件: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt, 行号: 69862, 内容: ZH9685/31MAY25.B6297.J8G18Y126.03/08
+2025-06-01 16:30:38,003 - INFO - 搜索完成 - 找到 4 个匹配项，处理了 1 个文件，耗时 0.04 秒
+2025-06-01 16:31:08,783 - INFO - 开始搜索: 正则表达式='SL901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:31:08,816 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:31:14,351 - INFO - 开始搜索: 正则表达式='SL0901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:31:14,382 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:31:14,638 - INFO - 开始搜索: 正则表达式='SL0901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:31:14,672 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:31:14,870 - INFO - 开始搜索: 正则表达式='SL0901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:31:14,902 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:31:15,126 - INFO - 开始搜索: 正则表达式='SL0901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:31:15,157 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:31:17,638 - INFO - 开始搜索: 正则表达式='SL00901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:31:17,671 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:31:17,901 - INFO - 开始搜索: 正则表达式='SL00901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:31:17,935 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒
+2025-06-01 16:31:18,150 - INFO - 开始搜索: 正则表达式='SL00901.*HSLGT', 目录='C:/Users/yichuan/Downloads/sita_bak0601/after'
+2025-06-01 16:31:18,182 - INFO - 搜索完成 - 未找到匹配项，处理了 1 个文件，耗时 0.03 秒

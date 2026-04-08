@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="el-card max-w-5xl mx-auto el-card-shadow">
+  <div class="el-card__header">
+    <h2 class="text-lg font-bold text-dark">
+      <a href="{{ url_for('view_notebook', id=root_notebook.id) }}" class="text-primary hover:underline">
+        {{ root_notebook.title }}
+      </a>
+      的所有子笔记本
+    </h2>
+  </div>
+  <div class="el-card__body">
+    {% if sub_notebooks %}
+    <div class="notebook-tree">
+      {% for notebook in sub_notebooks %}
+      <div class="mb-2 ml-{{ notebook.level * 4 }}">
+        <div class="flex items-center p-2 rounded-md bg-gray-50 hover:bg-gray-100 transition-custom">
+          <div class="w-2 h-0.5 bg-gray-300 mr-2"></div>
+          <a href="{{ url_for('view_notebook', id=notebook.id) }}" class="flex-1 text-gray-700 hover:text-primary hover:underline">
+            {{ notebook.title }}
+          </a>
+          <span class="text-xs text-gray-400 mr-2">{{ notebook.created_at.strftime('%Y-%m-%d') }}</span>
+          <a href="{{ url_for('add_notebook') }}?parent_id={{ notebook.id }}" class="text-info hover:text-primary transition-custom" title="添加子笔记">
+            <i class="fa fa-plus-circle"></i>
+          </a>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="flex flex-col items-center justify-center py-12">
+      <i class="fa fa-folder-open-o text-gray-300 text-5xl mb-4"></i>
+      <p class="text-gray-500 mb-4">此笔记本下没有子笔记本</p>
+      <a href="{{ url_for('add_notebook') }}?parent_id={{ root_notebook.id }}" class="el-button el-button--primary">
+        <i class="fa fa-plus mr-1"></i> 添加子笔记本
+      </a>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}    

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Results for "{{ query }}"</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .header { display: flex; justify-content: space-between; align-items: center; }
+        .notebook { border: 1px solid #ddd; padding: 10px; margin: 10px 0; }
+        .notebook-title { font-weight: bold; }
+        .search-query { font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Search Results for "{{ query }}"</h2>
+            <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+        </div>
+        
+        {% if notebooks %}
+            {% for notebook in notebooks %}
+                <div class="notebook">
+                    <div class="notebook-title">
+                        <a href="{{ url_for('view_notebook', id=notebook.id) }}">{{ notebook.title }}</a>
+                    </div>
+                    <div class="notebook-meta">
+                        Created: {{ notebook.created_at.strftime('%Y-%m-%d %H:%M') }} | 
+                        Updated: {{ notebook.updated_at.strftime('%Y-%m-%d %H:%M') }}
+                    </div>
+                    <div class="notebook-content">
+                        {{ notebook.content[:100] }}{% if notebook.content|length > 100 %}...{% endif %}
+                    </div>
+                </div>
+            {% endfor %}
+        {% else %}
+            <p>No notebooks found matching your search query.</p>
+        {% endif %}
+    </div>
+</body>
+</html>    

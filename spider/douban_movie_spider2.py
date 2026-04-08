@@ -1,0 +1,147 @@
+import requests
+from bs4 import BeautifulSoup
+import csv
+import time
+import random
+import logging
+import tkinter as tk
+from tkinter import ttk
+
+# 配置日志
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+
+
+class DoubanMovieSpider:
+    def __init__(self, root):
+        self.base_url = 'https://movie.douban.com/top250'
+        self.headers = {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3'}
+        self.data = []
+        self.root = root
+        # 设置窗口大小为 800x600
+        self.root.geometry("800x600")
+        self.progress = ttk.Progressbar(root, orient="horizontal", length=300, mode="determinate")
+        self.progress.pack(pady=10)
+
+        # 创建表格框架
+        tree_frame = tk.Frame(root)
+        tree_frame.pack(pady=10, fill=tk.BOTH, expand=True)
+
+        self.tree = ttk.Treeview(tree_frame, columns=('title', 'rating', 'quote', 'director', 'actors', 'year', 'country',
+                                                      'genre'), show='headings')
+        self.tree.heading('title', text='标题')
+        self.tree.heading('rating', text='评分')
+        self.tree.heading('quote', text='评价')
+        self.tree.heading('director', text='导演')
+        self.tree.heading('actors', text='演员')
+        self.tree.heading('year', text='年份')
+        self.tree.heading('country', text='国家')
+        self.tree.heading('genre', text='类型')
+
+        # 添加垂直滚动条
+        vsb = ttk.Scrollbar(tree_frame, orient="vertical", command=self.tree.yview)
+        vsb.pack(side='right', fill='y')
+        self.tree.configure(yscrollcommand=vsb.set)
+
+        # 添加水平滚动条
+        hsb = ttk.Scrollbar(tree_frame, orient="horizontal", command=self.tree.xview)
+        hsb.pack(side='bottom', fill='x')
+        self.tree.configure(xscrollcommand=hsb.set)
+
+        self.tree.pack(fill=tk.BOTH, expand=True)
+
+    def get_page(self, start):
+        """
+        获取指定页面的数据
+        :param start: 页面起始偏移量
+        :return: 页面的 HTML 内容
+        """
+        try:
+            url = f'{self.base_url}?start={start}'
+            response = requests.get(url, headers=self.headers)
+            response.raise_for_status()
+            response.encoding = response.apparent_encoding
+            return response.text
+        except requests.RequestException as e:
+            logging.error(f"请求页面 {url} 时出错: {e}")
+            return None
+
+    def parse_page(self, html):
+        """
+        解析页面内容，提取电影信息
+        :param html: 页面的 HTML 内容
+        :return: 解析得到的电影信息列表
+        """
+        if not html:
+            return []
+        soup = BeautifulSoup(html, 'html.parser')
+        movie_items = soup.find_all('div', class_='item')
+        movies = []
+        for item in movie_items:
+            try:
+                title = item.find('span', class_='title').text
+                rating = item.find('span', class_='rating_num').text
+                quote = item.find('span', class_='inq')
+                quote = quote.text if quote else '暂无评价'
+                info = item.find('div', class_='bd').p.text.strip().split('\n')
+                director = info[0].split(':')[1].split('/')[0].strip()
+                actors = info[0].split(':')[-1].strip()
+                year = info[1].split('/')[0].strip()
+                country = info[1].split('/')[1].strip()
+                genre = info[1].split('/')[2].strip()
+                movie = {
+                    'title': title,
+                    'rating': rating,
+                    'quote': quote,
+                    'director': director,
+                    'actors': actors,
+                    'year': year,
+                    'country': country,
+                    'genre': genre
+                }
+                movies.append(movie)
+            except (AttributeError, IndexError) as e:
+                logging.error(f"解析电影信息时出错: {e}")
+        return movies
+
+    def save_to_csv(self, filename):
+        """
+        将爬取到的数据保存到 CSV 文件
+        :param filename: 保存的 CSV 文件名
+        """
+        with open(filename, 'w', newline='', encoding='utf-8-sig') as csvfile:
+            fieldnames = ['title', 'rating', 'quote', 'director', 'actors', 'year', 'country', 'genre']
+            writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
+            writer.writeheader()
+            for movie in self.data:
+                writer.writerow(movie)
+        logging.info(f"数据已保存到 {filename}")
+
+    def run(self):
+        total_pages = 10  # 共 10 页
+        for page_num, start in enumerate(range(0, 250, 25), start=1):
+            logging.info(f"正在爬取第 {page_num} 页")
+            html = self.get_page(start)
+            movies = self.parse_page(html)
+            for movie in movies:
+                self.data.append(movie)
+                self.tree.insert('', 'end', values=(
+                    movie['title'], movie['rating'], movie['quote'], movie['director'], movie['actors'], movie['year'],
+                    movie['country'], movie['genre']))
+                self.root.update_idletasks()
+            # 更新进度条
+            progress_percentage = (page_num / total_pages) * 100
+            self.progress['value'] = progress_percentage
+            self.root.update_idletasks()
+            # 随机休眠，避免被反爬机制封禁
+            time.sleep(random.uniform(1, 3))
+        self.save_to_csv('douban_movie_top250.csv')
+
+
+if __name__ == "__main__":
+    root = tk.Tk()
+    root.title("豆瓣电影 Top250 爬虫")
+    spider = DoubanMovieSpider(root)
+    spider.run()
+    root.mainloop()
+    

@@ -1,0 +1,296 @@
+2025-06-01 14:36:27,012 - INFO - 开始搜索正则: '9C6105.*8347'
+2025-06-01 14:36:27,051 - INFO - 正则表达式 '9C6105.*8347' 未找到匹配项
+2025-06-01 14:36:27,053 - INFO - 开始搜索正则: '9C6605.*8347'
+2025-06-01 14:36:27,093 - INFO - 正则表达式 '9C6605.*8347' 未找到匹配项
+2025-06-01 14:36:27,094 - INFO - 开始搜索正则: '9C7007.*8591'
+2025-06-01 14:36:27,139 - INFO - 正则表达式 '9C7007.*8591' 未找到匹配项
+2025-06-01 14:36:27,140 - INFO - 开始搜索正则: '9C7419.*1027'
+2025-06-01 14:36:27,182 - INFO - 正则表达式 '9C7419.*1027' 未找到匹配项
+2025-06-01 14:36:27,184 - INFO - 开始搜索正则: 'AK113.*9MRAK'
+2025-06-01 14:36:27,231 - INFO - 原正则 'AK113.*9MRAK' 未找到匹配项，尝试变体: 'AK01.*9MRAK'
+2025-06-01 14:36:27,232 - INFO - 开始搜索正则: 'AK01.*9MRAK'
+2025-06-01 14:36:27,274 - INFO - 变体正则 'AK01.*9MRAK' 也未找到匹配项
+2025-06-01 14:36:27,275 - INFO - 开始搜索正则: 'AK117.*9MVAG'
+2025-06-01 14:36:27,317 - INFO - 原正则 'AK117.*9MVAG' 未找到匹配项，尝试变体: 'AK01.*9MVAG'
+2025-06-01 14:36:27,318 - INFO - 开始搜索正则: 'AK01.*9MVAG'
+2025-06-01 14:36:27,359 - INFO - 变体正则 'AK01.*9MVAG' 也未找到匹配项
+2025-06-01 14:36:27,359 - INFO - 开始搜索正则: 'AK119.*9MAFD'
+2025-06-01 14:36:27,412 - INFO - 原正则 'AK119.*9MAFD' 未找到匹配项，尝试变体: 'AK01.*9MAFD'
+2025-06-01 14:36:27,412 - INFO - 开始搜索正则: 'AK01.*9MAFD'
+2025-06-01 14:36:27,471 - INFO - 变体正则 'AK01.*9MAFD' 也未找到匹配项
+2025-06-01 14:36:27,473 - INFO - 开始搜索正则: 'AK1394.*9MAGC'
+2025-06-01 14:36:27,523 - INFO - 正则表达式 'AK1394.*9MAGC' 未找到匹配项
+2025-06-01 14:36:27,524 - INFO - 开始搜索正则: 'AK1395.*9MAGC'
+2025-06-01 14:36:27,572 - INFO - 正则表达式 'AK1395.*9MAGC' 未找到匹配项
+2025-06-01 14:36:27,575 - INFO - 开始搜索正则: 'AK1535.*9MRAE'
+2025-06-01 14:36:27,618 - INFO - 正则表达式 'AK1535.*9MRAE' 未找到匹配项
+2025-06-01 14:36:27,620 - INFO - 开始搜索正则: 'AQ1006.*1592'
+2025-06-01 14:36:27,652 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行45324
+2025-06-01 14:36:27,669 - INFO - 开始搜索正则: 'AQ1106.*1551'
+2025-06-01 14:36:27,694 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行45355
+2025-06-01 14:36:27,710 - INFO - 开始搜索正则: 'AQ1168.*1552'
+2025-06-01 14:36:27,747 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行82563
+2025-06-01 14:36:27,753 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行89511
+2025-06-01 14:36:27,764 - INFO - 开始搜索正则: 'AQ1718.*1473'
+2025-06-01 14:36:27,786 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行36313
+2025-06-01 14:36:27,791 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行45168
+2025-06-01 14:36:27,814 - INFO - 开始搜索正则: 'CZ302.*B20AA'
+2025-06-01 14:36:27,854 - INFO - 原正则 'CZ302.*B20AA' 未找到匹配项，尝试变体: 'CZ03.*B20AA'
+2025-06-01 14:36:27,855 - INFO - 开始搜索正则: 'CZ03.*B20AA'
+2025-06-01 14:36:27,876 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行36159
+2025-06-01 14:36:27,892 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行102525
+2025-06-01 14:36:27,905 - INFO - 变体正则 'CZ03.*B20AA' 找到 2 个匹配项
+2025-06-01 14:36:27,906 - INFO - 开始搜索正则: 'CZ304.*1242'
+2025-06-01 14:36:27,943 - INFO - 原正则 'CZ304.*1242' 未找到匹配项，尝试变体: 'CZ03.*1242'
+2025-06-01 14:36:27,944 - INFO - 开始搜索正则: 'CZ03.*1242'
+2025-06-01 14:36:27,966 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行47641
+2025-06-01 14:36:27,980 - INFO - 变体正则 'CZ03.*1242' 找到 1 个匹配项
+2025-06-01 14:36:27,982 - INFO - 开始搜索正则: 'CZ306.*B20CJ'
+2025-06-01 14:36:28,030 - INFO - 原正则 'CZ306.*B20CJ' 未找到匹配项，尝试变体: 'CZ03.*B20CJ'
+2025-06-01 14:36:28,031 - INFO - 开始搜索正则: 'CZ03.*B20CJ'
+2025-06-01 14:36:28,052 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行30857
+2025-06-01 14:36:28,064 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行85155
+2025-06-01 14:36:28,081 - INFO - 变体正则 'CZ03.*B20CJ' 找到 2 个匹配项
+2025-06-01 14:36:28,084 - INFO - 开始搜索正则: 'CZ3116.*6739'
+2025-06-01 14:36:28,110 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行49891
+2025-06-01 14:36:28,128 - INFO - 开始搜索正则: 'CZ312.*7588'
+2025-06-01 14:36:28,169 - INFO - 原正则 'CZ312.*7588' 未找到匹配项，尝试变体: 'CZ03.*7588'
+2025-06-01 14:36:28,170 - INFO - 开始搜索正则: 'CZ03.*7588'
+2025-06-01 14:36:28,194 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行20163
+2025-06-01 14:36:28,208 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行73596
+2025-06-01 14:36:28,221 - INFO - 变体正则 'CZ03.*7588' 找到 2 个匹配项
+2025-06-01 14:36:28,225 - INFO - 开始搜索正则: 'CZ3195.*5290'
+2025-06-01 14:36:28,256 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行83025
+2025-06-01 14:36:28,257 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行83045
+2025-06-01 14:36:28,266 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行91372
+2025-06-01 14:36:28,282 - INFO - 开始搜索正则: 'CZ3198.*B30EE'
+2025-06-01 14:36:28,322 - INFO - 正则表达式 'CZ3198.*B30EE' 未找到匹配项
+2025-06-01 14:36:28,324 - INFO - 开始搜索正则: 'CZ322.*1297'
+2025-06-01 14:36:28,359 - INFO - 原正则 'CZ322.*1297' 未找到匹配项，尝试变体: 'CZ03.*1297'
+2025-06-01 14:36:28,360 - INFO - 开始搜索正则: 'CZ03.*1297'
+2025-06-01 14:36:28,384 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行54368
+2025-06-01 14:36:28,402 - INFO - 变体正则 'CZ03.*1297' 找到 1 个匹配项
+2025-06-01 14:36:28,404 - INFO - 开始搜索正则: 'CZ3221.*B655V'
+2025-06-01 14:36:28,419 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行2438
+2025-06-01 14:36:28,437 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行50901
+2025-06-01 14:36:28,462 - INFO - 开始搜索正则: 'CZ324.*6785'
+2025-06-01 14:36:28,507 - INFO - 原正则 'CZ324.*6785' 未找到匹配项，尝试变体: 'CZ03.*6785'
+2025-06-01 14:36:28,508 - INFO - 开始搜索正则: 'CZ03.*6785'
+2025-06-01 14:36:28,539 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行54769
+2025-06-01 14:36:28,557 - INFO - 变体正则 'CZ03.*6785' 找到 1 个匹配项
+2025-06-01 14:36:28,562 - INFO - 开始搜索正则: 'CZ326.*8362'
+2025-06-01 14:36:28,608 - INFO - 原正则 'CZ326.*8362' 未找到匹配项，尝试变体: 'CZ03.*8362'
+2025-06-01 14:36:28,609 - INFO - 开始搜索正则: 'CZ03.*8362'
+2025-06-01 14:36:28,622 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行2512
+2025-06-01 14:36:28,635 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行54268
+2025-06-01 14:36:28,647 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行102465
+2025-06-01 14:36:28,660 - INFO - 变体正则 'CZ03.*8362' 找到 3 个匹配项
+2025-06-01 14:36:28,665 - INFO - 开始搜索正则: 'CZ334.*1167'
+2025-06-01 14:36:28,704 - INFO - 原正则 'CZ334.*1167' 未找到匹配项，尝试变体: 'CZ03.*1167'
+2025-06-01 14:36:28,704 - INFO - 开始搜索正则: 'CZ03.*1167'
+2025-06-01 14:36:28,730 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行52739
+2025-06-01 14:36:28,741 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行97490
+2025-06-01 14:36:28,754 - INFO - 变体正则 'CZ03.*1167' 找到 2 个匹配项
+2025-06-01 14:36:28,755 - INFO - 开始搜索正则: 'CZ338.*B32ET'
+2025-06-01 14:36:28,803 - INFO - 原正则 'CZ338.*B32ET' 未找到匹配项，尝试变体: 'CZ03.*B32ET'
+2025-06-01 14:36:28,805 - INFO - 开始搜索正则: 'CZ03.*B32ET'
+2025-06-01 14:36:28,847 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行72310
+2025-06-01 14:36:28,861 - INFO - 变体正则 'CZ03.*B32ET' 找到 1 个匹配项
+2025-06-01 14:36:28,862 - INFO - 开始搜索正则: 'CZ340.*6776'
+2025-06-01 14:36:28,916 - INFO - 原正则 'CZ340.*6776' 未找到匹配项，尝试变体: 'CZ03.*6776'
+2025-06-01 14:36:28,917 - INFO - 开始搜索正则: 'CZ03.*6776'
+2025-06-01 14:36:28,954 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行57460
+2025-06-01 14:36:28,963 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行105317
+2025-06-01 14:36:28,966 - INFO - 变体正则 'CZ03.*6776' 找到 2 个匹配项
+2025-06-01 14:36:28,968 - INFO - 开始搜索正则: 'CZ344.*B20E8'
+2025-06-01 14:36:29,020 - INFO - 原正则 'CZ344.*B20E8' 未找到匹配项，尝试变体: 'CZ03.*B20E8'
+2025-06-01 14:36:29,021 - INFO - 开始搜索正则: 'CZ03.*B20E8'
+2025-06-01 14:36:29,042 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行35164
+2025-06-01 14:36:29,074 - INFO - 变体正则 'CZ03.*B20E8' 找到 1 个匹配项
+2025-06-01 14:36:29,076 - INFO - 开始搜索正则: 'CZ350.*B309W'
+2025-06-01 14:36:29,093 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行25605
+2025-06-01 14:36:29,103 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行25650
+2025-06-01 14:36:29,113 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行32439
+2025-06-01 14:36:29,144 - INFO - 开始搜索正则: 'CZ3510.*B303X'
+2025-06-01 14:36:29,181 - INFO - 正则表达式 'CZ3510.*B303X' 未找到匹配项
+2025-06-01 14:36:29,184 - INFO - 开始搜索正则: 'CZ352.*B20CS'
+2025-06-01 14:36:29,224 - INFO - 原正则 'CZ352.*B20CS' 未找到匹配项，尝试变体: 'CZ03.*B20CS'
+2025-06-01 14:36:29,224 - INFO - 开始搜索正则: 'CZ03.*B20CS'
+2025-06-01 14:36:29,250 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行53241
+2025-06-01 14:36:29,265 - INFO - 变体正则 'CZ03.*B20CS' 找到 1 个匹配项
+2025-06-01 14:36:29,267 - INFO - 开始搜索正则: 'CZ354.*B225D'
+2025-06-01 14:36:29,316 - INFO - 原正则 'CZ354.*B225D' 未找到匹配项，尝试变体: 'CZ03.*B225D'
+2025-06-01 14:36:29,317 - INFO - 开始搜索正则: 'CZ03.*B225D'
+2025-06-01 14:36:29,342 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行72812
+2025-06-01 14:36:29,354 - INFO - 变体正则 'CZ03.*B225D' 找到 1 个匹配项
+2025-06-01 14:36:29,356 - INFO - 开始搜索正则: 'CZ362.*B20C8'
+2025-06-01 14:36:29,396 - INFO - 原正则 'CZ362.*B20C8' 未找到匹配项，尝试变体: 'CZ03.*B20C8'
+2025-06-01 14:36:29,397 - INFO - 开始搜索正则: 'CZ03.*B20C8'
+2025-06-01 14:36:29,430 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行56999
+2025-06-01 14:36:29,445 - INFO - 变体正则 'CZ03.*B20C8' 找到 1 个匹配项
+2025-06-01 14:36:29,446 - INFO - 开始搜索正则: 'CZ366.*1175'
+2025-06-01 14:36:29,486 - INFO - 原正则 'CZ366.*1175' 未找到匹配项，尝试变体: 'CZ03.*1175'
+2025-06-01 14:36:29,487 - INFO - 开始搜索正则: 'CZ03.*1175'
+2025-06-01 14:36:29,510 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行53214
+2025-06-01 14:36:29,523 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行104733
+2025-06-01 14:36:29,537 - INFO - 变体正则 'CZ03.*1175' 找到 2 个匹配项
+2025-06-01 14:36:29,538 - INFO - 开始搜索正则: 'CZ372.*B32EV'
+2025-06-01 14:36:29,562 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行57446
+2025-06-01 14:36:29,586 - INFO - 开始搜索正则: 'CZ382.*B324S'
+2025-06-01 14:36:29,722 - INFO - 原正则 'CZ382.*B324S' 未找到匹配项，尝试变体: 'CZ03.*B324S'
+2025-06-01 14:36:29,723 - INFO - 开始搜索正则: 'CZ03.*B324S'
+2025-06-01 14:36:29,774 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行53528
+2025-06-01 14:36:29,820 - INFO - 变体正则 'CZ03.*B324S' 找到 1 个匹配项
+2025-06-01 14:36:29,822 - INFO - 开始搜索正则: 'CZ384.*8360'
+2025-06-01 14:36:29,946 - INFO - 原正则 'CZ384.*8360' 未找到匹配项，尝试变体: 'CZ03.*8360'
+2025-06-01 14:36:29,947 - INFO - 开始搜索正则: 'CZ03.*8360'
+2025-06-01 14:36:29,997 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行47619
+2025-06-01 14:36:30,014 - INFO - 变体正则 'CZ03.*8360' 找到 1 个匹配项
+2025-06-01 14:36:30,016 - INFO - 开始搜索正则: 'CZ386.*7588'
+2025-06-01 14:36:30,082 - INFO - 原正则 'CZ386.*7588' 未找到匹配项，尝试变体: 'CZ03.*7588'
+2025-06-01 14:36:30,084 - INFO - 开始搜索正则: 'CZ03.*7588'
+2025-06-01 14:36:30,121 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行20163
+2025-06-01 14:36:30,146 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行73596
+2025-06-01 14:36:30,157 - INFO - 变体正则 'CZ03.*7588' 找到 2 个匹配项
+2025-06-01 14:36:30,158 - INFO - 开始搜索正则: 'CZ390.*B20DM'
+2025-06-01 14:36:30,223 - INFO - 原正则 'CZ390.*B20DM' 未找到匹配项，尝试变体: 'CZ03.*B20DM'
+2025-06-01 14:36:30,224 - INFO - 开始搜索正则: 'CZ03.*B20DM'
+2025-06-01 14:36:30,273 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行21928
+2025-06-01 14:36:30,301 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行69786
+2025-06-01 14:36:30,362 - INFO - 变体正则 'CZ03.*B20DM' 找到 2 个匹配项
+2025-06-01 14:36:30,364 - INFO - 开始搜索正则: 'CZ392.*1128'
+2025-06-01 14:36:30,413 - INFO - 原正则 'CZ392.*1128' 未找到匹配项，尝试变体: 'CZ03.*1128'
+2025-06-01 14:36:30,416 - INFO - 开始搜索正则: 'CZ03.*1128'
+2025-06-01 14:36:30,476 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行1872
+2025-06-01 14:36:30,504 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行46444
+2025-06-01 14:36:30,540 - INFO - 变体正则 'CZ03.*1128' 找到 2 个匹配项
+2025-06-01 14:36:30,541 - INFO - 开始搜索正则: 'CZ394.*B32KY'
+2025-06-01 14:36:30,605 - INFO - 原正则 'CZ394.*B32KY' 未找到匹配项，尝试变体: 'CZ03.*B32KY'
+2025-06-01 14:36:30,606 - INFO - 开始搜索正则: 'CZ03.*B32KY'
+2025-06-01 14:36:30,633 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行50394
+2025-06-01 14:36:30,660 - INFO - 变体正则 'CZ03.*B32KY' 找到 1 个匹配项
+2025-06-01 14:36:30,665 - INFO - 开始搜索正则: 'CZ396.*B30F6'
+2025-06-01 14:36:30,691 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行57191
+2025-06-01 14:36:30,718 - INFO - 开始搜索正则: 'CZ3961.*B32JY'
+2025-06-01 14:36:30,757 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行75655
+2025-06-01 14:36:30,758 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行76008
+2025-06-01 14:36:30,769 - INFO - 开始搜索正则: 'CZ3962.*B32JY'
+2025-06-01 14:36:30,866 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行83419
+2025-06-01 14:36:30,875 - INFO - 开始搜索正则: 'CZ398.*2408'
+2025-06-01 14:36:30,973 - INFO - 原正则 'CZ398.*2408' 未找到匹配项，尝试变体: 'CZ03.*2408'
+2025-06-01 14:36:30,974 - INFO - 开始搜索正则: 'CZ03.*2408'
+2025-06-01 14:36:31,005 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行81218
+2025-06-01 14:36:31,014 - INFO - 变体正则 'CZ03.*2408' 找到 1 个匹配项
+2025-06-01 14:36:31,040 - INFO - 开始搜索正则: 'CZ6412.*6068'
+2025-06-01 14:36:31,078 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行62972
+2025-06-01 14:36:31,118 - INFO - 开始搜索正则: 'CZ6463.*6786'
+2025-06-01 14:36:31,146 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行1352
+2025-06-01 14:36:31,177 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行49358
+2025-06-01 14:36:31,194 - INFO - 开始搜索正则: 'CZ656.*B30CE'
+2025-06-01 14:36:31,254 - INFO - 原正则 'CZ656.*B30CE' 未找到匹配项，尝试变体: 'CZ06.*B30CE'
+2025-06-01 14:36:31,255 - INFO - 开始搜索正则: 'CZ06.*B30CE'
+2025-06-01 14:36:31,304 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行46923
+2025-06-01 14:36:31,305 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行46996
+2025-06-01 14:36:31,328 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行95952
+2025-06-01 14:36:31,359 - INFO - 变体正则 'CZ06.*B30CE' 找到 3 个匹配项
+2025-06-01 14:36:31,361 - INFO - 开始搜索正则: 'CZ6589.*5445'
+2025-06-01 14:36:31,387 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行38530
+2025-06-01 14:36:31,388 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行38567
+2025-06-01 14:36:31,409 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行44621
+2025-06-01 14:36:31,418 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行87034
+2025-06-01 14:36:31,441 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行87055
+2025-06-01 14:36:31,463 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行92655
+2025-06-01 14:36:31,489 - INFO - 开始搜索正则: 'CZ678.*B30AL'
+2025-06-01 14:36:31,514 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行60078
+2025-06-01 14:36:31,515 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行60169
+2025-06-01 14:36:31,543 - INFO - 开始搜索正则: 'CZ6835.*1165'
+2025-06-01 14:36:31,579 - INFO - 正则表达式 'CZ6835.*1165' 未找到匹配项
+2025-06-01 14:36:31,582 - INFO - 开始搜索正则: 'CZ8315.*1175'
+2025-06-01 14:36:31,614 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行75782
+2025-06-01 14:36:31,645 - INFO - 开始搜索正则: 'ET607.*ETASK'
+2025-06-01 14:36:31,688 - INFO - 原正则 'ET607.*ETASK' 未找到匹配项，尝试变体: 'ET06.*ETASK'
+2025-06-01 14:36:31,689 - INFO - 开始搜索正则: 'ET06.*ETASK'
+2025-06-01 14:36:31,728 - INFO - 变体正则 'ET06.*ETASK' 也未找到匹配项
+2025-06-01 14:36:31,731 - INFO - 开始搜索正则: 'FD531.*HSCBF'
+2025-06-01 14:36:31,770 - INFO - 原正则 'FD531.*HSCBF' 未找到匹配项，尝试变体: 'FD05.*HSCBF'
+2025-06-01 14:36:31,771 - INFO - 开始搜索正则: 'FD05.*HSCBF'
+2025-06-01 14:36:31,807 - INFO - 变体正则 'FD05.*HSCBF' 也未找到匹配项
+2025-06-01 14:36:31,810 - INFO - 开始搜索正则: 'GF122.*A9CFG'
+2025-06-01 14:36:31,850 - INFO - 原正则 'GF122.*A9CFG' 未找到匹配项，尝试变体: 'GF01.*A9CFG'
+2025-06-01 14:36:31,851 - INFO - 开始搜索正则: 'GF01.*A9CFG'
+2025-06-01 14:36:31,892 - INFO - 变体正则 'GF01.*A9CFG' 也未找到匹配项
+2025-06-01 14:36:31,893 - INFO - 开始搜索正则: 'GF123.*A9CFG'
+2025-06-01 14:36:31,943 - INFO - 原正则 'GF123.*A9CFG' 未找到匹配项，尝试变体: 'GF01.*A9CFG'
+2025-06-01 14:36:31,944 - INFO - 开始搜索正则: 'GF01.*A9CFG'
+2025-06-01 14:36:32,012 - INFO - 变体正则 'GF01.*A9CFG' 也未找到匹配项
+2025-06-01 14:36:32,013 - INFO - 开始搜索正则: 'HU7202.*5416'
+2025-06-01 14:36:32,053 - INFO - 正则表达式 'HU7202.*5416' 未找到匹配项
+2025-06-01 14:36:32,054 - INFO - 开始搜索正则: 'JD5347.*B302V'
+2025-06-01 14:36:32,084 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行68302
+2025-06-01 14:36:32,117 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行77957
+2025-06-01 14:36:32,150 - INFO - 开始搜索正则: 'JD5348.*8541'
+2025-06-01 14:36:32,217 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行34388
+2025-06-01 14:36:32,246 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行43121
+2025-06-01 14:36:32,287 - INFO - 开始搜索正则: 'JL87.*JA839J'
+2025-06-01 14:36:32,352 - INFO - 正则表达式 'JL87.*JA839J' 未找到匹配项
+2025-06-01 14:36:32,354 - INFO - 开始搜索正则: 'JL88.*JA839J'
+2025-06-01 14:36:32,393 - INFO - 正则表达式 'JL88.*JA839J' 未找到匹配项
+2025-06-01 14:36:32,395 - INFO - 开始搜索正则: 'K6669.*XU356'
+2025-06-01 14:36:32,434 - INFO - 正则表达式 'K6669.*XU356' 未找到匹配项
+2025-06-01 14:36:32,436 - INFO - 开始搜索正则: 'MU2301.*B326Z'
+2025-06-01 14:36:32,473 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行58611
+2025-06-01 14:36:32,474 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行58628
+2025-06-01 14:36:32,531 - INFO - 开始搜索正则: 'NH923.*JA837A'
+2025-06-01 14:36:32,569 - INFO - 原正则 'NH923.*JA837A' 未找到匹配项，尝试变体: 'NH09.*JA837A'
+2025-06-01 14:36:32,570 - INFO - 开始搜索正则: 'NH09.*JA837A'
+2025-06-01 14:36:32,598 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行54167
+2025-06-01 14:36:32,600 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行54174
+2025-06-01 14:36:32,635 - INFO - 变体正则 'NH09.*JA837A' 找到 2 个匹配项
+2025-06-01 14:36:32,636 - INFO - 开始搜索正则: 'NH924.*JA837A'
+2025-06-01 14:36:32,677 - INFO - 原正则 'NH924.*JA837A' 未找到匹配项，尝试变体: 'NH09.*JA837A'
+2025-06-01 14:36:32,678 - INFO - 开始搜索正则: 'NH09.*JA837A'
+2025-06-01 14:36:32,730 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行54167
+2025-06-01 14:36:32,731 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行54174
+2025-06-01 14:36:32,758 - INFO - 变体正则 'NH09.*JA837A' 找到 2 个匹配项
+2025-06-01 14:36:32,761 - INFO - 开始搜索正则: 'OD612.*9MLCU'
+2025-06-01 14:36:32,798 - INFO - 原正则 'OD612.*9MLCU' 未找到匹配项，尝试变体: 'OD06.*9MLCU'
+2025-06-01 14:36:32,799 - INFO - 开始搜索正则: 'OD06.*9MLCU'
+2025-06-01 14:36:32,836 - INFO - 变体正则 'OD06.*9MLCU' 也未找到匹配项
+2025-06-01 14:36:32,839 - INFO - 开始搜索正则: 'OQ2025.*6407'
+2025-06-01 14:36:32,865 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行53419
+2025-06-01 14:36:32,875 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行99166
+2025-06-01 14:36:32,879 - INFO - 开始搜索正则: 'QR874.*A7BEV'
+2025-06-01 14:36:32,930 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行60925
+2025-06-01 14:36:32,988 - INFO - 开始搜索正则: 'QV882.*RDPL34188'
+2025-06-01 14:36:33,024 - INFO - 原正则 'QV882.*RDPL34188' 未找到匹配项，尝试变体: 'QV08.*RDPL34188'
+2025-06-01 14:36:33,025 - INFO - 开始搜索正则: 'QV08.*RDPL34188'
+2025-06-01 14:36:33,071 - INFO - 变体正则 'QV08.*RDPL34188' 也未找到匹配项
+2025-06-01 14:36:33,074 - INFO - 开始搜索正则: 'SL901.*HSLGT'
+2025-06-01 14:36:33,119 - INFO - 原正则 'SL901.*HSLGT' 未找到匹配项，尝试变体: 'SL09.*HSLGT'
+2025-06-01 14:36:33,119 - INFO - 开始搜索正则: 'SL09.*HSLGT'
+2025-06-01 14:36:33,188 - INFO - 变体正则 'SL09.*HSLGT' 也未找到匹配项
+2025-06-01 14:36:33,209 - INFO - 开始搜索正则: 'SU221.*RA73134'
+2025-06-01 14:36:33,252 - INFO - 原正则 'SU221.*RA73134' 未找到匹配项，尝试变体: 'SU02.*RA73134'
+2025-06-01 14:36:33,253 - INFO - 开始搜索正则: 'SU02.*RA73134'
+2025-06-01 14:36:33,313 - INFO - 变体正则 'SU02.*RA73134' 也未找到匹配项
+2025-06-01 14:36:33,314 - INFO - 开始搜索正则: 'SV884.*HZARG'
+2025-06-01 14:36:33,362 - INFO - 原正则 'SV884.*HZARG' 未找到匹配项，尝试变体: 'SV08.*HZARG'
+2025-06-01 14:36:33,363 - INFO - 开始搜索正则: 'SV08.*HZARG'
+2025-06-01 14:36:33,408 - INFO - 变体正则 'SV08.*HZARG' 也未找到匹配项
+2025-06-01 14:36:33,409 - INFO - 开始搜索正则: 'TK73.*TCJJG'
+2025-06-01 14:36:33,453 - INFO - 正则表达式 'TK73.*TCJJG' 未找到匹配项
+2025-06-01 14:36:33,456 - INFO - 开始搜索正则: 'ZH9224.*B326G'
+2025-06-01 14:36:33,504 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行42679
+2025-06-01 14:36:33,505 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行43855
+2025-06-01 14:36:33,544 - INFO - 开始搜索正则: 'ZH9653.*6570'
+2025-06-01 14:36:33,577 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行58831
+2025-06-01 14:36:33,578 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行59521
+2025-06-01 14:36:33,579 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行67547
+2025-06-01 14:36:33,580 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行67644
+2025-06-01 14:36:33,605 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行68663
+2025-06-01 14:36:33,615 - INFO - 开始搜索正则: 'ZH9685.*6297'
+2025-06-01 14:36:33,670 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行60264
+2025-06-01 14:36:33,693 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行60684
+2025-06-01 14:36:33,695 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行68624
+2025-06-01 14:36:33,695 - INFO - 匹配: C:/Users/yichuan/Downloads/sita_bak0601/after\SITA_FEIFEN截取后0530-0601.txt 行69862
+2025-06-01 14:36:33,706 - INFO - 以下正则表达式未找到匹配项: 9C6105.*8347, 9C6605.*8347, 9C7007.*8591, 9C7419.*1027, AK113.*9MRAK, AK117.*9MVAG, AK119.*9MAFD, AK1394.*9MAGC, AK1395.*9MAGC, AK1535.*9MRAE, CZ3198.*B30EE, CZ3510.*B303X, CZ6835.*1165, ET607.*ETASK, FD531.*HSCBF, GF122.*A9CFG, GF123.*A9CFG, HU7202.*5416, JL87.*JA839J, JL88.*JA839J, K6669.*XU356, OD612.*9MLCU, QV882.*RDPL34188, SL901.*HSLGT, SU221.*RA73134, SV884.*HZARG, TK73.*TCJJG

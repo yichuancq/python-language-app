@@ -1,0 +1,488 @@
+import tkinter as tk
+import random
+import time
+
+class SnakeGame:
+    def __init__(self, master):
+        self.master = master
+        self.master.title("贪吃蛇")
+        self.master.geometry("600x750")  # 增加窗口高度
+        self.master.resizable(False, False)
+        
+        # 设置中文字体
+        self.font_family = ("SimHei", "WenQuanYi Micro Hei", "Heiti TC")
+        
+        # 游戏参数
+        self.width = 600  # 游戏区域宽度
+        self.height = 600  # 游戏区域高度
+        self.grid_size = 20  # 网格大小
+        self.speed = 150  # 初始速度（毫秒）
+        self.score = 0  # 分数
+        self.game_over = False
+        self.paused = False
+        self.auto_mode = False  # 自动模式开关
+        
+        # 颜色定义
+        self.bg_color = "#000000"  # 背景色
+        self.head_color = "#00CC00"  # 蛇头颜色
+        self.food_color = "#FF0000"  # 食物颜色
+        self.text_color = "#FFFFFF"  # 文字颜色
+        
+        # 随机颜色列表（蛇身可能的颜色）
+        self.snake_colors = [
+            "#FF5733", "#FFC300", "#DAF7A6", "#C70039", "#900C3F", 
+            "#581845", "#FFC300", "#DAF7A6", "#FF5733", "#C70039",
+            "#900C3F", "#581845", "#FF5733", "#C70039", "#900C3F"
+        ]
+        
+        # 创建游戏界面
+        self.create_widgets()
+        
+        # 初始化游戏
+        self.reset_game()
+        
+        # 绑定键盘事件
+        self.master.bind("<KeyPress>", self.key_press)
+    
+    def create_widgets(self):
+        # 创建菜单栏
+        self.menu_bar = tk.Menu(self.master)
+        self.game_menu = tk.Menu(self.menu_bar, tearoff=0)
+        self.game_menu.add_command(label="开始", command=self.start_game)
+        self.game_menu.add_command(label="暂停", command=self.pause_game)
+        self.game_menu.add_command(label="重置", command=self.reset_game)
+        self.game_menu.add_separator()
+        self.game_menu.add_command(label="自动模式", command=self.toggle_auto_mode)
+        self.game_menu.add_separator()
+        self.game_menu.add_command(label="退出", command=self.master.destroy)
+        self.menu_bar.add_cascade(label="游戏", menu=self.game_menu)
+        self.master.config(menu=self.menu_bar)
+        
+        # 创建顶部信息栏
+        self.info_frame = tk.Frame(self.master, bg=self.bg_color, height=50)
+        self.info_frame.pack(fill=tk.X)
+        
+        # 分数显示
+        self.score_label = tk.Label(
+            self.info_frame, 
+            text="分数: 0", 
+            font=(self.font_family[0], 16),
+            bg=self.bg_color,
+            fg=self.text_color
+        )
+        self.score_label.pack(side=tk.LEFT, padx=20, pady=10)
+        
+        # 等级显示
+        self.level_label = tk.Label(
+            self.info_frame, 
+            text="等级: 1", 
+            font=(self.font_family[0], 16),
+            bg=self.bg_color,
+            fg=self.text_color
+        )
+        self.level_label.pack(side=tk.RIGHT, padx=20, pady=10)
+        
+        # 创建游戏画布
+        self.canvas = tk.Canvas(
+            self.master, 
+            width=self.width, 
+            height=self.height, 
+            bg=self.bg_color,
+            highlightthickness=0
+        )
+        self.canvas.pack(pady=(10, 5))  # 调整画布的上下边距
+        
+        # 创建控制按钮框架
+        self.control_frame = tk.Frame(self.master, bg=self.bg_color)
+        self.control_frame.pack(fill=tk.X, pady=10)
+        
+        # 开始按钮
+        self.start_button = tk.Button(
+            self.control_frame, 
+            text="开始", 
+            font=(self.font_family[0], 12),
+            command=self.start_game,
+            bg="#4CAF50",
+            fg="white",
+            width=10
+        )
+        self.start_button.pack(side=tk.LEFT, padx=10)
+        
+        # 暂停按钮
+        self.pause_button = tk.Button(
+            self.control_frame, 
+            text="暂停", 
+            font=(self.font_family[0], 12),
+            command=self.pause_game,
+            bg="#FFC107",
+            fg="white",
+            width=10,
+            state=tk.DISABLED
+        )
+        self.pause_button.pack(side=tk.LEFT, padx=10)
+        
+        # 自动模式按钮
+        self.auto_button = tk.Button(
+            self.control_frame, 
+            text="自动模式", 
+            font=(self.font_family[0], 12),
+            command=self.toggle_auto_mode,
+            bg="#2196F3",
+            fg="white",
+            width=10
+        )
+        self.auto_button.pack(side=tk.LEFT, padx=10)
+        
+        # 重置按钮
+        self.reset_button = tk.Button(
+            self.control_frame, 
+            text="重置", 
+            font=(self.font_family[0], 12),
+            command=self.reset_game,
+            bg="#F44336",
+            fg="white",
+            width=10
+        )
+        self.reset_button.pack(side=tk.RIGHT, padx=10)
+    
+    def reset_game(self):
+        # 重置游戏状态
+        self.snake = [(100, 100), (80, 100), (60, 100)]  # 蛇的初始位置
+        
+        # 初始化蛇身颜色列表
+        self.snake_segment_colors = [
+            self.head_color,  # 蛇头颜色
+            random.choice(self.snake_colors),  # 第一节身体
+            random.choice(self.snake_colors)   # 第二节身体
+        ]
+        
+        self.direction = "Right"  # 初始方向
+        self.next_direction = "Right"  # 下一个方向，防止反向移动
+        self.food = self.create_food()  # 创建食物
+        self.score = 0  # 重置分数
+        self.speed = 150  # 重置速度
+        self.game_over = False
+        self.paused = False
+        self.auto_mode = False
+        self.auto_button.config(bg="#2196F3")
+        
+        # 更新UI
+        self.score_label.config(text=f"分数: {self.score}")
+        self.level_label.config(text=f"等级: {self.get_level()}")
+        
+        # 清空画布并绘制游戏元素
+        self.canvas.delete("all")
+        self.draw_snake()
+        self.draw_food()
+    
+    def create_food(self):
+        # 创建食物，确保不与蛇身重叠
+        while True:
+            x = random.randint(1, (self.width - self.grid_size) // self.grid_size) * self.grid_size
+            y = random.randint(1, (self.height - self.grid_size) // self.grid_size) * self.grid_size
+            
+            # 检查食物是否与蛇身重叠
+            if (x, y) not in self.snake:
+                return (x, y)
+    
+    def draw_snake(self):
+        # 绘制蛇
+        self.canvas.delete("snake")
+        
+        # 绘制蛇头
+        head_x, head_y = self.snake[0]
+        self.canvas.create_rectangle(
+            head_x, head_y, 
+            head_x + self.grid_size, head_y + self.grid_size,
+            fill=self.head_color,
+            outline="",
+            tags="snake"
+        )
+        
+        # 绘制蛇身，每段使用不同颜色
+        for i, segment in enumerate(self.snake[1:]):
+            x, y = segment
+            color = self.snake_segment_colors[i + 1]  # i+1 因为跳过了头部
+            self.canvas.create_rectangle(
+                x, y, 
+                x + self.grid_size, y + self.grid_size,
+                fill=color,
+                outline="",
+                tags="snake"
+            )
+    
+    def draw_food(self):
+        # 绘制食物
+        self.canvas.delete("food")
+        x, y = self.food
+        self.canvas.create_oval(
+            x, y, 
+            x + self.grid_size, y + self.grid_size,
+            fill=self.food_color,
+            outline="",
+            tags="food"
+        )
+    
+    def move_snake(self):
+        # 移动蛇
+        if self.game_over or self.paused:
+            return
+        
+        # 如果是自动模式，计算最佳移动方向
+        if self.auto_mode:
+            self.auto_move()
+        
+        # 更新方向
+        self.direction = self.next_direction
+        
+        # 获取蛇头位置
+        head_x, head_y = self.snake[0]
+        
+        # 根据方向移动蛇头
+        if self.direction == "Up":
+            head_y -= self.grid_size
+        elif self.direction == "Down":
+            head_y += self.grid_size
+        elif self.direction == "Left":
+            head_x -= self.grid_size
+        elif self.direction == "Right":
+            head_x += self.grid_size
+        
+        # 检查是否撞到边界
+        if (head_x < 0 or head_x >= self.width or 
+            head_y < 0 or head_y >= self.height):
+            self.game_over = True
+            self.game_over_screen()
+            return
+        
+        # 检查是否撞到自己
+        if (head_x, head_y) in self.snake:
+            self.game_over = True
+            self.game_over_screen()
+            return
+        
+        # 将新的头部添加到蛇身
+        self.snake.insert(0, (head_x, head_y))
+        # 为新的身体部分添加随机颜色
+        self.snake_segment_colors.insert(1, random.choice(self.snake_colors))
+        
+        # 检查是否吃到食物
+        if (head_x, head_y) == self.food:
+            # 吃到食物，增加分数，生成新食物
+            self.score += 10
+            self.score_label.config(text=f"分数: {self.score}")
+            self.level_label.config(text=f"等级: {self.get_level()}")
+            self.food = self.create_food()
+            self.draw_food()
+            
+            # 每得50分，速度增加
+            if self.score % 50 == 0 and self.speed > 50:
+                self.speed -= 10
+        else:
+            # 没吃到食物，移除尾部
+            self.snake.pop()
+            self.snake_segment_colors.pop()
+        
+        # 绘制更新后的蛇
+        self.draw_snake()
+        
+        # 继续移动
+        self.master.after(self.speed, self.move_snake)
+    
+    def get_level(self):
+        # 根据分数计算等级
+        return min(10, (self.score // 50) + 1)
+    
+    def game_over_screen(self):
+        # 显示游戏结束画面
+        self.canvas.delete("all")
+        self.canvas.create_text(
+            self.width // 2, 
+            self.height // 2 - 30, 
+            text="游戏结束",
+            font=(self.font_family[0], 36),
+            fill=self.text_color
+        )
+        self.canvas.create_text(
+            self.width // 2, 
+            self.height // 2 + 20, 
+            text=f"最终分数: {self.score}",
+            font=(self.font_family[0], 24),
+            fill=self.text_color
+        )
+        self.canvas.create_text(
+            self.width // 2, 
+            self.height // 2 + 70, 
+            text="按开始按钮重新开始",
+            font=(self.font_family[0], 16),
+            fill=self.text_color
+        )
+        
+        # 更新按钮状态
+        self.start_button.config(state=tk.NORMAL)
+        self.pause_button.config(state=tk.DISABLED)
+        self.auto_mode = False
+        self.auto_button.config(bg="#2196F3")
+    
+    def start_game(self):
+        # 开始游戏
+        if self.game_over:
+            self.reset_game()
+        
+        if not hasattr(self, 'game_active') or not self.game_active:
+            self.game_active = True
+            self.start_button.config(state=tk.DISABLED)
+            self.pause_button.config(state=tk.NORMAL)
+            self.move_snake()
+    
+    def pause_game(self):
+        # 暂停/继续游戏
+        if self.game_over:
+            return
+        
+        self.paused = not self.paused
+        
+        if self.paused:
+            self.pause_button.config(text="继续")
+            self.canvas.create_rectangle(
+                self.width // 2 - 100, 
+                self.height // 2 - 50, 
+                self.width // 2 + 100, 
+                self.height // 2 + 50,
+                fill="black",
+                outline="white",
+                width=2
+            )
+            self.canvas.create_text(
+                self.width // 2, 
+                self.height // 2, 
+                text="游戏暂停",
+                font=(self.font_family[0], 24),
+                fill=self.text_color
+            )
+        else:
+            self.pause_button.config(text="暂停")
+            self.canvas.delete("all")
+            self.draw_snake()
+            self.draw_food()
+            # 关键修复：恢复游戏主循环
+            if hasattr(self, 'game_active') and self.game_active:
+                self.move_snake()
+    
+    def toggle_auto_mode(self):
+        # 切换自动模式
+        if self.game_over:
+            return
+        
+        self.auto_mode = not self.auto_mode
+        
+        if self.auto_mode:
+            self.auto_button.config(bg="#4CAF50")  # 绿色表示开启
+            if not hasattr(self, 'game_active') or not self.game_active:
+                self.start_game()
+        else:
+            self.auto_button.config(bg="#2196F3")  # 蓝色表示关闭
+    
+    def auto_move(self):
+        # 自动模式下的移动逻辑
+        head_x, head_y = self.snake[0]
+        food_x, food_y = self.food
+        
+        # 计算与食物的距离
+        dx = food_x - head_x
+        dy = food_y - head_y
+        
+        # 优先水平移动
+        if dx != 0:
+            if dx < 0 and self.direction != "Right":
+                # 食物在左边，尝试向左移动
+                if not self.check_collision("Left"):
+                    self.next_direction = "Left"
+                    return
+            elif dx > 0 and self.direction != "Left":
+                # 食物在右边，尝试向右移动
+                if not self.check_collision("Right"):
+                    self.next_direction = "Right"
+                    return
+        
+        # 其次垂直移动
+        if dy != 0:
+            if dy < 0 and self.direction != "Down":
+                # 食物在上边，尝试向上移动
+                if not self.check_collision("Up"):
+                    self.next_direction = "Up"
+                    return
+            elif dy > 0 and self.direction != "Up":
+                # 食物在下边，尝试向下移动
+                if not self.check_collision("Down"):
+                    self.next_direction = "Down"
+                    return
+        
+        # 如果无法向食物移动，尝试其他方向
+        directions = ["Up", "Down", "Left", "Right"]
+        random.shuffle(directions)
+        
+        for dir in directions:
+            if (dir == "Up" and self.direction != "Down") or \
+               (dir == "Down" and self.direction != "Up") or \
+               (dir == "Left" and self.direction != "Right") or \
+               (dir == "Right" and self.direction != "Left"):
+                if not self.check_collision(dir):
+                    self.next_direction = dir
+                    return
+    
+    def check_collision(self, direction):
+        # 检查特定方向是否会发生碰撞
+        head_x, head_y = self.snake[0]
+        
+        # 计算新的头部位置
+        if direction == "Up":
+            head_y -= self.grid_size
+        elif direction == "Down":
+            head_y += self.grid_size
+        elif direction == "Left":
+            head_x -= self.grid_size
+        elif direction == "Right":
+            head_x += self.grid_size
+        
+        # 检查是否撞到边界
+        if (head_x < 0 or head_x >= self.width or 
+            head_y < 0 or head_y >= self.height):
+            return True
+        
+        # 检查是否撞到自己（忽略尾部，因为蛇在移动时尾部会移动）
+        if (head_x, head_y) in self.snake[1:]:
+            return True
+        
+        return False
+    
+    def key_press(self, event):
+        # 处理键盘事件
+        key = event.keysym
+        
+        # 如果不是自动模式，允许用户控制
+        if not self.auto_mode:
+            # 防止180度转向
+            if (key == "Up" and self.direction != "Down") or \
+               (key == "Down" and self.direction != "Up") or \
+               (key == "Left" and self.direction != "Right") or \
+               (key == "Right" and self.direction != "Left"):
+                self.next_direction = key
+        
+        # 暂停/继续游戏
+        if key == "p" or key == "P":
+            self.pause_game()
+        
+        # 切换自动模式
+        if key == "a" or key == "A":
+            self.toggle_auto_mode()
+        
+        # 重新开始游戏
+        if key == "r" or key == "R" and self.game_over:
+            self.reset_game()
+            self.start_game()
+
+if __name__ == "__main__":
+    root = tk.Tk()
+    game = SnakeGame(root)
+    root.mainloop()

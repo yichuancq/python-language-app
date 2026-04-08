@@ -1,0 +1,300 @@
+2025-06-02 09:23:01,161 - 开始同步 - 源目录: D:\source\sitaBackup, 目标目录: D:\guanhua\sita\tempDir
+2025-06-02 09:23:01,162 - 处理日期目录: D:\source\sitaBackup\20250601 (20250601)
+2025-06-02 09:23:01,163 - 目录 D:\source\sitaBackup\20250601 中没有待处理的文件
+2025-06-02 09:23:01,163 - 处理日期目录: D:\source\sitaBackup\20250602 (20250602)
+2025-06-02 09:23:01,182 - 同步成功: 20250520013711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1794 字节
+2025-06-02 09:23:01,183 - 备份成功: 20250520013711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520013711.txt
+2025-06-02 09:23:01,183 - 删除原文件: D:\source\sitaBackup\20250602\20250520013711.txt
+2025-06-02 09:23:06,198 - 同步成功: 20250520014211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 5124 字节
+2025-06-02 09:23:06,199 - 备份成功: 20250520014211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520014211.txt
+2025-06-02 09:23:06,199 - 删除原文件: D:\source\sitaBackup\20250602\20250520014211.txt
+2025-06-02 09:23:11,206 - 同步成功: 20250520014711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1125 字节
+2025-06-02 09:23:11,208 - 备份成功: 20250520014711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520014711.txt
+2025-06-02 09:23:11,208 - 删除原文件: D:\source\sitaBackup\20250602\20250520014711.txt
+2025-06-02 09:23:16,224 - 同步成功: 20250520020711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 3211 字节
+2025-06-02 09:23:16,226 - 备份成功: 20250520020711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520020711.txt
+2025-06-02 09:23:16,227 - 删除原文件: D:\source\sitaBackup\20250602\20250520020711.txt
+2025-06-02 09:23:21,246 - 同步成功: 20250520021211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2843 字节
+2025-06-02 09:23:21,248 - 备份成功: 20250520021211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520021211.txt
+2025-06-02 09:23:21,248 - 删除原文件: D:\source\sitaBackup\20250602\20250520021211.txt
+2025-06-02 09:23:26,255 - 同步成功: 20250520021711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 966 字节
+2025-06-02 09:23:26,256 - 备份成功: 20250520021711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520021711.txt
+2025-06-02 09:23:26,257 - 删除原文件: D:\source\sitaBackup\20250602\20250520021711.txt
+2025-06-02 09:23:31,267 - 同步成功: 20250520022211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 807 字节
+2025-06-02 09:23:31,269 - 备份成功: 20250520022211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520022211.txt
+2025-06-02 09:23:31,269 - 删除原文件: D:\source\sitaBackup\20250602\20250520022211.txt
+2025-06-02 09:23:36,284 - 同步成功: 20250520022711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1377 字节
+2025-06-02 09:23:36,286 - 备份成功: 20250520022711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520022711.txt
+2025-06-02 09:23:36,286 - 删除原文件: D:\source\sitaBackup\20250602\20250520022711.txt
+2025-06-02 09:23:41,292 - 同步成功: 20250520023711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1341 字节
+2025-06-02 09:23:41,293 - 备份成功: 20250520023711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520023711.txt
+2025-06-02 09:23:41,294 - 删除原文件: D:\source\sitaBackup\20250602\20250520023711.txt
+2025-06-02 09:23:46,304 - 同步成功: 20250520025711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2241 字节
+2025-06-02 09:23:46,305 - 备份成功: 20250520025711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520025711.txt
+2025-06-02 09:23:46,305 - 删除原文件: D:\source\sitaBackup\20250602\20250520025711.txt
+2025-06-02 09:23:51,310 - 同步成功: 20250520030211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 377 字节
+2025-06-02 09:23:51,312 - 备份成功: 20250520030211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520030211.txt
+2025-06-02 09:23:51,312 - 删除原文件: D:\source\sitaBackup\20250602\20250520030211.txt
+2025-06-02 09:23:56,330 - 同步成功: 20250520031211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1216 字节
+2025-06-02 09:23:56,331 - 备份成功: 20250520031211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520031211.txt
+2025-06-02 09:23:56,331 - 删除原文件: D:\source\sitaBackup\20250602\20250520031211.txt
+2025-06-02 09:24:01,348 - 同步成功: 20250520032711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 274 字节
+2025-06-02 09:24:01,349 - 备份成功: 20250520032711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520032711.txt
+2025-06-02 09:24:01,350 - 删除原文件: D:\source\sitaBackup\20250602\20250520032711.txt
+2025-06-02 09:24:06,361 - 同步成功: 20250520033211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 930 字节
+2025-06-02 09:24:06,363 - 备份成功: 20250520033211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520033211.txt
+2025-06-02 09:24:06,363 - 删除原文件: D:\source\sitaBackup\20250602\20250520033211.txt
+2025-06-02 09:24:11,381 - 同步成功: 20250520033711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1756 字节
+2025-06-02 09:24:11,384 - 备份成功: 20250520033711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520033711.txt
+2025-06-02 09:24:11,384 - 删除原文件: D:\source\sitaBackup\20250602\20250520033711.txt
+2025-06-02 09:24:16,395 - 同步成功: 20250520034711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 632 字节
+2025-06-02 09:24:16,396 - 备份成功: 20250520034711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520034711.txt
+2025-06-02 09:24:16,397 - 删除原文件: D:\source\sitaBackup\20250602\20250520034711.txt
+2025-06-02 09:24:21,408 - 同步成功: 20250520035211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1274 字节
+2025-06-02 09:24:21,409 - 备份成功: 20250520035211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520035211.txt
+2025-06-02 09:24:21,410 - 删除原文件: D:\source\sitaBackup\20250602\20250520035211.txt
+2025-06-02 09:24:26,426 - 同步成功: 20250520040711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2089 字节
+2025-06-02 09:24:26,427 - 备份成功: 20250520040711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520040711.txt
+2025-06-02 09:24:26,428 - 删除原文件: D:\source\sitaBackup\20250602\20250520040711.txt
+2025-06-02 09:24:31,443 - 同步成功: 20250520042711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1690 字节
+2025-06-02 09:24:31,445 - 备份成功: 20250520042711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520042711.txt
+2025-06-02 09:24:31,445 - 删除原文件: D:\source\sitaBackup\20250602\20250520042711.txt
+2025-06-02 09:24:36,455 - 同步成功: 20250520043211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2148 字节
+2025-06-02 09:24:36,456 - 备份成功: 20250520043211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520043211.txt
+2025-06-02 09:24:36,456 - 删除原文件: D:\source\sitaBackup\20250602\20250520043211.txt
+2025-06-02 09:24:41,475 - 同步成功: 20250520044711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1310 字节
+2025-06-02 09:24:41,477 - 备份成功: 20250520044711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520044711.txt
+2025-06-02 09:24:41,477 - 删除原文件: D:\source\sitaBackup\20250602\20250520044711.txt
+2025-06-02 09:24:46,487 - 同步成功: 20250520050211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2374 字节
+2025-06-02 09:24:46,488 - 备份成功: 20250520050211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520050211.txt
+2025-06-02 09:24:46,489 - 删除原文件: D:\source\sitaBackup\20250602\20250520050211.txt
+2025-06-02 09:24:51,504 - 同步成功: 20250520050711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1335 字节
+2025-06-02 09:24:51,506 - 备份成功: 20250520050711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520050711.txt
+2025-06-02 09:24:51,506 - 删除原文件: D:\source\sitaBackup\20250602\20250520050711.txt
+2025-06-02 09:24:56,520 - 同步成功: 20250520051211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 943 字节
+2025-06-02 09:24:56,521 - 备份成功: 20250520051211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520051211.txt
+2025-06-02 09:24:56,522 - 删除原文件: D:\source\sitaBackup\20250602\20250520051211.txt
+2025-06-02 09:25:01,527 - 同步成功: 20250520052211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 475 字节
+2025-06-02 09:25:01,528 - 备份成功: 20250520052211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520052211.txt
+2025-06-02 09:25:01,528 - 删除原文件: D:\source\sitaBackup\20250602\20250520052211.txt
+2025-06-02 09:25:06,546 - 同步成功: 20250520052711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2498 字节
+2025-06-02 09:25:06,547 - 备份成功: 20250520052711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520052711.txt
+2025-06-02 09:25:06,547 - 删除原文件: D:\source\sitaBackup\20250602\20250520052711.txt
+2025-06-02 09:25:11,559 - 同步成功: 20250520053211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1762 字节
+2025-06-02 09:25:11,560 - 备份成功: 20250520053211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520053211.txt
+2025-06-02 09:25:11,560 - 删除原文件: D:\source\sitaBackup\20250602\20250520053211.txt
+2025-06-02 09:25:16,573 - 同步成功: 20250520055211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 3646 字节
+2025-06-02 09:25:16,574 - 备份成功: 20250520055211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520055211.txt
+2025-06-02 09:25:16,575 - 删除原文件: D:\source\sitaBackup\20250602\20250520055211.txt
+2025-06-02 09:25:21,584 - 同步成功: 20250520055711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1499 字节
+2025-06-02 09:25:21,585 - 备份成功: 20250520055711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520055711.txt
+2025-06-02 09:25:21,586 - 删除原文件: D:\source\sitaBackup\20250602\20250520055711.txt
+2025-06-02 09:25:26,602 - 同步成功: 20250520061211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 331 字节
+2025-06-02 09:25:26,603 - 备份成功: 20250520061211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520061211.txt
+2025-06-02 09:25:26,604 - 删除原文件: D:\source\sitaBackup\20250602\20250520061211.txt
+2025-06-02 09:25:31,609 - 同步成功: 20250520062211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1875 字节
+2025-06-02 09:25:31,610 - 备份成功: 20250520062211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520062211.txt
+2025-06-02 09:25:31,610 - 删除原文件: D:\source\sitaBackup\20250602\20250520062211.txt
+2025-06-02 09:25:36,619 - 同步成功: 20250520063211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 315 字节
+2025-06-02 09:25:36,620 - 备份成功: 20250520063211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520063211.txt
+2025-06-02 09:25:36,620 - 删除原文件: D:\source\sitaBackup\20250602\20250520063211.txt
+2025-06-02 09:25:41,633 - 同步成功: 20250520063711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1333 字节
+2025-06-02 09:25:41,634 - 备份成功: 20250520063711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520063711.txt
+2025-06-02 09:25:41,634 - 删除原文件: D:\source\sitaBackup\20250602\20250520063711.txt
+2025-06-02 09:25:46,640 - 同步成功: 20250520064211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 4447 字节
+2025-06-02 09:25:46,641 - 备份成功: 20250520064211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520064211.txt
+2025-06-02 09:25:46,641 - 删除原文件: D:\source\sitaBackup\20250602\20250520064211.txt
+2025-06-02 09:25:51,654 - 同步成功: 20250520064711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2258 字节
+2025-06-02 09:25:51,655 - 备份成功: 20250520064711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520064711.txt
+2025-06-02 09:25:51,655 - 删除原文件: D:\source\sitaBackup\20250602\20250520064711.txt
+2025-06-02 09:25:56,663 - 同步成功: 20250520065211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 3526 字节
+2025-06-02 09:25:56,664 - 备份成功: 20250520065211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520065211.txt
+2025-06-02 09:25:56,665 - 删除原文件: D:\source\sitaBackup\20250602\20250520065211.txt
+2025-06-02 09:26:01,670 - 同步成功: 20250520065711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 3879 字节
+2025-06-02 09:26:01,671 - 备份成功: 20250520065711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520065711.txt
+2025-06-02 09:26:01,671 - 删除原文件: D:\source\sitaBackup\20250602\20250520065711.txt
+2025-06-02 09:26:06,676 - 同步成功: 20250520070211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 3633 字节
+2025-06-02 09:26:06,677 - 备份成功: 20250520070211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520070211.txt
+2025-06-02 09:26:06,677 - 删除原文件: D:\source\sitaBackup\20250602\20250520070211.txt
+2025-06-02 09:26:11,681 - 同步成功: 20250520070711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6796 字节
+2025-06-02 09:26:11,682 - 备份成功: 20250520070711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520070711.txt
+2025-06-02 09:26:11,683 - 删除原文件: D:\source\sitaBackup\20250602\20250520070711.txt
+2025-06-02 09:26:16,686 - 同步成功: 20250520071211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 5166 字节
+2025-06-02 09:26:16,688 - 备份成功: 20250520071211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520071211.txt
+2025-06-02 09:26:16,689 - 删除原文件: D:\source\sitaBackup\20250602\20250520071211.txt
+2025-06-02 09:26:21,696 - 同步成功: 20250520071711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6217 字节
+2025-06-02 09:26:21,697 - 备份成功: 20250520071711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520071711.txt
+2025-06-02 09:26:21,698 - 删除原文件: D:\source\sitaBackup\20250602\20250520071711.txt
+2025-06-02 09:26:26,710 - 同步成功: 20250520072211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 7007 字节
+2025-06-02 09:26:26,710 - 备份成功: 20250520072211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520072211.txt
+2025-06-02 09:26:26,711 - 删除原文件: D:\source\sitaBackup\20250602\20250520072211.txt
+2025-06-02 09:26:31,716 - 同步成功: 20250520072711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2729 字节
+2025-06-02 09:26:31,717 - 备份成功: 20250520072711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520072711.txt
+2025-06-02 09:26:31,717 - 删除原文件: D:\source\sitaBackup\20250602\20250520072711.txt
+2025-06-02 09:26:36,725 - 同步成功: 20250520073211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6140 字节
+2025-06-02 09:26:36,727 - 备份成功: 20250520073211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520073211.txt
+2025-06-02 09:26:36,727 - 删除原文件: D:\source\sitaBackup\20250602\20250520073211.txt
+2025-06-02 09:26:41,736 - 同步成功: 20250520073711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 7060 字节
+2025-06-02 09:26:41,737 - 备份成功: 20250520073711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520073711.txt
+2025-06-02 09:26:41,738 - 删除原文件: D:\source\sitaBackup\20250602\20250520073711.txt
+2025-06-02 09:26:46,741 - 同步成功: 20250520074211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6902 字节
+2025-06-02 09:26:46,742 - 备份成功: 20250520074211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520074211.txt
+2025-06-02 09:26:46,743 - 删除原文件: D:\source\sitaBackup\20250602\20250520074211.txt
+2025-06-02 09:26:51,754 - 同步成功: 20250520074711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 5534 字节
+2025-06-02 09:26:51,756 - 备份成功: 20250520074711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520074711.txt
+2025-06-02 09:26:51,757 - 删除原文件: D:\source\sitaBackup\20250602\20250520074711.txt
+2025-06-02 09:26:56,776 - 同步成功: 20250520075211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 16259 字节
+2025-06-02 09:26:56,777 - 备份成功: 20250520075211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520075211.txt
+2025-06-02 09:26:56,777 - 删除原文件: D:\source\sitaBackup\20250602\20250520075211.txt
+2025-06-02 09:27:01,785 - 同步成功: 20250520075711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 8510 字节
+2025-06-02 09:27:01,786 - 备份成功: 20250520075711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520075711.txt
+2025-06-02 09:27:01,786 - 删除原文件: D:\source\sitaBackup\20250602\20250520075711.txt
+2025-06-02 09:27:06,789 - 同步成功: 20250520080211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 5481 字节
+2025-06-02 09:27:06,790 - 备份成功: 20250520080211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520080211.txt
+2025-06-02 09:27:06,790 - 删除原文件: D:\source\sitaBackup\20250602\20250520080211.txt
+2025-06-02 09:27:11,794 - 同步成功: 20250520080711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 7022 字节
+2025-06-02 09:27:11,796 - 备份成功: 20250520080711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520080711.txt
+2025-06-02 09:27:11,796 - 删除原文件: D:\source\sitaBackup\20250602\20250520080711.txt
+2025-06-02 09:27:16,800 - 同步成功: 20250520081211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6573 字节
+2025-06-02 09:27:16,801 - 备份成功: 20250520081211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520081211.txt
+2025-06-02 09:27:16,801 - 删除原文件: D:\source\sitaBackup\20250602\20250520081211.txt
+2025-06-02 09:27:21,814 - 同步成功: 20250520081711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 7652 字节
+2025-06-02 09:27:21,815 - 备份成功: 20250520081711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520081711.txt
+2025-06-02 09:27:21,815 - 删除原文件: D:\source\sitaBackup\20250602\20250520081711.txt
+2025-06-02 09:27:26,834 - 同步成功: 20250520082211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 7709 字节
+2025-06-02 09:27:26,836 - 备份成功: 20250520082211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520082211.txt
+2025-06-02 09:27:26,836 - 删除原文件: D:\source\sitaBackup\20250602\20250520082211.txt
+2025-06-02 09:27:31,843 - 同步成功: 20250520082711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 5535 字节
+2025-06-02 09:27:31,844 - 备份成功: 20250520082711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520082711.txt
+2025-06-02 09:27:31,844 - 删除原文件: D:\source\sitaBackup\20250602\20250520082711.txt
+2025-06-02 09:27:36,855 - 同步成功: 20250520083211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 5602 字节
+2025-06-02 09:27:36,856 - 备份成功: 20250520083211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520083211.txt
+2025-06-02 09:27:36,856 - 删除原文件: D:\source\sitaBackup\20250602\20250520083211.txt
+2025-06-02 09:27:41,866 - 同步成功: 20250520083711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 11004 字节
+2025-06-02 09:27:41,868 - 备份成功: 20250520083711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520083711.txt
+2025-06-02 09:27:41,868 - 删除原文件: D:\source\sitaBackup\20250602\20250520083711.txt
+2025-06-02 09:27:46,873 - 同步成功: 20250520084211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6945 字节
+2025-06-02 09:27:46,875 - 备份成功: 20250520084211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520084211.txt
+2025-06-02 09:27:46,875 - 删除原文件: D:\source\sitaBackup\20250602\20250520084211.txt
+2025-06-02 09:27:51,881 - 同步成功: 20250520084711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 8487 字节
+2025-06-02 09:27:51,882 - 备份成功: 20250520084711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520084711.txt
+2025-06-02 09:27:51,882 - 删除原文件: D:\source\sitaBackup\20250602\20250520084711.txt
+2025-06-02 09:27:56,895 - 同步成功: 20250520085211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 3575 字节
+2025-06-02 09:27:56,896 - 备份成功: 20250520085211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520085211.txt
+2025-06-02 09:27:56,897 - 删除原文件: D:\source\sitaBackup\20250602\20250520085211.txt
+2025-06-02 09:28:01,907 - 同步成功: 20250520085711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 8578 字节
+2025-06-02 09:28:01,909 - 备份成功: 20250520085711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520085711.txt
+2025-06-02 09:28:01,909 - 删除原文件: D:\source\sitaBackup\20250602\20250520085711.txt
+2025-06-02 09:28:06,920 - 同步成功: 20250520090211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 7706 字节
+2025-06-02 09:28:06,922 - 备份成功: 20250520090211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520090211.txt
+2025-06-02 09:28:06,923 - 删除原文件: D:\source\sitaBackup\20250602\20250520090211.txt
+2025-06-02 09:28:11,941 - 同步成功: 20250520090711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 13206 字节
+2025-06-02 09:28:11,941 - 备份成功: 20250520090711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520090711.txt
+2025-06-02 09:28:11,942 - 删除原文件: D:\source\sitaBackup\20250602\20250520090711.txt
+2025-06-02 09:28:16,957 - 同步成功: 20250520091211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 9464 字节
+2025-06-02 09:28:16,958 - 备份成功: 20250520091211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520091211.txt
+2025-06-02 09:28:16,959 - 删除原文件: D:\source\sitaBackup\20250602\20250520091211.txt
+2025-06-02 09:28:21,967 - 同步成功: 20250520091711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 3407 字节
+2025-06-02 09:28:21,968 - 备份成功: 20250520091711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520091711.txt
+2025-06-02 09:28:21,969 - 删除原文件: D:\source\sitaBackup\20250602\20250520091711.txt
+2025-06-02 09:28:26,971 - 同步成功: 20250520092211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 8799 字节
+2025-06-02 09:28:26,972 - 备份成功: 20250520092211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520092211.txt
+2025-06-02 09:28:26,973 - 删除原文件: D:\source\sitaBackup\20250602\20250520092211.txt
+2025-06-02 09:28:31,980 - 同步成功: 20250520092711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 8094 字节
+2025-06-02 09:28:31,981 - 备份成功: 20250520092711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520092711.txt
+2025-06-02 09:28:31,982 - 删除原文件: D:\source\sitaBackup\20250602\20250520092711.txt
+2025-06-02 09:28:36,990 - 同步成功: 20250520093211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 5176 字节
+2025-06-02 09:28:36,991 - 备份成功: 20250520093211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520093211.txt
+2025-06-02 09:28:36,991 - 删除原文件: D:\source\sitaBackup\20250602\20250520093211.txt
+2025-06-02 09:28:42,008 - 同步成功: 20250520093711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6186 字节
+2025-06-02 09:28:42,009 - 备份成功: 20250520093711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520093711.txt
+2025-06-02 09:28:42,010 - 删除原文件: D:\source\sitaBackup\20250602\20250520093711.txt
+2025-06-02 09:28:47,013 - 同步成功: 20250520094211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1067 字节
+2025-06-02 09:28:47,014 - 备份成功: 20250520094211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520094211.txt
+2025-06-02 09:28:47,014 - 删除原文件: D:\source\sitaBackup\20250602\20250520094211.txt
+2025-06-02 09:28:52,025 - 同步成功: 20250520094711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6419 字节
+2025-06-02 09:28:52,026 - 备份成功: 20250520094711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520094711.txt
+2025-06-02 09:28:52,026 - 删除原文件: D:\source\sitaBackup\20250602\20250520094711.txt
+2025-06-02 09:28:57,035 - 同步成功: 20250520095211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6562 字节
+2025-06-02 09:28:57,036 - 备份成功: 20250520095211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520095211.txt
+2025-06-02 09:28:57,037 - 删除原文件: D:\source\sitaBackup\20250602\20250520095211.txt
+2025-06-02 09:29:02,076 - 同步成功: 20250520095711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 8880 字节
+2025-06-02 09:29:02,081 - 备份成功: 20250520095711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520095711.txt
+2025-06-02 09:29:02,084 - 删除原文件: D:\source\sitaBackup\20250602\20250520095711.txt
+2025-06-02 09:29:07,093 - 同步成功: 20250520100211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 3201 字节
+2025-06-02 09:29:07,095 - 备份成功: 20250520100211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520100211.txt
+2025-06-02 09:29:07,096 - 删除原文件: D:\source\sitaBackup\20250602\20250520100211.txt
+2025-06-02 09:29:12,108 - 同步成功: 20250520100711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 11832 字节
+2025-06-02 09:29:12,111 - 备份成功: 20250520100711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520100711.txt
+2025-06-02 09:29:12,112 - 删除原文件: D:\source\sitaBackup\20250602\20250520100711.txt
+2025-06-02 09:29:17,115 - 同步成功: 20250520101211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 9310 字节
+2025-06-02 09:29:17,117 - 备份成功: 20250520101211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520101211.txt
+2025-06-02 09:29:17,118 - 删除原文件: D:\source\sitaBackup\20250602\20250520101211.txt
+2025-06-02 09:29:22,126 - 同步成功: 20250520101711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2249 字节
+2025-06-02 09:29:22,128 - 备份成功: 20250520101711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520101711.txt
+2025-06-02 09:29:22,129 - 删除原文件: D:\source\sitaBackup\20250602\20250520101711.txt
+2025-06-02 09:29:27,144 - 同步成功: 20250520102211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 5139 字节
+2025-06-02 09:29:27,147 - 备份成功: 20250520102211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520102211.txt
+2025-06-02 09:29:27,147 - 删除原文件: D:\source\sitaBackup\20250602\20250520102211.txt
+2025-06-02 09:29:32,158 - 同步成功: 20250520102711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 8626 字节
+2025-06-02 09:29:32,160 - 备份成功: 20250520102711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520102711.txt
+2025-06-02 09:29:32,160 - 删除原文件: D:\source\sitaBackup\20250602\20250520102711.txt
+2025-06-02 09:29:37,175 - 同步成功: 20250520103211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 11989 字节
+2025-06-02 09:29:37,176 - 备份成功: 20250520103211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520103211.txt
+2025-06-02 09:29:37,177 - 删除原文件: D:\source\sitaBackup\20250602\20250520103211.txt
+2025-06-02 09:29:42,179 - 同步成功: 20250520103711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6763 字节
+2025-06-02 09:29:42,180 - 备份成功: 20250520103711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520103711.txt
+2025-06-02 09:29:42,181 - 删除原文件: D:\source\sitaBackup\20250602\20250520103711.txt
+2025-06-02 09:29:47,188 - 同步成功: 20250520104211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 663 字节
+2025-06-02 09:29:47,189 - 备份成功: 20250520104211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520104211.txt
+2025-06-02 09:29:47,189 - 删除原文件: D:\source\sitaBackup\20250602\20250520104211.txt
+2025-06-02 09:29:52,205 - 同步成功: 20250520104711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 7112 字节
+2025-06-02 09:29:52,206 - 备份成功: 20250520104711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520104711.txt
+2025-06-02 09:29:52,207 - 删除原文件: D:\source\sitaBackup\20250602\20250520104711.txt
+2025-06-02 09:29:57,211 - 同步成功: 20250520105211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 8205 字节
+2025-06-02 09:29:57,212 - 备份成功: 20250520105211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520105211.txt
+2025-06-02 09:29:57,212 - 删除原文件: D:\source\sitaBackup\20250602\20250520105211.txt
+2025-06-02 09:30:02,225 - 同步成功: 20250520105711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2887 字节
+2025-06-02 09:30:02,226 - 备份成功: 20250520105711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520105711.txt
+2025-06-02 09:30:02,226 - 删除原文件: D:\source\sitaBackup\20250602\20250520105711.txt
+2025-06-02 09:30:07,235 - 同步成功: 20250520110211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6237 字节
+2025-06-02 09:30:07,236 - 备份成功: 20250520110211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520110211.txt
+2025-06-02 09:30:07,238 - 删除原文件: D:\source\sitaBackup\20250602\20250520110211.txt
+2025-06-02 09:30:12,251 - 同步成功: 20250520110711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 4047 字节
+2025-06-02 09:30:12,252 - 备份成功: 20250520110711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520110711.txt
+2025-06-02 09:30:12,252 - 删除原文件: D:\source\sitaBackup\20250602\20250520110711.txt
+2025-06-02 09:30:17,259 - 同步成功: 20250520111211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 3692 字节
+2025-06-02 09:30:17,260 - 备份成功: 20250520111211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520111211.txt
+2025-06-02 09:30:17,261 - 删除原文件: D:\source\sitaBackup\20250602\20250520111211.txt
+2025-06-02 09:30:22,271 - 同步成功: 20250520111711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 4775 字节
+2025-06-02 09:30:22,272 - 备份成功: 20250520111711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520111711.txt
+2025-06-02 09:30:22,272 - 删除原文件: D:\source\sitaBackup\20250602\20250520111711.txt
+2025-06-02 09:30:27,283 - 同步成功: 20250520112211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 5337 字节
+2025-06-02 09:30:27,284 - 备份成功: 20250520112211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520112211.txt
+2025-06-02 09:30:27,285 - 删除原文件: D:\source\sitaBackup\20250602\20250520112211.txt
+2025-06-02 09:30:32,289 - 同步成功: 20250520112711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1951 字节
+2025-06-02 09:30:32,290 - 备份成功: 20250520112711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520112711.txt
+2025-06-02 09:30:32,290 - 删除原文件: D:\source\sitaBackup\20250602\20250520112711.txt
+2025-06-02 09:30:37,305 - 同步成功: 20250520113211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 3939 字节
+2025-06-02 09:30:37,306 - 备份成功: 20250520113211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520113211.txt
+2025-06-02 09:30:37,307 - 删除原文件: D:\source\sitaBackup\20250602\20250520113211.txt
+2025-06-02 09:30:42,312 - 同步成功: 20250520113711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2256 字节
+2025-06-02 09:30:42,314 - 备份成功: 20250520113711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520113711.txt
+2025-06-02 09:30:42,314 - 删除原文件: D:\source\sitaBackup\20250602\20250520113711.txt
+2025-06-02 09:30:47,324 - 同步成功: 20250520114211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 2908 字节
+2025-06-02 09:30:47,325 - 备份成功: 20250520114211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520114211.txt
+2025-06-02 09:30:47,325 - 删除原文件: D:\source\sitaBackup\20250602\20250520114211.txt
+2025-06-02 09:30:52,329 - 同步成功: 20250520114711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 1395 字节
+2025-06-02 09:30:52,332 - 备份成功: 20250520114711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520114711.txt
+2025-06-02 09:30:52,332 - 删除原文件: D:\source\sitaBackup\20250602\20250520114711.txt
+2025-06-02 09:30:57,342 - 同步成功: 20250520115211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 7537 字节
+2025-06-02 09:30:57,344 - 备份成功: 20250520115211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520115211.txt
+2025-06-02 09:30:57,344 - 删除原文件: D:\source\sitaBackup\20250602\20250520115211.txt
+2025-06-02 09:31:02,350 - 同步成功: 20250520115711.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 3683 字节
+2025-06-02 09:31:02,351 - 备份成功: 20250520115711.txt -> D:\source\sitaBackup\20250602\syncBak\20250520115711.txt
+2025-06-02 09:31:02,352 - 删除原文件: D:\source\sitaBackup\20250602\20250520115711.txt
+2025-06-02 09:31:07,364 - 同步成功: 20250520120211.txt -> D:\guanhua\sita\tempDir\SITA_FEIFEN.txt, 大小: 6362 字节
+2025-06-02 09:31:07,365 - 备份成功: 20250520120211.txt -> D:\source\sitaBackup\20250602\syncBak\20250520120211.txt
+2025-06-02 09:31:07,365 - 删除原文件: D:\source\sitaBackup\20250602\20250520120211.txt
+2025-06-02 09:31:12,365 - 目标文件存在: D:\guanhua\sita\tempDir\SITA_FEIFEN.txt，跳过当前文件
+2025-06-02 09:31:12,365 - 目录 D:\source\sitaBackup\20250602 未完全处理，等待下一次同步

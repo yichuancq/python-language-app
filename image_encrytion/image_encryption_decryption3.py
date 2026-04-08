@@ -1,0 +1,195 @@
+import tkinter as tk
+from tkinter import ttk, filedialog
+from PIL import Image, ImageTk
+from cryptography.fernet import Fernet
+import os
+import threading
+import logging
+
+# 配置日志
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+
+
+class ImageEncryptDecrypt:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("图片批量加密和解密")
+        self.root.geometry("800x600")
+        self.root.configure(bg="#f0f0f0")
+
+        style = ttk.Style()
+        style.theme_use('clam')
+        style.configure("Treeview", background="#ffffff", foreground="black", fieldbackground="#ffffff")
+        style.map("Treeview", background=[('selected', '#99c9ff')])
+        style.configure("TButton", padding=6, relief="flat", background="#e0e0e0")
+        style.map("TButton", background=[('active', '#d0d0d0')])
+        style.configure("Horizontal.TProgressbar", background="#007acc")
+
+        # 创建表格框架
+        self.tree_frame = tk.Frame(root, bg="#f0f0f0")
+        self.tree_frame.pack(pady=20, fill=tk.BOTH, expand=True)
+
+        # 创建表格
+        self.tree = ttk.Treeview(self.tree_frame, columns=('文件名', '状态'), show='headings')
+        self.tree.heading('文件名', text='文件名')
+        self.tree.heading('状态', text='状态')
+        self.tree.pack(fill=tk.BOTH, expand=True)
+
+        # 创建垂直滚动条
+        vsb = ttk.Scrollbar(self.tree_frame, orient="vertical", command=self.tree.yview)
+        vsb.pack(side='right', fill='y')
+        self.tree.configure(yscrollcommand=vsb.set)
+
+        # 创建水平滚动条
+        hsb = ttk.Scrollbar(self.tree_frame, orient="horizontal", command=self.tree.xview)
+        hsb.pack(side='bottom', fill='x')
+        self.tree.configure(xscrollcommand=hsb.set)
+
+        # 创建进度条框架
+        self.progress_frame = tk.Frame(root, bg="#f0f0f0")
+        self.progress_frame.pack(side=tk.BOTTOM, fill=tk.X, padx=10, pady=10)
+
+        # 创建进度条
+        self.progress = ttk.Progressbar(self.progress_frame, orient="horizontal", length=780, mode="determinate")
+        self.progress.pack(side=tk.LEFT, fill=tk.X, expand=True)
+
+        # 创建进度标签
+        self.progress_label = tk.Label(self.progress_frame, text="0%", bg="#f0f0f0")
+        self.progress_label.pack(side=tk.RIGHT, padx=10)
+
+        # 创建操作按钮框架
+        button_frame = tk.Frame(root, bg="#f0f0f0")
+        button_frame.pack(side=tk.BOTTOM, pady=10)
+
+        # 创建打开按钮
+        self.open_button = ttk.Button(button_frame, text="打开文件夹", command=self.open_folder)
+        self.open_button.pack(side=tk.LEFT, padx=10)
+
+        # 创建加密按钮
+        self.encrypt_button = ttk.Button(button_frame, text="加密", command=self.start_encryption, state=tk.DISABLED)
+        self.encrypt_button.pack(side=tk.LEFT, padx=10)
+
+        # 创建解密按钮
+        self.decrypt_button = ttk.Button(button_frame, text="解密", command=self.start_decryption, state=tk.DISABLED)
+        self.decrypt_button.pack(side=tk.LEFT, padx=10)
+
+        # 加载或生成密钥
+        self.key_file = 'encryption_key.key'
+        if os.path.exists(self.key_file):
+            with open(self.key_file, 'rb') as f:
+                self.key = f.read()
+        else:
+            self.key = Fernet.generate_key()
+            with open(self.key_file, 'wb') as f:
+                f.write(self.key)
+        self.cipher_suite = Fernet(self.key)
+        self.image_files = []
+        self.ENCRYPTED_SUFFIX = ".encrypted"
+        self.SUPPORTED_EXTENSIONS = ('.png', '.jpg', '.jpeg')
+
+    def is_supported_image(self, file_name):
+        """检查文件是否为支持的图片类型（包括加密后的）"""
+        for ext in self.SUPPORTED_EXTENSIONS:
+            if file_name.lower().endswith(ext) or file_name.lower().endswith(ext + self.ENCRYPTED_SUFFIX):
+                return True
+        return False
+
+    def open_folder(self):
+        folder_path = filedialog.askdirectory()
+        if folder_path:
+            # 清空表格数据
+            for item in self.tree.get_children():
+                self.tree.delete(item)
+            logging.info(f"选择的文件夹路径: {folder_path}")
+
+            self.image_files = []
+            try:
+                files = os.listdir(folder_path)
+                logging.info(f"文件夹中的文件列表: {files}")
+                for f in files:
+                    if self.is_supported_image(f):
+                        file_path = os.path.join(folder_path, f)
+                        self.image_files.append(file_path)
+                        if f.endswith(self.ENCRYPTED_SUFFIX):
+                            status = "已加密"
+                        else:
+                            status = "未加密"
+                        self.tree.insert('', 'end', values=(os.path.basename(file_path), status))
+                        logging.info(f"插入文件: {os.path.basename(file_path)}, 状态: {status}")
+            except Exception as e:
+                logging.error(f"遍历文件夹时出错: {e}")
+
+            self.encrypt_button.config(state=tk.NORMAL)
+            self.decrypt_button.config(state=tk.NORMAL if any(f.endswith(self.ENCRYPTED_SUFFIX) for f in self.image_files) else tk.DISABLED)
+
+    def start_encryption(self):
+        self.encrypt_button.config(state=tk.DISABLED)
+        self.decrypt_button.config(state=tk.NORMAL)
+        threading.Thread(target=self.encrypt_images).start()
+
+    def encrypt_images(self):
+        total_images = len(self.image_files)
+        for index, file_path in enumerate(self.image_files, start=1):
+            if not file_path.endswith(self.ENCRYPTED_SUFFIX):
+                self.encrypt_image(file_path)
+            progress_percentage = (index / total_images) * 100
+            self.update_progress(progress_percentage)
+
+    def encrypt_image(self, file_path):
+        try:
+            with open(file_path, 'rb') as file:
+                image_data = file.read()
+            encrypted_data = self.cipher_suite.encrypt(image_data)
+            new_file_path = file_path + self.ENCRYPTED_SUFFIX
+            with open(new_file_path, 'wb') as file:
+                file.write(encrypted_data)
+            os.remove(file_path)
+            for item in self.tree.get_children():
+                if self.tree.item(item)['values'][0] == os.path.basename(file_path):
+                    self.tree.item(item, values=(os.path.basename(new_file_path), '已加密'))
+                    break
+            self.image_files = [new_file_path if f == file_path else f for f in self.image_files]
+        except Exception as e:
+            print(f"加密 {file_path} 时出错: {e}")
+
+    def start_decryption(self):
+        self.encrypt_button.config(state=tk.DISABLED)
+        self.decrypt_button.config(state=tk.DISABLED)
+        threading.Thread(target=self.decrypt_images).start()
+
+    def decrypt_images(self):
+        total_images = len(self.image_files)
+        for index, file_path in enumerate(self.image_files, start=1):
+            if file_path.endswith(self.ENCRYPTED_SUFFIX):
+                self.decrypt_image(file_path)
+            progress_percentage = (index / total_images) * 100
+            self.update_progress(progress_percentage)
+
+    def decrypt_image(self, file_path):
+        try:
+            with open(file_path, 'rb') as file:
+                encrypted_data = file.read()
+            decrypted_data = self.cipher_suite.decrypt(encrypted_data)
+            new_file_path = file_path.replace(self.ENCRYPTED_SUFFIX, "")
+            with open(new_file_path, 'wb') as file:
+                file.write(decrypted_data)
+            os.remove(file_path)
+            for item in self.tree.get_children():
+                if self.tree.item(item)['values'][0] == os.path.basename(file_path):
+                    self.tree.item(item, values=(os.path.basename(new_file_path), '已解密'))
+                    break
+            self.image_files = [new_file_path if f == file_path else f for f in self.image_files]
+        except Exception as e:
+            print(f"解密 {file_path} 时出错: {e}")
+
+    def update_progress(self, percentage):
+        self.progress['value'] = percentage
+        self.progress_label.config(text=f"{percentage:.2f}%")
+
+
+if __name__ == "__main__":
+    root = tk.Tk()
+    app = ImageEncryptDecrypt(root)
+    root.mainloop()
+
+    

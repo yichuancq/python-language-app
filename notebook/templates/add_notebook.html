@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Notebook</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .header { display: flex; justify-content: space-between; align-items: center; }
+        input, textarea, select, button { width: 100%; padding: 10px; margin: 10px 0; }
+        textarea { height: 200px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Add Notebook</h2>
+            <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+        </div>
+        
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                <div class="error">
+                    {% for message in messages %}
+                        {{ message }}
+                    {% endfor %}
+                </div>
+            {% endif %}
+        {% endwith %}
+        
+        <form action="{{ url_for('add_notebook') }}" method="post">
+            <input type="text" name="title" placeholder="Title" required>
+            
+            <select name="parent_id">
+                <option value="">No Parent (Main Notebook)</option>
+                {% for parent in parent_options %}
+                    <option value="{{ parent.id }}">{{ parent.title }}</option>
+                {% endfor %}
+            </select>
+            
+            <textarea name="content" placeholder="Content" required></textarea>
+            
+            <button type="submit">Save Notebook</button>
+        </form>
+    </div>
+</body>
+</html>    

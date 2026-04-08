@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>网络收音机</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- Tailwind配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#007AFF',
+                        secondary: '#FF9500',
+                        danger: '#FF3B30',
+                        dark: '#1C1C1E',
+                        light: '#F2F2F7',
+                        'gray-medium': '#8E8E93',
+                        'gray-light': '#E5E5EA',
+                        'gray-dark': '#3A3A3C'
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'custom': '0 4px 20px rgba(0, 0, 0, 0.1)',
+                        'hover': '0 8px 30px rgba(0, 0, 0, 0.15)',
+                    }
+                },
+            }
+        }
+    </script>
+    
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .glass-effect {
+                backdrop-filter: blur(10px);
+                background-color: rgba(255, 255, 255, 0.7);
+            }
+            .station-item-hover {
+                @apply transition-all duration-300 hover:bg-primary/10 hover:translate-x-1;
+            }
+            .btn-primary {
+                @apply bg-primary hover:bg-primary/90 text-white font-medium py-2 px-6 rounded-lg transition-all duration-300 shadow-custom hover:shadow-hover;
+            }
+            .btn-secondary {
+                @apply bg-secondary hover:bg-secondary/90 text-white font-medium py-2 px-6 rounded-lg transition-all duration-300 shadow-custom hover:shadow-hover;
+            }
+            .btn-danger {
+                @apply bg-danger hover:bg-danger/90 text-white font-medium py-2 px-6 rounded-lg transition-all duration-300 shadow-custom hover:shadow-hover;
+            }
+        }
+    </style>
+</head>
+<body class="bg-light font-inter text-dark min-h-screen flex flex-col">
+    <!-- 顶部导航栏 -->
+    <header class="glass-effect border-b border-gray-light py-3 px-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa fa-volume-up text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold">网络收音机</h1>
+            </div>
+            <div class="flex items-center space-x-4">
+                <div class="relative hidden md:block">
+                    <input type="text" id="search-input" placeholder="搜索电台..." class="pl-10 pr-4 py-2 rounded-full border border-gray-light focus:outline-none focus:ring-2 focus:ring-primary/30 w-64 transition-all duration-300">
+                    <i class="fa fa-search absolute left-3 top-3 text-gray-medium"></i>
+                </div>
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-light transition-colors duration-300">
+                    <i class="fa fa-moon-o text-gray-medium"></i>
+                </button>
+                <button id="settings-btn" class="p-2 rounded-full hover:bg-gray-light transition-colors duration-300">
+                    <i class="fa fa-cog text-gray-medium"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="flex-grow container mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- 左侧电台列表 -->
+        <div class="lg:col-span-1 bg-white rounded-xl shadow-custom overflow-hidden">
+            <div class="p-4 border-b border-gray-light">
+                <div class="flex justify-between items-center mb-3">
+                    <h2 class="text-lg font-semibold">电台列表</h2>
+                    <div class="relative">
+                        <select id="category-filter" class="appearance-none bg-gray-light rounded-lg pl-4 pr-10 py-2 focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all duration-300">
+                            <option value="all">全部</option>
+                            <option value="music">音乐</option>
+                            <option value="news">新闻</option>
+                            <option value="talk">脱口秀</option>
+                            <option value="sports">体育</option>
+                            <option value="other">其他</option>
+                        </select>
+                        <i class="fa fa-chevron-down absolute right-3 top-3 text-gray-medium pointer-events-none"></i>
+                    </div>
+                </div>
+                <div class="relative md:hidden">
+                    <input type="text" id="search-input-mobile" placeholder="搜索电台..." class="pl-10 pr-4 py-2 rounded-lg border border-gray-light focus:outline-none focus:ring-2 focus:ring-primary/30 w-full transition-all duration-300">
+                    <i class="fa fa-search absolute left-3 top-3 text-gray-medium"></i>
+                </div>
+            </div>
+            <div class="p-2 max-h-[calc(100vh-200px)] overflow-y-auto">
+                <div id="stations-list" class="space-y-1">
+                    <!-- 加载中指示器 -->
+                    <div class="flex justify-center items-center py-8" id="loading-indicator">
+                        <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-primary"></div>
+                    </div>
+                    <!-- 电台项目会通过JavaScript动态添加 -->
+                </div>
+            </div>
+        </div>
+
+        <!-- 右侧播放区域 -->
+        <div class="lg:col-span-2 flex flex-col">
+            <!-- 电台信息卡片 -->
+            <div class="bg-white rounded-xl shadow-custom overflow-hidden mb-6">
+                <div class="grid grid-cols-1 md:grid-cols-3">
+                    <!-- 电台封面 -->
+                    <div class="bg-gray-light h-64 md:h-auto relative">
+                        <img id="station-cover" src="https://picsum.photos/seed/radio1/400/400" alt="电台封面" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end">
+                            <div class="p-4 text-white">
+                                <span id="play-indicator" class="inline-block w-3 h-3 bg-green-500 rounded-full mr-2 animate-pulse hidden"></span>
+                                <span id="station-status" class="text-sm">就绪</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 电台信息 -->
+                    <div class="md:col-span-2 p-6">
+                        <h2 id="station-name" class="text-2xl font-bold mb-2">选择一个电台开始播放</h2>
+                        <div class="flex flex-wrap gap-3 mb-4">
+                            <span id="station-category" class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">未分类</span>
+                            <span id="station-country" class="bg-gray-light text-gray-dark text-xs font-medium px-3 py-1 rounded-full">未知</span>
+                            <span id="station-language" class="bg-gray-light text-gray-dark text-xs font-medium px-3 py-1 rounded-full">未知</span>
+                        </div>
+                        
+                        <!-- 详细信息 -->
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="bg-gray-light/50 p-3 rounded-lg">
+                                <div class="text-xs text-gray-medium mb-1">比特率</div>
+                                <div id="station-bitrate" class="font-medium">未知</div>
+                            </div>
+                            <div class="bg-gray-light/50 p-3 rounded-lg">
+                                <div class="text-xs text-gray-medium mb-1">编码格式</div>
+                                <div id="station-codec" class="font-medium">未知</div>
+                            </div>
+                            <div class="bg-gray-light/50 p-3 rounded-lg">
+                                <div class="text-xs text-gray-medium mb-1">点击量</div>
+                                <div id="station-clickcount" class="font-medium">未知</div>
+                            </div>
+                            <div class="bg-gray-light/50 p-3 rounded-lg">
+                                <div class="text-xs text-gray-medium mb-1">在线状态</div>
+                                <div id="station-online" class="font-medium">未知</div>
+                            </div>
+                        </div>
+                        
+                        <!-- 控制按钮 -->
+                        <div class="flex flex-wrap gap-3">
+                            <button id="play-btn" class="btn-primary flex items-center" disabled>
+                                <i class="fa fa-play mr-2"></i> 播放
+                            </button>
+                            <button id="pause-btn" class="btn-danger flex items-center" disabled>
+                                <i class="fa fa-pause mr-2"></i> 暂停
+                            </button>
+                            <button id="stop-btn" class="btn-secondary flex items-center" disabled>
+                                <i class="fa fa-stop mr-2"></i> 停止
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 音频控制和信息 -->
+            <div class="bg-white rounded-xl shadow-custom p-6">
+                <!-- 音量控制 -->
+                <div class="flex items-center mb-6">
+                    <i class="fa fa-volume-off text-gray-medium mr-3"></i>
+                    <input id="volume-slider" type="range" min="0" max="100" value="70" class="w-full h-2 bg-gray-light rounded-lg appearance-none cursor-pointer">
+                    <i class="fa fa-volume-up text-gray-medium ml-3"></i>
+                </div>
+                
+                <!-- 音频可视化 -->
+                <div class="mb-6 flex items-end justify-center h-16 space-x-1">
+                    <div class="audio-visualizer w-1 h-4 bg-primary/30 rounded-full"></div>
+                    <div class="audio-visualizer w-1 h-8 bg-primary/50 rounded-full"></div>
+                    <div class="audio-visualizer w-1 h-12 bg-primary/70 rounded-full"></div>
+                    <div class="audio-visualizer w-1 h-10 bg-primary/60 rounded-full"></div>
+                    <div class="audio-visualizer w-1 h-6 bg-primary/40 rounded-full"></div>
+                    <div class="audio-visualizer w-1 h-8 bg-primary/50 rounded-full"></div>
+                    <div class="audio-visualizer w-1 h-4 bg-primary/30 rounded-full"></div>
+                    <div class="audio-visualizer w-1 h-10 bg-primary/60 rounded-full"></div>
+                    <div class="audio-visualizer w-1 h-12 bg-primary/70 rounded-full"></div>
+                    <div class="audio-visualizer w-1 h-8 bg-primary/50 rounded-full"></div>
+                    <div class="audio-visualizer w-1 h-4 bg-primary/30 rounded-full"></div>
+                </div>
+                
+                <!-- 当前播放信息 -->
+                <div class="text-center">
+                    <p id="current-time" class="text-sm text-gray-medium">00:00</p>
+                    <p id="current-track" class="text-lg font-medium mt-1">未播放任何内容</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 设置对话框 -->
+    <div id="settings-modal" class="fixed inset-0 bg-black/50 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-xl shadow-custom w-full max-w-md p-6 transform transition-all duration-300 scale-95 opacity-0" id="modal-content">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-lg font-semibold">设置</h3>
+                <button id="close-settings" class="text-gray-medium hover:text-dark transition-colors">
+                    <i class="fa fa-times"></i>
+                </button>
+            </div>
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-dark mb-1">默认音量</label>
+                    <input type="range" min="0" max="100" value="70" class="w-full h-2 bg-gray-light rounded-lg appearance-none cursor-pointer" id="default-volume">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-dark mb-1">主题</label>
+                    <select class="w-full bg-gray-light rounded-lg pl-4 pr-10 py-2 focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all duration-300">
+                        <option value="light">浅色主题</option>
+                        <option value="dark">深色主题</option>
+                        <option value="auto">自动</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-dark mb-1">API源</label>
+                    <input type="text" value="https://de1.api.radio-browser.info/json/stations/search?order=clickcount&reverse=true&limit=200" class="w-full rounded-lg border border-gray-light p-2 focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all duration-300">
+                </div>
+            </div>
+            <div class="mt-6 flex justify-end">
+                <button id="save-settings" class="btn-primary">保存设置</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 播放错误提示 -->
+    <div id="error-toast" class="fixed bottom-4 right-4 bg-danger text-white px-4 py-3 rounded-lg shadow-lg transform translate-y-16 opacity-0 transition-all duration-300 flex items-center z-50">
+        <i class="fa fa-exclamation-circle mr-2"></i>
+        <span id="error-message">播放失败，请尝试其他电台</span>
+    </div>
+
+    <!-- 音频元素 -->
+    <audio id="audio-player" preload="none"></audio>
+
+    <!-- 页脚 -->
+    <footer class="bg-white border-t border-gray-light py-4 px-4 mt-6">
+        <div class="container mx-auto text-center text-sm text-gray-medium">
+            <p>网络收音机 &copy; 2023 | 使用 HTML, Tailwind CSS 和 JavaScript 构建</p>
+        </div>
+    </footer>
+
+    <script>
+        // 电台数据
+        let radioStations = [];
+        // 当前选中的电台
+        let currentStation = null;
+        let isPlaying = false;
+        // API URL
+        const API_URL = 'https://de1.api.radio-browser.info/json/stations/search?order=clickcount&reverse=true&limit=200';
+        
+        // DOM元素
+        const stationsList = document.getElementById('stations-list');
+        const stationName = document.getElementById('station-name');
+        const stationCover = document.getElementById('station-cover');
+        const stationCategory = document.getElementById('station-category');
+        const stationCountry = document.getElementById('station-country');
+        const stationLanguage = document.getElementById('station-language');
+        const stationBitrate = document.getElementById('station-bitrate');
+        const stationCodec = document.getElementById('station-codec');
+        const stationClickcount = document.getElementById('station-clickcount');
+        const stationOnline = document.getElementById('station-online');
+        const stationStatus = document.getElementById('station-status');
+        const playBtn = document.getElementById('play-btn');
+        const pauseBtn = document.getElementById('pause-btn');
+        const stopBtn = document.getElementById('stop-btn');
+        const playIndicator = document.getElementById('play-indicator');
+        const volumeSlider = document.getElementById('volume-slider');
+        const audioPlayer = document.getElementById('audio-player');
+        const categoryFilter = document.getElementById('category-filter');
+        const currentTime = document.getElementById('current-time');
+        const currentTrack = document.getElementById('current-track');
+        const themeToggle = document.getElementById('theme-toggle');
+        const settingsBtn = document.getElementById('settings-btn');
+        const settingsModal = document.getElementById('settings-modal');
+        const modalContent = document.getElementById('modal-content');
+        const closeSettings = document.getElementById('close-settings');
+        const saveSettings = document.getElementById('save-settings');
+        const searchInput = document.getElementById('search-input');
+        const searchInputMobile = document.getElementById('search-input-mobile');
+        const loadingIndicator = document.getElementById('loading-indicator');
+        const errorToast = document.getElementById('error-toast');
+        const errorMessage = document.getElementById('error-message');
+        
+        // 从API加载电台数据
+        async function loadStations() {
+            try {
+                loadingIndicator.classList.remove('hidden');
+                stationsList.innerHTML = '';
+                
+                const response = await fetch(API_URL);
+                if (!response.ok) {
+                    throw new Error(`API请求失败: ${response.status}`);
+                }
+                
+                const data = await response.json();
+                radioStations = data.map(station => ({
+                    id: station.stationuuid,
+                    name: station.name,
+                    url: station.url_resolved || station.url,
+                    cover: `https://picsum.photos/seed/${station.stationuuid}/400/400`,
+                    category: getCategory(station.tags),
+                    country: station.country || '未知',
+                    language: station.language || '未知',
+                    bitrate: `${station.bitrate} kbps`,
+                    codec: station.codec || '未知',
+                    clickcount: station.clickcount || 0,
+                    lastcheckok: station.lastcheckok || 0
+                }));
+                
+                initStationList();
+                
+                // 默认选择第一个电台
+                if (radioStations.length > 0) {
+                    selectStation(radioStations[0].id);
+                }
+            } catch (error) {
+                console.error('加载电台失败:', error);
+                stationsList.innerHTML = `
+                    <div class="p-4 text-center text-gray-medium">
+                        <i class="fa fa-exclamation-triangle text-danger mb-2"></i>
+                        <p>无法加载电台列表</p>
+                        <p class="text-sm mt-1">${error.message}</p>
+                    </div>
+                `;
+            } finally {
+                loadingIndicator.classList.add('hidden');
+            }
+        }
+        
+        // 根据标签确定电台类别
+        function getCategory(tags) {
+            if (!tags) return 'other';
+            
+            const tagList = tags.toLowerCase().split(',');
+            if (tagList.some(tag => tag.includes('music') || tag.includes('pop') || tag.includes('rock') || tag.includes('jazz') || tag.includes('classical'))) {
+                return 'music';
+            } else if (tagList.some(tag => tag.includes('news') || tag.includes('talk') || tag.includes('podcast'))) {
+                return 'news';
+            } else if (tagList.some(tag => tag.includes('talk'))) {
+                return 'talk';
+            } else if (tagList.some(tag => tag.includes('sport'))) {
+                return 'sports';
+            }
+            return 'other';
+        }
+        
+        // 初始化电台列表
+        function initStationList() {
+            stationsList.innerHTML = '';
+            radioStations.forEach(station => {
+                const stationItem = document.createElement('div');
+                stationItem.className = 'flex items-center p-3 rounded-lg station-item-hover';
+                stationItem.innerHTML = `
+                    <img src="${station.cover}" alt="${station.name}" class="w-12 h-12 rounded-lg object-cover mr-3">
+                    <div class="flex-grow">
+                        <h3 class="font-medium">${station.name}</h3>
+                        <div class="flex flex-wrap gap-1 mt-1">
+                            <span class="text-xs text-gray-medium">${station.category === 'music' ? '音乐' : 
+                                station.category === 'news' ? '新闻' : 
+                                station.category === 'talk' ? '脱口秀' : 
+                                station.category === 'sports' ? '体育' : '其他'}</span>
+                            <span class="text-xs text-gray-medium">${station.country}</span>
+                            <span class="text-xs text-gray-medium">${station.bitrate}</span>
+                        </div>
+                    </div>
+                    <button class="play-station-btn p-2 rounded-full hover:bg-gray-light transition-colors" data-id="${station.id}">
+                        <i class="fa fa-play text-primary"></i>
+                    </button>
+                `;
+                stationsList.appendChild(stationItem);
+                
+                // 添加点击事件
+                stationItem.addEventListener('click', () => {
+                    selectStation(station.id);
+                });
+            });
+        }
+
+        // 选择电台
+        function selectStation(id) {
+            // 高亮选中的电台
+            document.querySelectorAll('#stations-list > div').forEach(item => {
+                item.classList.remove('bg-primary/10');
+            });
+            
+            const selectedItem = document.querySelector(`[data-id="${id}"]`).parentElement.parentElement;
+            selectedItem.classList.add('bg-primary/10');
+            
+            // 更新当前电台信息
+            currentStation = radioStations.find(station => station.id === id);
+            
+            // 更新UI
+            stationName.textContent = currentStation.name;
+            stationCover.src = currentStation.cover;
+            stationCover.alt = currentStation.name;
+            
+            const categoryText = currentStation.category === 'music' ? '音乐' : 
+                                 currentStation.category === 'news' ? '新闻' : 
+                                 currentStation.category === 'talk' ? '脱口秀' : 
+                                 currentStation.category === 'sports' ? '体育' : '其他';
+            
+            stationCategory.textContent = categoryText;
+            stationCountry.textContent = currentStation.country;
+            stationLanguage.textContent = currentStation.language;
+            stationBitrate.textContent = currentStation.bitrate;
+            stationCodec.textContent = currentStation.codec;
+            stationClickcount.textContent = currentStation.clickcount.toLocaleString();
+            stationOnline.textContent = currentStation.lastcheckok ? '在线' : '离线';
+            
+            stationStatus.textContent = '已选择';
+            playIndicator.classList.add('hidden');
+            
+            // 启用播放按钮
+            playBtn.disabled = false;
+            pauseBtn.disabled = true;
+            stopBtn.disabled = true;
+            
+            // 更新当前播放信息
+            currentTrack.textContent = `准备播放: ${currentStation.name}`;
+        }
+
+        // 播放电台
+        function playRadio() {
+            if (!currentStation) return;
+            
+            // 如果已有正在播放的进程，先停止
+            if (isPlaying) {
+                stopRadio();
+            }
+            
+            // 设置音频源
+            audioPlayer.src = currentStation.url;
+            audioPlayer.volume = volumeSlider.value / 100;
+            
+            // 播放音频
+            stationStatus.textContent = '正在连接...';
+            audioPlayer.play()
+                .then(() => {
+                    // 更新UI状态
+                    isPlaying = true;
+                    stationStatus.textContent = '正在播放';
+                    playIndicator.classList.remove('hidden');
+                    playBtn.disabled = true;
+                    pauseBtn.disabled = false;
+                    stopBtn.disabled = false;
+                    
+                    // 更新按钮图标
+                    playBtn.innerHTML = '<i class="fa fa-play mr-2"></i> 播放';
+                    pauseBtn.innerHTML = '<i class="fa fa-pause mr-2"></i> 暂停';
+                    
+                    // 更新当前播放信息
+                    currentTrack.textContent = `正在播放: ${currentStation.name}`;
+                    
+                    // 启动音频可视化
+                    startAudioVisualization();
+                    
+                    // 更新播放时间
+                    setInterval(updatePlayTime, 1000);
+                })
+                .catch(error => {
+                    console.error('播放失败:', error);
+                    showErrorToast(`无法播放 ${currentStation.name}: ${error.message}`);
+                    stationStatus.textContent = '播放失败';
+                    isPlaying = false;
+                    playBtn.disabled = false;
+                    pauseBtn.disabled = true;
+                    stopBtn.disabled = true;
+                });
+        }
+
+        // 暂停电台
+        function pauseRadio() {
+            if (!isPlaying) return;
+            
+            audioPlayer.pause();
+            
+            // 更新UI状态
+            isPlaying = false;
+            stationStatus.textContent = '已暂停';
+            playIndicator.classList.add('hidden');
+            playBtn.disabled = false;
+            pauseBtn.disabled = true;
+            stopBtn.disabled = false;
+            
+            // 更新按钮图标
+            playBtn.innerHTML = '<i class="fa fa-play mr-2"></i> 播放';
+            pauseBtn.innerHTML = '<i class="fa fa-pause mr-2"></i> 暂停';
+            
+            // 停止音频可视化
+            stopAudioVisualization();
+        }
+
+        // 停止电台
+        function stopRadio() {
+            if (!currentStation) return;
+            
+            audioPlayer.pause();
+            audioPlayer.src = '';
+            
+            // 更新UI状态
+            isPlaying = false;
+            stationStatus.textContent = '已停止';
+            playIndicator.classList.add('hidden');
+            playBtn.disabled = false;
+            pauseBtn.disabled = true;
+            stopBtn.disabled = true;
+            
+            // 更新按钮图标
+            playBtn.innerHTML = '<i class="fa fa-play mr-2"></i> 播放';
+            pauseBtn.innerHTML = '<i class="fa fa-pause mr-2"></i> 暂停';
+            
+            // 停止音频可视化
+            stopAudioVisualization();
+            
+            // 更新当前播放信息
+            currentTrack.textContent = `未播放任何内容`;
+        }
+
+        // 更新播放时间
+        function updatePlayTime() {
+            if (!isPlaying) return;
+            
+            const seconds = Math.floor(audioPlayer.currentTime % 60);
+            const minutes = Math.floor(audioPlayer.currentTime / 60);
+            
+            currentTime.textContent = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+        }
+
+        // 音频可视化
+        let visualizerInterval;
+        function startAudioVisualization() {
+            const visualizers = document.querySelectorAll('.audio-visualizer');
+            
+            // 清除之前的动画
+            stopAudioVisualization();
+            
+            // 启动新的动画
+            visualizerInterval = setInterval(() => {
+                visualizers.forEach(visualizer => {
+                    // 随机高度模拟音频波动
+                    const height = Math.floor(Math.random() * 12) + 4;
+                    visualizer.style.height = `${height}px`;
+                    
+                    // 随机颜色
+                    const opacity = Math.random() * 0.7 + 0.3;
+                    visualizer.style.backgroundColor = `rgba(0, 122, 255, ${opacity})`;
+                });
+            }, 200);
+        }
+
+        function stopAudioVisualization() {
+            if (visualizerInterval) {
+                clearInterval(visualizerInterval);
+            }
+            
+            const visualizers = document.querySelectorAll('.audio-visualizer');
+            visualizers.forEach((visualizer, index) => {
+                // 恢复默认高度
+                const defaultHeights = [4, 8, 12, 10, 6, 8, 4, 10, 12, 8, 4];
+                visualizer.style.height = `${defaultHeights[index]}px`;
+                
+                // 恢复默认颜色
+                const defaultOpacities = [0.3, 0.5, 0.7, 0.6, 0.4, 0.5, 0.3, 0.6, 0.7, 0.5, 0.3];
+                visualizer.style.backgroundColor = `rgba(0, 122, 255, ${defaultOpacities[index]})`;
+            });
+        }
+
+        // 过滤电台
+        function filterStations() {
+            const selectedCategory = categoryFilter.value;
+            const searchTerm = searchInput.value.toLowerCase() || searchInputMobile.value.toLowerCase();
+            
+            const stationItems = document.querySelectorAll('#stations-list > div');
+            
+            stationItems.forEach(item => {
+                const stationId = item.querySelector('.play-station-btn').dataset.id;
+                const station = radioStations.find(s => s.id === stationId);
+                
+                const categoryMatch = selectedCategory === 'all' || station.category === selectedCategory;
+                const searchMatch = !searchTerm || station.name.toLowerCase().includes(searchTerm);
+                
+                if (categoryMatch && searchMatch) {
+                    item.style.display = 'flex';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // 显示错误提示
+        function showErrorToast(message) {
+            errorMessage.textContent = message;
+            errorToast.classList.remove('translate-y-16', 'opacity-0');
+            
+            setTimeout(() => {
+                errorToast.classList.add('translate-y-16', 'opacity-0');
+            }, 5000);
+        }
+
+        // 切换主题
+        function toggleTheme() {
+            const body = document.body;
+            body.classList.toggle('bg-dark');
+            body.classList.toggle('text-white');
+            
+            const isDark = body.classList.contains('bg-dark');
+            
+            // 更新图标
+            themeToggle.innerHTML = isDark ? 
+                '<i class="fa fa-sun-o text-yellow-400"></i>' : 
+                '<i class="fa fa-moon-o text-gray-medium"></i>';
+            
+            // 更新背景颜色
+            document.querySelectorAll('.bg-white').forEach(el => {
+                el.classList.toggle('bg-gray-dark');
+                el.classList.toggle('bg-white');
+            });
+            
+            // 更新边框颜色
+            document.querySelectorAll('.border-gray-light').forEach(el => {
+                el.classList.toggle('border-gray-dark');
+                el.classList.toggle('border-gray-light');
+            });
+            
+            // 更新按钮样式
+            document.querySelectorAll('.btn-primary').forEach(el => {
+                el.classList.toggle('bg-primary/90');
+                el.classList.toggle('bg-primary');
+            });
+        }
+
+        // 打开设置对话框
+        function openSettings() {
+            settingsModal.classList.remove('hidden');
+            setTimeout(() => {
+                modalContent.classList.remove('scale-95', 'opacity-0');
+                modalContent.classList.add('scale-100', 'opacity-100');
+            }, 10);
+        }
+
+        // 关闭设置对话框
+        function closeSettingsModal() {
+            modalContent.classList.remove('scale-100', 'opacity-100');
+            modalContent.classList.add('scale-95', 'opacity-0');
+            setTimeout(() => {
+                settingsModal.classList.add('hidden');
+            }, 300);
+        }
+
+        // 保存设置
+        function saveSettingsHandler() {
+            // 这里可以实现保存设置的逻辑
+            closeSettingsModal();
+            showErrorToast('设置已保存');
+        }
+
+        // 初始化事件监听
+        function initEventListeners() {
+            // 播放按钮
+            playBtn.addEventListener('click', playRadio);
+            
+            // 暂停按钮
+            pauseBtn.addEventListener('click', pauseRadio);
+            
+            // 停止按钮
+            stopBtn.addEventListener('click', stopRadio);
+            
+            // 音量控制
+            volumeSlider.addEventListener('input', () => {
+                audioPlayer.volume = volumeSlider.value / 100;
+            });
+            
+            // 分类过滤
+            categoryFilter.addEventListener('change', filterStations);
+            
+            // 搜索过滤
+            searchInput.addEventListener('input', filterStations);
+            searchInputMobile.addEventListener('input', filterStations);
+            
+            // 主题切换
+            themeToggle.addEventListener('click', toggleTheme);
+            
+            // 设置按钮
+            settingsBtn.addEventListener('click', openSettings);
+            
+            // 关闭设置
+            closeSettings.addEventListener('click', closeSettingsModal);
+            
+            // 保存设置
+            saveSettings.addEventListener('click', saveSettingsHandler);
+            
+            // 点击设置对话框外部关闭
+            settingsModal.addEventListener('click', (e) => {
+                if (e.target === settingsModal) {
+                    closeSettingsModal();
+                }
+            });
+            
+            // 音频结束事件
+            audioPlayer.addEventListener('ended', () => {
+                stopRadio();
+            });
+            
+            // 音频错误事件
+            audioPlayer.addEventListener('error', () => {
+                console.error('音频错误:', audioPlayer.error);
+                showErrorToast(`播放出错: ${audioPlayer.error.message}`);
+                stopRadio();
+            });
+            
+            // 音频元数据加载事件
+            audioPlayer.addEventListener('loadedmetadata', () => {
+                console.log('音频元数据已加载');
+            });
+            
+            // 音频开始缓冲事件
+            audioPlayer.addEventListener('waiting', () => {
+                stationStatus.textContent = '缓冲中...';
+            });
+            
+            // 音频可以播放事件
+            audioPlayer.addEventListener('canplay', () => {
+                if (isPlaying) {
+                    stationStatus.textContent = '正在播放';
+                }
+            });
+        }
+
+        // 初始化应用
+        function initApp() {
+            initEventListeners();
+            loadStations();
+        }
+
+        // 启动应用
+        document.addEventListener('DOMContentLoaded', initApp);
+    </script>
+</body>
+</html>    

@@ -1,0 +1,98 @@
+import cx_Oracle
+import logging
+
+# 配置日志
+logging.basicConfig(
+    filename='comparison2.log',
+    level=logging.INFO,
+    format='%(asctime)s - %(levelname)s - %(message)s'
+)
+
+# 数据库连接信息
+username = 'test'
+password = 'test'
+# 使用服务名示例
+dsn = cx_Oracle.makedsn(host='test', port=1521, service_name='orcl')
+
+# 表名
+
+table1 = ''
+table2 = ''
+# 关联字段
+join_key = 'ID'
+# 忽略字段集合
+ignore_columns = {'CREATE_TIME', 'UPDATE_TIME'}  # 替换为实际要忽略的字段
+
+try:
+    logging.info("开始连接数据库...")
+    # 连接数据库
+    connection = cx_Oracle.connect(username, password, dsn)
+    cursor = connection.cursor()
+    logging.info("数据库连接成功。")
+
+    try:
+        # 获取两个表的列名
+        logging.info("开始获取表的列名...")
+        cursor.execute(f"SELECT column_name FROM all_tab_columns WHERE table_name = '{table1}'")
+        columns1 = [row[0] for row in cursor.fetchall()]
+        cursor.execute(f"SELECT column_name FROM all_tab_columns WHERE table_name = '{table2}'")
+        columns2 = [row[0] for row in cursor.fetchall()]
+        logging.info("表的列名获取成功。")
+
+        # 找出两个表相同的列名，排除忽略字段
+        common_columns = [col for col in columns1 if col in columns2 and col != join_key and col not in ignore_columns]
+        logging.info(f"找到 {len(common_columns)} 个相同的列名（排除忽略字段）。")
+
+        # 构建 SQL 查询语句
+        select_columns = ', '.join([f"t1.{col} AS {col}_1, t2.{col} AS {col}_2" for col in common_columns])
+        # 构建 WHERE 子句，排除 table1 为空的字段
+        where_clauses = []
+        for col in common_columns:
+            where_clauses.append(f"(t1.{col} IS NOT NULL AND t1.{col} != t2.{col})")
+        where_clause_str = ' OR '.join(where_clauses)
+
+        sql = f"""
+        SELECT t1.{join_key}, {select_columns}
+        FROM {table1} t1
+        FULL OUTER JOIN {table2} t2 ON t1.{join_key} = t2.{join_key}
+        WHERE {where_clause_str}
+        """
+        logging.info("SQL 查询语句构建成功。")
+
+        # 执行查询
+        logging.info("开始执行 SQL 查询...")
+        cursor.execute(sql)
+        results = cursor.fetchall()
+        logging.info(f"查询完成，共获取到 {len(results)} 条记录。")
+
+        # 将结果存入文本文件
+        logging.info("开始将结果存入文本文件...")
+        with open('differences2.txt', 'w', encoding='utf-8') as file:
+            # 写入表头
+            header = f"{join_key}, " + ', '.join([f"{col}_1, {col}_2" for col in common_columns])
+            file.write(header + '\n')
+            # 写入数据
+            for row in results:
+                row_str = ', '.join(str(value) if value is not None else 'None' for value in row)
+                file.write(row_str + '\n')
+        logging.info("结果已成功存入 differences.txt 文件。")
+    except cx_Oracle.Error as e:
+        error, = e.args
+        logging.error(f"执行 SQL 操作时发生错误: {error.message}")
+    except Exception as e:
+        logging.error(f"发生未知错误: {e}")
+except cx_Oracle.Error as e:
+    error, = e.args
+    logging.error(f"数据库连接错误: {error.message}")
+finally:
+    try:
+        if cursor:
+            cursor.close()
+            logging.info("游标已关闭。")
+        if connection:
+            connection.close()
+            logging.info("数据库连接已关闭。")
+    except Exception as e:
+        logging.error(f"关闭连接时发生错误: {e}")
+
+    

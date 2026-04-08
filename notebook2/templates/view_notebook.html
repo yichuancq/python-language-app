@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="el-card max-w-4xl mx-auto el-card-shadow">
+  <div class="el-card__header flex justify-between items-center">
+    <h2 class="text-xl font-bold text-dark">{{ notebook.title }}</h2>
+    <div class="flex space-x-2">
+      <a href="{{ url_for('edit_notebook', id=notebook.id) }}" class="el-button el-button--primary">
+        <i class="fa fa-pencil mr-1"></i> 编辑
+      </a>
+      <a href="{{ url_for('delete_notebook', id=notebook.id) }}" class="el-button el-button--danger" onclick="return confirm('确定要删除这个笔记本吗？此操作将同时删除所有子笔记本！')">
+        <i class="fa fa-trash mr-1"></i> 删除
+      </a>
+    </div>
+  </div>
+  <div class="el-card__body">
+    <div class="mb-4 pb-4 border-b border-gray-100">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-500">
+        <span><i class="fa fa-calendar-o mr-1"></i> 创建于: {{ notebook.created_at.strftime('%Y-%m-%d %H:%M') }}</span>
+        <span><i class="fa fa-calendar-check-o mr-1"></i> 更新于: {{ notebook.updated_at.strftime('%Y-%m-%d %H:%M') }}</span>
+        {% if notebook.latitude != 0 or notebook.longitude != 0 %}
+        <span><i class="fa fa-map-marker mr-1"></i> 位置: {{ notebook.latitude }}, {{ notebook.longitude }}</span>
+        {% endif %}
+      </div>
+    </div>
+    
+    <div class="mb-6">
+      <div class="prose max-w-none">
+        {{ notebook.content|safe }}
+      </div>
+    </div>
+    
+    {% if parent_notebook %}
+    <div class="mb-6 p-4 bg-gray-50 rounded-md">
+      <h3 class="font-medium text-gray-700 mb-2"><i class="fa fa-folder-open-o mr-1"></i> 父笔记本</h3>
+      <a href="{{ url_for('view_notebook', id=parent_notebook.id) }}" class="text-primary hover:underline">{{ parent_notebook.title }}</a>
+    </div>
+    {% endif %}
+    
+    {% if child_notebooks %}
+    <div class="mb-6">
+      <h3 class="font-medium text-gray-700 mb-3 flex items-center">
+        <i class="fa fa-folder-o mr-1"></i> 子笔记本
+        <span class="ml-2 text-xs bg-gray-100 px-2 py-0.5 rounded-full">{{ child_notebooks|length }}</span>
+      </h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        {% for child in child_notebooks %}
+        <a href="{{ url_for('view_notebook', id=child.id) }}" class="flex items-center p-3 bg-gray-50 rounded-md hover:bg-gray-100 transition-custom">
+          <i class="fa fa-bookmark-o text-primary mr-2"></i>
+          <span>{{ child.title }}</span>
+          <span class="ml-auto text-xs text-gray-400">{{ child.created_at.strftime('%Y-%m-%d') }}</span>
+        </a>
+        {% endfor %}
+      </div>
+      <div class="mt-4">
+        <a href="{{ url_for('sub_notebooks', id=notebook.id) }}" class="text-primary hover:underline inline-flex items-center">
+          查看所有子笔记本 <i class="fa fa-angle-right ml-1"></i>
+        </a>
+      </div>
+    </div>
+    {% endif %}
+    
+    <div class="flex justify-between items-center">
+      <a href="{{ url_for('add_notebook') }}?parent_id={{ notebook.id }}" class="el-button el-button--default">
+        <i class="fa fa-plus-circle mr-1"></i> 添加子笔记本
+      </a>
+      <a href="{{ url_for('dashboard') }}" class="el-button el-button--default">
+        <i class="fa fa-arrow-left mr-1"></i> 返回
+      </a>
+    </div>
+  </div>
+</div>
+{% endblock %}    

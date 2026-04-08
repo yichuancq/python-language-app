@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="el-card max-w-4xl mx-auto el-card-shadow">
+  <div class="el-card__header">
+    <h2 class="text-lg font-bold text-dark">搜索结果: "{{ keyword }}"</h2>
+  </div>
+  <div class="el-card__body">
+    {% if notebooks %}
+    <div class="space-y-4">
+      {% for notebook in notebooks %}
+      <div class="el-card">
+        <div class="el-card__header flex justify-between items-center">
+          <h3 class="font-semibold text-dark">
+            <a href="{{ url_for('view_notebook', id=notebook.id) }}" class="hover:text-primary hover:underline">
+              {{ notebook.title }}
+            </a>
+          </h3>
+          <div class="text-sm text-gray-500">
+            <i class="fa fa-calendar-o mr-1"></i> {{ notebook.created_at.strftime('%Y-%m-%d') }}
+          </div>
+        </div>
+        <div class="el-card__body">
+          <p class="text-gray-700 mb-3">
+            {{ notebook.content[:200] }}{% if notebook.content|length > 200 %}...{% endif %}
+          </p>
+          <div class="flex justify-between items-center">
+            <div>
+              {% if notebook.parent_id %}
+              <span class="text-xs text-gray-500">
+                <i class="fa fa-folder-open-o mr-1"></i> 
+                <a href="{{ url_for('view_notebook', id=notebook.parent_id) }}" class="hover:text-primary hover:underline">
+                  {{ parent_notebooks[notebook.parent_id] if notebook.parent_id in parent_notebooks else '未知' }}
+                </a>
+              </span>
+              {% endif %}
+            </div>
+            <div class="flex space-x-1">
+              <a href="{{ url_for('view_notebook', id=notebook.id) }}" class="text-info hover:text-primary transition-custom">
+                <i class="fa fa-eye"></i>
+              </a>
+              <a href="{{ url_for('edit_notebook', id=notebook.id) }}" class="text-info hover:text-primary transition-custom">
+                <i class="fa fa-pencil"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="flex flex-col items-center justify-center py-12">
+      <i class="fa fa-search text-gray-300 text-5xl mb-4"></i>
+      <p class="text-gray-500 mb-4">没有找到与"{{ keyword }}"相关的笔记本</p>
+      <a href="{{ url_for('dashboard') }}" class="el-button el-button--default">
+        <i class="fa fa-arrow-left mr-1"></i> 返回
+      </a>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}    
