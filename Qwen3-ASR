@@ -1,0 +1,204 @@
+# -*- coding: utf-8 -*-
+"""
+Qwen3-ASR-1.7B 本地语音识别脚本（Transformers 后端，纯离线）
+
+用法示例（请使用已安装 qwen-asr 的 Python 3.11 环境）：
+    "C:\\Users\\yichuan\\AppData\\Local\\Programs\\Python\\Python311\\python.exe" asr_transcribe.py
+    "C:\\Users\\yichuan\\AppData\\Local\\Programs\\Python\\Python311\\python.exe" asr_transcribe.py 音频1.wav 音频2.wav
+    "C:\\Users\\yichuan\\AppData\\Local\\Programs\\Python\\Python311\\python.exe" asr_transcribe.py 音频.wav --language Chinese --output result.json
+
+说明：
+    1. 本机 tensorflow 与 numpy 版本不兼容，transformers 导入时会报错；
+       脚本在导入前设置 USE_TF=0 绕过它（不影响 torch 推理）。
+    2. 模型目录中从下载工具得到的权重文件名带有多余的下划线后缀
+       （如 model-00001-of-00002.safetensors_），而索引文件使用的是不带下划线的名字。
+       脚本启动时会检测并以【硬链接】方式补齐正确文件名，不改动/删除原始文件。
+    3. transcribe() 返回的是列表，正确取值方式为 results[0].text。
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import shutil
+import sys
+from pathlib import Path
+
+# 必须在导入 transformers / qwen_asr 之前设置：规避本机损坏的 TensorFlow 导入
+os.environ.setdefault("USE_TF", "0")
+os.environ.setdefault("USE_TORCH", "1")
+
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_DIR = Path(r"D:\迅雷下载\Qwen3-ASR-1.7B")
+DEFAULT_AUDIOS = (
+    BASE_DIR / "[积木音色]_云小馨_JM-196.wav",
+    BASE_DIR / "[积木音色]_美英Cally女_JM-207.wav",
+)
+
+# 下载文件名 -> 模型索引/处理器实际读取的文件名
+SUFFIXED_FILES = {
+    "model-00001-of-00002.safetensors_": "model-00001-of-00002.safetensors",
+    "model-00002-of-00002.safetensors_": "model-00002-of-00002.safetensors",
+    "preprocessor_config.json_": "preprocessor_config.json",
+}
+
+
+def ensure_model_files(model_dir: Path) -> None:
+    """若模型文件带多余的 '_' 后缀，用硬链接补齐正确文件名（保留原文件）。"""
+    for suffixed, expected in SUFFIXED_FILES.items():
+        target = model_dir / expected
+        if target.exists():
+            continue
+        source = model_dir / suffixed
+        if not source.exists():
+            raise FileNotFoundError(
+                f"模型文件缺失：{source}\n"
+                f"请确认模型目录是否正确：{model_dir}"
+            )
+        try:
+            os.link(source, target)
+            print(f"[准备] 已创建硬链接：{expected}（源文件保留）")
+        except OSError:
+            # 文件系统不支持硬链接时退化为复制
+            print(f"[准备] 无法创建硬链接，改为复制：{expected}（可能需要几分钟）")
+            shutil.copy2(source, target)
+
+
+def resolve_audio(value: str) -> Path:
+    """相对路径按脚本所在目录解析，方便任意工作目录下运行。"""
+    path = Path(value).expanduser()
+    if not path.is_absolute():
+        path = BASE_DIR / path
+    return path
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Qwen3-ASR-1.7B 本地语音转文字")
+    parser.add_argument(
+        "audio", nargs="*",
+        help="音频文件路径（可多个；不传则使用项目内两个测试音频）",
+    )
+    parser.add_argument("--model-dir", default=str(MODEL_DIR), help="本地模型目录")
+    parser.add_argument("--language", default=None, help="强制指定语言，如 Chinese / English；默认自动识别")
+    parser.add_argument("--context", default="", help="可选上下文/热词提示")
+    parser.add_argument("--device", default="auto", choices=("auto", "cpu", "cuda"), help="推理设备")
+    parser.add_argument(
+        "--dtype", default="auto", choices=("auto", "float32", "bfloat16", "float16"),
+        help="权重精度；auto = CPU 用 float32，GPU 用 bfloat16",
+    )
+    parser.add_argument("--max-new-tokens", type=int, default=512, help="最大生成 token 数")
+    parser.add_argument("--batch-size", type=int, default=8, help="推理批大小，显存/内存不足时调小")
+    parser.add_argument("--output", default=None, help="可选：结果保存为 UTF-8 JSON 文件")
+    return parser.parse_args()
+
+
+def main() -> int:
+    args = parse_args()
+
+    try:
+        import torch
+        from qwen_asr import Qwen3ASRModel
+    except ImportError as exc:
+        print(
+            f"依赖导入失败：{exc}\n"
+            "请使用已安装依赖的 Python 3.11 环境运行：\n"
+            r'  "C:\Users\yichuan\AppData\Local\Programs\Python\Python311\python.exe" '
+            r'"D:\PyPro\语音识别\asr_transcribe.py"' "\n"
+            "如缺少依赖，先执行：pip install -U qwen-asr",
+            file=sys.stderr,
+        )
+        return 1
+
+    model_dir = Path(args.model_dir).expanduser()
+    if not model_dir.is_dir():
+        print(f"错误：模型目录不存在：{model_dir}", file=sys.stderr)
+        return 1
+
+    audios = [resolve_audio(a) for a in args.audio] or list(DEFAULT_AUDIOS)
+    missing = [str(p) for p in audios if not p.is_file()]
+    if missing:
+        print("错误：找不到音频文件：\n  " + "\n  ".join(missing), file=sys.stderr)
+        return 1
+
+    try:
+        ensure_model_files(model_dir)
+    except (FileNotFoundError, OSError) as exc:
+        print(f"模型文件准备失败：{exc}", file=sys.stderr)
+        return 1
+
+    cuda_ok = torch.cuda.is_available()
+    if args.device == "cuda" and not cuda_ok:
+        print("错误：指定了 --device cuda，但当前环境没有可用的 CUDA 设备。", file=sys.stderr)
+        return 1
+    use_cuda = args.device == "cuda" or (args.device == "auto" and cuda_ok)
+    device_map = "cuda:0" if use_cuda else "cpu"
+    if args.dtype == "auto":
+        dtype = torch.bfloat16 if use_cuda else torch.float32
+    else:
+        dtype = getattr(torch, args.dtype)
+
+    print(f"模型目录：{model_dir}")
+    print(f"设备：{device_map}    精度：{dtype}")
+    print(f"待识别音频：{len(audios)} 个，正在加载模型（首次加载约需 1-2 分钟）...")
+
+    try:
+        model = Qwen3ASRModel.from_pretrained(
+            str(model_dir),
+            dtype=dtype,
+            device_map=device_map,
+            max_new_tokens=args.max_new_tokens,
+            max_inference_batch_size=args.batch_size,
+            local_files_only=True,
+        )
+        results = model.transcribe(
+            audio=[str(p) for p in audios],
+            language=args.language or None,
+            context=args.context,
+        )
+    except Exception as exc:
+        print(f"识别失败：{type(exc).__name__}: {exc}", file=sys.stderr)
+        return 1
+
+    for path, result in zip(audios, results):
+        print("\n" + "=" * 60)
+        print(f"音频：{path}")
+        print(f"语言：{result.language or '未知'}")
+        print(f"文本：{result.text}")
+    print("=" * 60)
+
+    if args.output:
+        out_path = Path(args.output).expanduser()
+        if not out_path.is_absolute():
+            out_path = BASE_DIR / out_path
+        payload = [
+            {"audio": str(p), "language": r.language, "text": r.text}
+            for p, r in zip(audios, results)
+        ]
+        out_path.write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        print(f"结果已保存：{out_path}")
+
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+
+"""
+1、运行程序前先准备好模型文件
+2、运行输出如下result.json
+[
+  {
+    "audio": "D:\\PyPro\\语音识别\\[积木音色]_云小馨_JM-196.wav",
+    "language": "Chinese",
+    "text": "这是克隆音色参考音频，很高兴在这再次与你相见。"
+  },
+  {
+    "audio": "D:\\PyPro\\语音识别\\[积木音色]_美英Cally女_JM-207.wav",
+    "language": "English",
+    "text": "In a world of mystery and wonder, a young hero embarks on an epic adventure filled with magic, friendship, and courage. This novel will take you on a thrilling journey you'll never forget."
+  }
+]
+"""
